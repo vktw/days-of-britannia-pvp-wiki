@@ -33,6 +33,10 @@ não somem de vez: chame a staff, que devolve cada um numa estatueta nova no
 seu banco. No 2.7.1, pets guardados em statuette ou no estábulo não são removidos
 pela limpeza; guardar um pet também interrompe sangramento e cura poison.
 
+## Pets armazenados no 2.11.0
+
+No 2.11.0, uma criatura sem mestre no mapa interno — como um pet em statuette, no estábulo ou no limbo de shrink — não recebe dano nem pode morrer. Pets no mundo e montarias com dono continuam normais.
+
 ## Protective Ward no 2.4.0
 
 A **Protective Ward** é uma deed vendida pelo Animal Trainer por **50.000**

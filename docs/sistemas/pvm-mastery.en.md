@@ -1,5 +1,5 @@
 ---
-description: Browse the 37 PvM Mastery catalog with family, rarity, and level 1, 10, and 20 effects, plus progression and builds on Live.
+description: Browse the 44 PvM Mastery catalog with family, rarity, and level 1, 10, and 20 effects, plus progression and builds on Live.
 ---
 
 # PvM Mastery
@@ -27,7 +27,7 @@ On Live 0.42.0, the **32 operational Masteries** start from the base shown in
 the Level 1 column of the catalog; the 0.42.0 adjustment added **+5.00
 percentage points** to that base. In 0.45.0, Hit Effect Area and three synergies
 were adjusted; in 0.51.0 **5 new Masteries** arrive (4 venom plus Ambush),
-totaling **37**; the Compendium carries the new per-level values. When the
+totaling **37**; in 2.11.0 **7 Legendary Masteries** arrive, totaling **44**; the Compendium carries the new per-level values. When the
 public notes do not give current numerical values, the table uses `—*`
 instead of retaining old figures. Check the Compendium for current levels.
 
@@ -87,6 +87,26 @@ In 2.4.0, bonuses stack in layers: each scroll used on a known Mastery adds a la
 In 2.5.0, the **+15%** cap became the total across all your Masteries: scrolls of different Masteries count together. An inactive Mastery is still activated by its scroll, outside the slots. When the total is full, a new scroll is refused and stays with you, without replacing another Mastery's bonus.
 
 In 2.8.0, the **Scroll of Knowledge** buff icon shows +**10** while the Treasure **Scroll of Knowledge** is running. It showed +**5**, but the +**10** bonus always applied.
+
+### Legendary Masteries in 2.11.0
+
+The seven Legendary Masteries are the rarest in the catalog. Each belongs to a
+Slayer group and works only in PvM: it never acts in PvP, against players,
+players' pets or summons, or on someone you heal.
+
+| Mastery | Group | Effect |
+|---|---|---|
+| **Quickened Blade** | Humanoid | May bring a melee swing **1 second** sooner, never below the **1.25-second** floor. |
+| **Swiftstring** | Reptilian | May bring a shot **1 second** sooner, never below the **1.25-second** floor. |
+| **Wrathburst** | Elemental | May trigger an **Explosion** on the creature when a weapon hit lands. |
+| **Wound's Answer** | Undead | A creature hit of **10** or more may heal you as **Greater Heal**, at most every **4 seconds**. |
+| **Death's Refusal** | Abyssal | May refuse a death caused by a creature and restore half your health, at most every **10 minutes**. |
+| **Field Surgeon** | Fey | Increases bandage healing in PvM combat. |
+| **Weaver's Haste** | Arachnid | May ready a harmful Magery spell aimed at a creature **1 second** sooner; it never affects area, travel, or healing spells. |
+
+They have a **0.03%** chance per creature of the group, a **2%** chance on a
+boss's guaranteed scroll, and one tenth of the other Masteries' chance on
+jewelry and the Treasure Scroll of Knowledge.
 
 ## Jewelry sacrifice in 2.7.1
 

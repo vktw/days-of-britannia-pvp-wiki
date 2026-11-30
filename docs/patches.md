@@ -6,6 +6,21 @@ description: "Patch notes oficiais do servidor, da versão atual às mudanças p
 
 Esta página resume mudanças percebidas pelos jogadores. Números atuais e instruções completas ficam nas páginas de referência.
 
+## 2.11.0 · Maestrias Lendárias e correções
+
+Publicado em 29 de novembro de 2026.
+
+- **Sete novas Maestrias PvM Lendárias**, uma por grupo de Slayer: **Lâmina Fugaz** e **Corda Sibilante** podem adiantar em **1 segundo** um golpe corpo a corpo ou disparo, sem passar do piso de **1,25 segundo**; **Fio da Tecelã** pode adiantar em **1 segundo** uma magia nociva de Magery mirada em uma criatura, nunca magia de área, viagem ou cura; **Estopim da Ira** pode disparar uma **Explosion** ao acertar com arma; **Carne Indômita** pode curar como **Greater Heal** após um golpe de **10** ou mais, no máximo a cada **4 segundos**; **Desafio à Morte** pode recusar uma morte causada por criatura e devolver metade da vida, no máximo a cada **10 minutos**; e **Mãos de Campanha** aumentam a cura de bandagens em combate PvM.
+- Maestrias Lendárias têm chance de **0,03%** por criatura do grupo, **2%** no Scroll of Knowledge garantido de boss e um décimo da chance das outras Maestrias em joias e no Treasure Scroll of Knowledge. Como todas as Maestrias, não funcionam em PvP, contra jogadores, pets ou summons de jogadores, nem em quem você cura.
+- **Grummoth**, as quatro Lendas de Fire e Ice, o **Engine of Nightmares**, **Seris** e **Krampus** agora deixam um **Scroll of Knowledge** garantido; em **2%** dos casos ele revela a Maestria Lendária do grupo.
+- O **Treasure Map Book** conta como **um único item** na mochila, mesmo com mapas dentro. Continua guardando até **100** mapas e aceita um mapa mesmo com a mochila cheia.
+- Uma pilha de **Scrolls of Knowledge** separada mostra no tooltip a Maestria da própria pilha.
+- **Poison** e **Poison Field** quebram **Paralyze** sempre que um impacto atinge o alvo, mesmo se o veneno for resistido, em PvP e PvM. Os ticks posteriores do veneno não quebram Paralyze.
+- Pets guardados em statuettes ou no estábulo não recebem dano, inclusive de golpes que já estavam a caminho. A correção também cobre pets no limbo de shrink.
+- Neste Natal não haverá amigo secreto: o **Christmas Keeper** não faz inscrições nem recebe caixas, e não haverá sorteio ou entrega. O restante da temporada continua.
+
+Consulte [Maestria PvM](sistemas/pvm-mastery.md), [Mapas do Tesouro](sistemas/mapas-tesouro.md), [Pets e montarias](sistemas/pets-montarias.md), [Recompensas PvM](itens/recompensas-pvm.md), [Como funciona o PvP](combate/index.md) e [Tomes of Expertise](sistemas/tomes-expertise.md).
+
 ## 2.10.1 · Armor Kits e o Baú de Recursos
 
 Publicado em 26 de novembro de 2026.

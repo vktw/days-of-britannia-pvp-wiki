@@ -113,6 +113,10 @@ in the last **3**.
 The book is brown leather, can be turned, and takes a book binding, like the
 Runebook, the Hunter's Compendium, the Slayer's Codex and the Magnum Opus.
 
+## Book update in 2.11.0
+
+The **Treasure Map Book** counts as **one item** in the container that holds it, even with up to **100** maps inside. It still accepts a map when your backpack is full; the **100**-map limit does not change.
+
 ## Keep exploring
 
 See [PvM Mastery](pvm-mastery.md) for bonuses, [Cartography](../craft/cartography.md) for maps, [Commands](../comandos.md) for `.fortunetide`, and [PvM rewards](../itens/recompensas-pvm.md) for loot.

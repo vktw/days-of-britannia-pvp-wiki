@@ -120,6 +120,10 @@ skill-related action, and breaking after the final use follow the amulet rules
 above. In PvM, the bonus can combine with the Elven Bow's intrinsic bonus when
 the matching skill is Archery or Tactics.
 
+## Guaranteed boss scroll in 2.11.0
+
+**Grummoth**, the four Fire and Ice Legends, the **Engine of Nightmares**, **Seris**, and **Krampus** leave a guaranteed **Scroll of Knowledge**. The scroll belongs to the boss's Slayer group and reveals that group's Legendary Mastery in **2%** of cases.
+
 ## Newcomer
 
 Characters with the eligible Young benefit receive **100% additional PvM Mastery
