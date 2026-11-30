@@ -6,6 +6,21 @@ description: "Official server patch notes, from the current version back through
 
 This page summarizes changes players can notice. Current numbers and full instructions belong on the reference pages.
 
+## 2.11.0 · Legendary Masteries and fixes
+
+Published on November 29, 2026.
+
+- **Seven new Legendary PvM Masteries**, one for each Slayer group: **Quickened Blade** and **Swiftstring** may bring a melee swing or shot **1 second** sooner, never below the **1.25-second** floor; **Weaver's Haste** may ready a harmful Magery spell aimed at a creature **1 second** sooner, never an area, travel, or healing spell; **Wrathburst** may trigger an **Explosion** on a weapon hit; **Wound's Answer** may heal you as **Greater Heal** after a hit of **10** or more, at most every **4 seconds**; **Death's Refusal** may refuse a death caused by a creature and restore half your health, at most every **10 minutes**; and **Field Surgeon** increases bandage healing in PvM combat.
+- Legendary Masteries have a **0.03%** chance per creature of their group, a **2%** chance from a boss's guaranteed Scroll of Knowledge, and one tenth of the other Masteries' chance on jewelry and the Treasure Scroll of Knowledge. Like every Mastery, they never work in PvP, against players, players' pets or summons, or on someone you heal.
+- **Grummoth**, the four Fire and Ice Legends, the **Engine of Nightmares**, **Seris**, and **Krampus** now leave a guaranteed **Scroll of Knowledge**; in **2%** of cases it reveals the group's Legendary Mastery.
+- The **Treasure Map Book** counts as **one item** in your backpack, however many maps it holds. It still holds up to **100** maps and accepts a map even when your backpack is full.
+- A pile of **Scrolls of Knowledge** split from another now shows the Mastery of the new pile in its tooltip.
+- **Poison** and **Poison Field** break **Paralyze** whenever an impact hits the target, even when the poison is resisted, in PvP and PvM. Later poison ticks do not break Paralyze.
+- Pets stored in statuettes or the stable take no damage, including from blows already on their way. The fix also covers pets in the shrink limbo.
+- There will be no secret santa this Christmas: the **Christmas Keeper** takes no sign-ups or boxes, and there will be no draw or delivery. The rest of the season continues.
+
+See [PvM Mastery](sistemas/pvm-mastery.md), [Treasure Maps](sistemas/mapas-tesouro.md), [Pets and mounts](sistemas/pets-montarias.md), [PvM rewards](itens/recompensas-pvm.md), [How PvP works](combate/index.md), and [Tomes of Expertise](sistemas/tomes-expertise.md).
+
 ## 2.10.1 · Armor Kits and the Resource Chest
 
 Published on November 26, 2026.

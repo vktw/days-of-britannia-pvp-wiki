@@ -120,6 +120,10 @@ Practical examples, without turning the fight into a fixed sequence:
 - Paralyze can create space, but the target can renew the defense or break the
   effect, so the cast must be read together with the opponent's response.
 
+## Poison breaks Paralyze in 2.11.0
+
+Each impact from **Poison** or **Poison Field** that hits a target breaks **Paralyze**, even when the poison is resisted, in PvP and PvM. Later poison ticks do not break the effect.
+
 ## Defense that buys time
 
 - **Parrying:** on direct PvP hits, the chance scales with base Parrying and

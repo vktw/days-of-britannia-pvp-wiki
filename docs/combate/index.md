@@ -116,6 +116,10 @@ Exemplos práticos, sem transformar a luta em uma sequência fixa:
 - Paralyze pode criar espaço, mas o alvo pode renovar a defesa ou quebrar o
   efeito, então o cast deve ser lido junto com a resposta adversária.
 
+## Poison quebra Paralyze no 2.11.0
+
+Cada impacto de **Poison** ou **Poison Field** que atinge um alvo quebra **Paralyze**, mesmo quando o veneno é resistido, em PvP e PvM. Os ticks posteriores do veneno não quebram o efeito.
+
 ## Defesa que compra tempo
 
 - **Parrying:** em golpes diretos no PvP, a chance escala com a Parrying base e

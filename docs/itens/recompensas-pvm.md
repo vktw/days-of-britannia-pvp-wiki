@@ -120,6 +120,10 @@ relacionado à skill e a quebra após o último uso seguem as regras dos amuleto
 já descritas. No PvM, o bônus pode se combinar com o bônus próprio do Elven Bow
 quando a skill correspondente for Archery ou Tactics.
 
+## Scroll garantido de bosses no 2.11.0
+
+**Grummoth**, as quatro Lendas de Fire e Ice, o **Engine of Nightmares**, **Seris** e **Krampus** deixam um **Scroll of Knowledge** garantido. O scroll pertence ao grupo de Slayer do boss e revela a Maestria Lendária do grupo em **2%** dos casos.
+
 ## Newcomer
 
 Personagens com o benefício Young elegível recebem **100% adicionais de

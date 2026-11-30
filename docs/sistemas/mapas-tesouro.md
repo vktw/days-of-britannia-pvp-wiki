@@ -115,6 +115,10 @@ em vermelho nos últimos **3**.
 O livro é de couro marrom, pode ser virado e aceita uma encadernação de livro,
 como o Runebook, o Hunter's Compendium, o Slayer's Codex e a Magnum Opus.
 
+## Atualização do livro no 2.11.0
+
+O **Treasure Map Book** conta como **um único item** no container que o guarda, mesmo com até **100** mapas dentro. Ele continua aceitando um mapa com a mochila cheia; o limite de **100** mapas não muda.
+
 ## Continue explorando
 
 Consulte [Maestria PvM](pvm-mastery.md) para os bônus, [Cartography](../craft/cartography.md) para os mapas, [Comandos](../comandos.md) para o `.fortunetide` e [Recompensas PvM](../itens/recompensas-pvm.md) para o loot.

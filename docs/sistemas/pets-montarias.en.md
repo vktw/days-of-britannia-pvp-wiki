@@ -32,6 +32,10 @@ lost statuettes are not gone for good: call staff, who returns each one in a
 new statuette in your bank. In 2.7.1, pets stored in a statuette or the stable
 are not removed by cleanup; storing a pet also stops bleeding and cures poison.
 
+## Stored pets in 2.11.0
+
+In 2.11.0, a creature with no master on the internal map — such as a pet in a statuette, the stable, or shrink limbo — takes no damage and cannot die. Pets in the world and mounts with owners remain unchanged.
+
 ## Protective Ward in 2.4.0
 
 The **Protective Ward** is a deed sold by the Animal Trainer for **50,000**

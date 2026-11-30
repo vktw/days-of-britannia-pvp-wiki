@@ -1,5 +1,5 @@
 ---
-description: Consulte o catálogo das 37 Maestrias PvM com família, raridade e efeito nos níveis 1, 10 e 20, além de progressão e builds no Live.
+description: Consulte o catálogo das 44 Maestrias PvM com família, raridade e efeito nos níveis 1, 10 e 20, além de progressão e builds no Live.
 ---
 
 # Maestria PvM
@@ -27,7 +27,7 @@ No Live 0.42.0, as **32 Maestrias operacionais** partem da base indicada na
 coluna Nv 1 do catálogo; o ajuste do 0.42.0 somou **+5,00 pontos percentuais**
 a essa base. Em 0.45.0, Hit Effect Area e três sinergias receberam ajustes.
 No 0.51.0 chegam **5 Maestrias novas** (4 de veneno e Ambush), totalizando
-**37**; os valores por nível das novas estão no Compendium. Quando as notas
+**37**. No 2.11.0 chegam **7 Maestrias Lendárias**, totalizando **44**; os valores por nível das novas estão no Compendium. Quando as notas
 públicas não informam valores numéricos atuais, a tabela marca esses campos
 com `—*` em vez de manter números antigos. Consulte o Compendium para os
 níveis atuais.
@@ -88,6 +88,26 @@ No 2.4.0, os bônus passaram a somar em camadas: cada pergaminho numa Maestria c
 No 2.5.0, o limite de **+15%** passou a ser do total, somando todas as Maestrias: pergaminhos de Maestrias diferentes valem ao mesmo tempo. Uma Maestria inativa continua sendo ativada pelo pergaminho, fora dos espaços. Quando o total está cheio, um pergaminho novo é recusado e fica com você, sem substituir o bônus de outra Maestria.
 
 No 2.8.0, o ícone de buff do **Scroll of Knowledge** mostra +**10** enquanto o **Scroll of Knowledge** do Tesouro está ativo. Antes aparecia +**5**, mas o bônus de +**10** sempre valeu.
+
+### Maestrias Lendárias no 2.11.0
+
+As sete Maestrias Lendárias são as mais raras do catálogo. Cada uma pertence a
+um grupo de Slayer e só funciona em PvM: não age em PvP, contra jogadores,
+pets ou summons de jogadores, nem em quem você cura.
+
+| Maestria | Grupo | Efeito |
+|---|---|---|
+| **Lâmina Fugaz** | Humanoid | Pode adiantar um golpe corpo a corpo em **1 segundo**, sem passar do piso de **1,25 segundo**. |
+| **Corda Sibilante** | Reptilian | Pode adiantar um disparo em **1 segundo**, sem passar do piso de **1,25 segundo**. |
+| **Estopim da Ira** | Elemental | Pode disparar uma **Explosion** na criatura ao acertar com uma arma. |
+| **Carne Indômita** | Undead | Um golpe de criatura de **10** ou mais pode curar você como **Greater Heal**, no máximo a cada **4 segundos**. |
+| **Desafio à Morte** | Abyssal | Pode recusar uma morte causada por criatura e devolver metade da vida, no máximo a cada **10 minutos**. |
+| **Mãos de Campanha** | Fey | Aumenta a cura de bandagens em combate PvM. |
+| **Fio da Tecelã** | Arachnid | Pode deixar uma magia nociva de Magery mirada em uma criatura pronta **1 segundo** antes; não afeta magias de área, viagem ou cura. |
+
+Elas têm chance de **0,03%** por criatura do grupo, **2%** no scroll
+garantido de boss e um décimo da chance das outras Maestrias em joias e no
+Treasure Scroll of Knowledge.
 
 ## Sacrifício de joias no 2.7.1
 
