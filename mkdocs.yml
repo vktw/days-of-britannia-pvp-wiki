@@ -88,11 +88,9 @@ extra:
       mechanics:
         pt:
           - Os jogadores doam lingotes à árvore de Nujel'm e liberam bônus globais juntos.
-          - Amigo secreto com sorteio em 16/12; o presente com cartão chega ao banco em 24/12.
           - Com 100 ou mais de Stealing, dá para roubar os três baús do acampamento do Krampus durante o raid.
         en:
           - Players donate ingots to the Nujel'm tree and unlock global bonuses together.
-          - Secret Santa draw on Dec 16; the gift and its card arrive at your bank on Dec 24.
           - With 100 or more Stealing, you can rob the three chests in Krampus's camp during the raid.
       boss:
         name: Krampus
