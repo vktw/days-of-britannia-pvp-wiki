@@ -81,7 +81,8 @@ extra:
       month: { pt: Dezembro, en: December }
       link: ""
       accent: "#d8343f"
-      image: ""
+      image: "assets/home/season-christmas.webp?v=20261201"
+      image_position: "66% 50%"
       clip_webm: ""
       clip_mp4: ""
       mechanics:

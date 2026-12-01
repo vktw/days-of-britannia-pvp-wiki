@@ -48,7 +48,7 @@
     <article class="dob-season-card" data-dob-season="{{ s.id }}" data-state="{{ st }}" style="--dob-season-accent: {{ s.accent | d('#f0a53c') }}"{% if s.id != fid %} hidden{% endif %}>
       <div class="dob-season-card__media" {% set ab = '../' if L == 'en' else '' %}data-dob-clip-webm="{{ (ab ~ s.clip_webm) if s.clip_webm else '' }}" data-dob-clip-mp4="{{ (ab ~ s.clip_mp4) if s.clip_mp4 else '' }}">
         {%- if s.image %}
-        <img src="{{ '../' if L == 'en' else '' }}{{ s.image }}" alt="" loading="lazy">
+        <img src="{{ '../' if L == 'en' else '' }}{{ s.image }}" alt="" loading="lazy"{% if s.image_position %} style="object-position: {{ s.image_position }}"{% endif %}>
         {%- else %}
         <span class="dob-season-card__placeholder" aria-hidden="true">{{ s.name }}</span>
         {%- endif %}
