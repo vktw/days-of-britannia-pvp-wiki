@@ -100,13 +100,22 @@ players' pets or summons, or on someone you heal.
 | **Swiftstring** | Reptilian | May bring a shot **1 second** sooner, never below the **1.25-second** floor. |
 | **Wrathburst** | Elemental | May trigger an **Explosion** on the creature when a weapon hit lands. |
 | **Wound's Answer** | Undead | A creature hit of **10** or more may heal you as **Greater Heal**, at most every **4 seconds**. |
-| **Death's Refusal** | Abyssal | May refuse a death caused by a creature and restore half your health, at most every **10 minutes**. |
+| **Death's Refusal** | Abyssal | May refuse a death caused by a creature and restore half your health, at most every **5 minutes** (**10** until 2.11.0). |
 | **Field Surgeon** | Fey | Increases bandage healing in PvM combat. |
 | **Weaver's Haste** | Arachnid | May ready a harmful Magery spell aimed at a creature **1 second** sooner; it never affects area, travel, or healing spells. |
 
 They have a **0.03%** chance per creature of the group, a **2%** chance on a
 boss's guaranteed scroll, and one tenth of the other Masteries' chance on
 jewelry and the Treasure Scroll of Knowledge.
+
+In 3.0.0, Legendary Masteries got stronger. **Wrathburst** starts at **15%**
+chance (formerly **5%**); **Quickened Blade**, **Swiftstring**, **Weaver's
+Haste**, **Wound's Answer** and **Field Surgeon** start at **25%**. All rise
+**0.5%** per level up to level 10 and then follow the other Masteries' curve.
+**Death's Refusal** starts at **25%**, rises **0.25%** per level and reaches
+**90%** at level 261. Existing owners got the new numbers at the same level.
+Spell Damage Increase, Relentless Focus and Focused Hunter also raise the damage
+of Hit Lightning and Wrathburst's Explosion.
 
 ## Jewelry sacrifice in 2.7.1
 

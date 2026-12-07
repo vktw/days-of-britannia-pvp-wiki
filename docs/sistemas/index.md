@@ -55,5 +55,13 @@ jogadores, mas continuam utilizáveis normalmente em PvM.
 - [Player Vendors](player-vendors.md): mercado público protegido de Nujelm.
 - [Royal Banking Charter](royal-banking-charter.md): expansão permanente do banco do personagem.
 
+## Sistemas adicionados no 3.0.0
+
+- [Familiares](familiares.md): Comes Ignis e Comes Vacui, companheiros de PvM que crescem com você.
+- [Lux e Nox](lux-e-nox.md): a guerra das cidades, com batalhas noturnas e domínio de cidades.
+- [Ladino de PvM](ladino.md): furto de criaturas, Caixas de Contrabando e Maestrias de Ladino.
+- [Tubarões de Britannia](tubaroes.md): caça no mar, troféus, tanque e armadura de couro de tubarão.
+- [Acampamento de Camping](camping.md): fogueira de recuperação e ponto de retorno em Felucca.
+
 !!! success "Status: 0.45.0"
     A disponibilidade abaixo corresponde ao ruleset oficial.

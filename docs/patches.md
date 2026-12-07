@@ -6,6 +6,60 @@ description: "Patch notes oficiais do servidor, da versão atual às mudanças p
 
 Esta página resume mudanças percebidas pelos jogadores. Números atuais e instruções completas ficam nas páginas de referência.
 
+## 3.0.0 · Vinculum
+
+Publicado em 8 de dezembro de 2026. Exige o cliente DoB atualizado.
+
+**Familiares de PvM**
+
+- **Orsolya Vanthe**, a Guardiã dos Vínculos, no Safe Haven de Nujel'm, vincula um familiar a quem carrega o **Magnum Opus**: **Comes Ignis**, um elemental de fogo que causa mais dano, ou **Comes Vacui**, um elemental do vazio que toma menos dano. Cada um custa **100** fragmentos da linha e **250.000** de gold; ele vem com o **Liber Comitum**, um livro abençoado.
+- O familiar só luta contra criaturas, não ocupa vaga de seguidor, some no PvP, nas arenas e no Safe Haven, e volta em um minuto se cair. Ele recebe uma cópia do seu XP de PvM, sobe de nível sem limite pagando gold no livro e muda de forma nos níveis **50** e **100**.
+- **Fragmentum Ignis** cai de mortos-vivos, aracnídeos, répteis e abissais; **Fragmentum Vacui**, de humanoides, fadas e elementais. Os bosses raros dão **5** a cada jogador que os feriu. Com o familiar vinculado, cada fragmento usado dá **+1** nível temporário por **60 minutos**, até **+10**.
+
+**Conquistas, AP e Kharag**
+
+- Toda conquista vale **Pontos de Conquista (AP)**, mostrados na janela de Conquistas, e as feitas a partir de agora também dão **40 pontos do Kharag por AP** e gold direto no banco. O `.rankings` ganhou a aba Conquistas.
+- Novas conquistas de abates por grupo de Slayer (**1.000**, **5.000** e **15.000**), de Maestrias e de Arcanos aprendidos, conjuntos de conquistas, faixas de AP (**500** a **4.500**), cinco conquistas sociais com jogadores de outra conta e conquistas do raid do **Krampus**. As lendárias são anunciadas ao servidor e no Discord, e todos os títulos de conquista começam com "the".
+- A loja do **Kharag** ganhou abas, escolha de quantidade e itens novos: vagas de estábulo, **+25** itens na mochila, Tome of Expertise à escolha, cavalos com armadura e títulos de fidelidade.
+
+**Lux e Nox, a guerra das cidades**
+
+- Escolha um lado com os arautos do Safe Haven de Nujel'm. Todo dia às **19:00** são sorteadas a cidade e a hora da batalha da noite seguinte: **20 minutos**, um altar por vez, sempre com o mesmo número de inscritos dos dois lados. A guerra empresta o equipamento e ninguém perde nada.
+- Quem vence domina a cidade, decide se ela tem guardas até a próxima batalha, ganha **10%** de desconto nos vendedores dela e **Insígnias de Guerra** para trocar por roupas, tinturas, decoração e o **Courser** do lado. São **24** conquistas de facção.
+
+**Ladino de PvM**
+
+- **Silvo, o Receptador**, em Buccaneer's Den, vende o **Pergaminho do Furto** por **100.000** gold. Com **100** de Stealing, o ladino furta criaturas selvagens de Felucca, de Threat Dangerous para cima, ganhando gold, **Pontos de Ladino** e às vezes uma **Caixa de Contrabando**. Furtar criaturas nunca é crime.
+- O Compêndio do Caçador ganha a aba **Ladino**, com nove Maestrias próprias, e Silvo troca Pontos de Ladino por roupas, chave, óleo, cinza e elixir do ladino.
+
+**Tubarões de Britannia**
+
+- Três tubarões, alcançados só de barco: mapas pescados com a **Driftseeker Pole** chamam o tubarão-azul e o tubarão-martelo, e o **tubarão de Britannia** surge uma vez por semana em alto-mar de Felucca.
+- Arpão de tubarão, rede de captura, troféu de cabeça, tanque para a casa, armadura de couro de tubarão e bife cru que serve de isca.
+
+**Acampamento de Camping**
+
+- Com **101,0** de Camping, uma fogueira feita de **100** logs acelera a recuperação de vida, stamina e mana da party em Felucca e serve como ponto de retorno após morrer para criaturas.
+
+**Novos jogadores**
+
+- Todo personagem começa com o **Códice do Caçador** e a escola **Ignis**. **Bram, o Mentor**, a leste do banco de Britain, veste o kit inicial e leva o Young ao **Refúgio do Aprendiz**, onde ninguém morre; depois vem a **Gruta do Aprendiz**, uma dungeon sem PvP para novatos.
+- São **19** conquistas iniciais com dicas passo a passo; quem completa todas ganha um **Mantle of the Titan** dourado. Personagens novos começam com Wrestling **100**, as outras skills em **30.0**, e as 15 poções de cura passam a ser Greater Heal.
+
+**Maestrias Lendárias**
+
+- **Estopim da Ira** começa em **15%**; **Lâmina Fugaz**, **Corda Sibilante**, **Fio da Tecelã**, **Carne Indômita** e **Mãos de Campanha** começam em **25%**; todas sobem **0,5%** por nível até o nível 10. **Desafio à Morte** começa em **25%**, chega a **90%** no nível 261 e espera **5 minutos** entre recusas.
+
+**Mundo, Natal e correções**
+
+- O pântano ao norte de Trinsic virou água, com duas pontes velhas; Mark, Recall e Gate não funcionam lá. A grama em volta de **4453,3528** na Ilha do Avatar foi liberada para casas.
+- O **amigo secreto de Natal** volta: inscrições com o **Christmas Keeper** até **15 de dezembro**, sorteio no dia 16, caixa entregue ao Keeper até o dia 22 e entrega no banco no dia 24.
+- O canal General do chat do jogo está ligado ao **#geral** do Discord, e as doações à árvore de Natal são anunciadas lá.
+- O Alquimista e o Mago vendem deeds de **1.000** garrafas e reagentes para o Baú de Recursos.
+- Pontes, docas e pisos de tábuas não cortam mais a linha de visão de quem está em cima deles, e lugares muito decorados não disparam mais o aviso de ações rápidas demais.
+
+Consulte [Familiares](sistemas/familiares.md), [Lux e Nox](sistemas/lux-e-nox.md), [Ladino de PvM](sistemas/ladino.md), [Tubarões de Britannia](sistemas/tubaroes.md), [Acampamento de Camping](sistemas/camping.md), [Achievements](sistemas/achievements.md), [Kharag](sistemas/kharag.md), [Maestria PvM](sistemas/pvm-mastery.md) e [Comece aqui](primeiros-passos/index.md).
+
 ## 2.11.0 · Maestrias Lendárias e correções
 
 Publicado em 29 de novembro de 2026.

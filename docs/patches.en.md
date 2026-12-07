@@ -6,6 +6,60 @@ description: "Official server patch notes, from the current version back through
 
 This page summarizes changes players can notice. Current numbers and full instructions belong on the reference pages.
 
+## 3.0.0 · Vinculum
+
+Published on December 8, 2026. Requires the updated DoB client.
+
+**PvM familiars**
+
+- **Orsolya Vanthe**, the Bondkeeper, in the Nujel'm Safe Haven, binds a familiar to whoever carries the **Magnum Opus**: **Comes Ignis**, a fire elemental that deals more damage, or **Comes Vacui**, a void elemental that takes less damage. Each costs **100** fragments of its line and **250,000** gold; it comes with the **Liber Comitum**, a blessed book.
+- The familiar fights creatures only, takes no follower slot, leaves in PvP, the arenas and the Safe Haven, and returns a minute after it falls. It takes a copy of your PvM XP, levels up without a cap by paying gold in the book, and changes form at levels **50** and **100**.
+- **Fragmentum Ignis** drops from undead, arachnids, reptiles and abyssals; **Fragmentum Vacui** from humanoids, fey and elementals. Rare bosses give **5** to every player who hurt them. With a familiar bound, each fragment used gives **+1** temporary level for **60 minutes**, up to **+10**.
+
+**Achievements, AP and Kharag**
+
+- Every achievement is worth **Achievement Points (AP)**, shown in the Achievements window, and those earned from now on also give **40 Kharag points per AP** and gold straight to the bank. `.rankings` has a new Achievements tab.
+- New kill achievements per Slayer group (**1,000**, **5,000** and **15,000**), Mastery and Arcana achievements, achievement sets, AP tiers (**500** to **4,500**), five social achievements with players of another account, and **Krampus** raid achievements. Legendary ones are announced to the server and on Discord, and every achievement title now starts with "the".
+- **Kharag**'s shop gained tabs, quantity choice and new items: stable slots, **+25** backpack items, a Tome of Expertise of your choice, armored horses and fidelity titles.
+
+**Lux and Nox, the war of the cities**
+
+- Choose a side with the heralds of the Nujel'm Safe Haven. Every day at **19:00** (Brasília) the city and hour of the next night's battle are drawn: **20 minutes**, one altar at a time, always with the same number of fighters on each side. The war lends you its equipment and nobody loses anything.
+- The winner rules the city, decides whether it keeps guards until the next battle, gets **10%** off its vendors, and earns **War Insignias** for clothes, dyes, decoration and its side's **Courser**. There are **24** faction achievements.
+
+**PvM Rogue**
+
+- **Silvo, the Fence**, in Buccaneer's Den, sells the **Pilfer Scroll** for **100,000** gold. With **100** Stealing, a Rogue steals from Felucca's wild creatures, Threat Dangerous and above, earning gold, **Rogue's Points** and sometimes a **Smuggler's Strongbox**. Stealing from creatures is never a crime.
+- The Hunter's Compendium gains the **Rogue** tab with nine Masteries of its own, and Silvo trades Rogue's Points for the Rogue's outfit, key, oil, ash and elixir.
+
+**Sharks of Britannia**
+
+- Three sharks, reached only by boat: maps fished with the **Driftseeker Pole** call the blue shark and the hammerhead, and the **Britannian shark** appears once a week on Felucca's high seas.
+- Shark harpoon, capture net, head trophy, house tank, shark leather armor and raw steak used as bait.
+
+**Camping fire**
+
+- With **101.0** Camping, a fire made from **100** logs speeds up your party's health, stamina and mana recovery in Felucca and works as a return point after dying to creatures.
+
+**New players**
+
+- Every character starts with the **Slayer's Codex** and the **Ignis** school. **Bram, the Mentor**, east of the Britain bank, dresses the starter kit and takes the Young to the **Refuge of the Apprentice**, where nobody dies; next comes the **Apprentice's Cave**, a newcomer dungeon with no PvP.
+- There are **19** starting achievements with step-by-step tips; completing them all gives a golden **Mantle of the Titan**. New characters start with Wrestling **100**, other skills at **30.0**, and their 15 healing potions are now Greater Heal.
+
+**Legendary Masteries**
+
+- **Wrathburst** starts at **15%**; **Quickened Blade**, **Swiftstring**, **Weaver's Haste**, **Wound's Answer** and **Field Surgeon** start at **25%**; all rise **0.5%** per level up to level 10. **Death's Refusal** starts at **25%**, reaches **90%** at level 261 and waits **5 minutes** between refusals.
+
+**World, Christmas and fixes**
+
+- The swamp north of Trinsic is now water, crossed by two old bridges; Mark, Recall and Gate don't work there. The grass around **4453,3528** on the Isle of the Avatar is clear for houses.
+- The **Christmas secret santa** is back: sign up with the **Christmas Keeper** by **December 15**, draw on the 16th, gift box back to the Keeper by the 22nd and delivery to the bank on the 24th.
+- The in-game General chat channel is linked to the Discord **#geral**, and Christmas tree donations are announced there.
+- The Alchemist and the Mage sell deeds of **1,000** bottles and reagents for the Resource Chest.
+- Bridges, docks and plank floors no longer block line of sight for those standing on them, and heavily decorated places no longer trigger the too-many-actions warning.
+
+See [Familiars](sistemas/familiares.md), [Lux and Nox](sistemas/lux-e-nox.md), [PvM Rogue](sistemas/ladino.md), [Sharks of Britannia](sistemas/tubaroes.md), [Camping fire](sistemas/camping.md), [Achievements](sistemas/achievements.md), [Kharag](sistemas/kharag.md), [PvM Mastery](sistemas/pvm-mastery.md) and [Start here](primeiros-passos/index.md).
+
 ## 2.11.0 · Legendary Masteries and fixes
 
 Published on November 29, 2026.

@@ -103,7 +103,7 @@ each effective stat up to 120.
 
 ### Starting skills at 100.0
 
-New characters start with these eight core skills at **100.0**:
+New characters start with these nine core skills at **100.0**:
 
 - Swords
 - Tactics
@@ -113,8 +113,9 @@ New characters start with these eight core skills at **100.0**:
 - Meditation
 - Focus
 - Resisting Spells
+- Wrestling (since 3.0.0)
 
-Profession-specific skills are still assigned separately. Existing characters
+Since 3.0.0, every other skill starts at **30.0**. Profession-specific skills are still assigned separately. Existing characters
 keep their saved values; this change never lowers existing skills.
 
 The shard does not have a global skill cap. Each individual skill remains capped
@@ -134,9 +135,10 @@ The character starts with:
 - 10,000 gold, only for the first eligible character by IP.
 - An ordinary, lootable **Starter PvP Iron kit** with Regular armor, weapons, a
   Black Staff, and supplies. It includes no jewelry or potion bag.
-- 15 normal Heal Potions directly in the backpack.
+- 15 Greater Heal Potions directly in the backpack, healing **40** health.
+- The **Slayer's Codex** with the **Ignis** school: Pluvia Ignea is already on the Arcana bar and the Magnum Opus in the backpack.
 
-The Starter kit and 15 Heal Potions are ordinary items and may be lost as loot.
+The Starter kit and 15 healing potions are ordinary items and may be lost as loot.
 The Spellbook, Runebook, horse, and starting gold remain bound to the receiving
 character. Starter gold can pay for NPC purchases, does not become account gold,
 and cannot fund Player Vendors.
@@ -176,30 +178,35 @@ character gains skills inside Safe Haven, including Newcomers.
 Ocllo remains an unguarded Felucca city, but it is no longer the shard's safe
 point.
 
-### 3. Follow the introductory Achievements
+### 3. Follow Bram and the starting achievements
 
-Before investing in a build, open `.achievements` and follow the path introduced
-by the game. The eight introductory stages are sequential:
+On first login, a **first steps** window explains the Slayer's Codex and Ignis,
+and an arrow leads to the Britain cemetery. Hunt ten creatures with Pluvia
+Ignea and see **Maelis Greyveil** in the Nujel'm Safe Haven for **5,000** Ignis
+XP and the title the Initiate. While Pluvia Ignea is your only ability, still at
+level 1, you may swap Ignis once, for free, for another first school with
+Maelis.
 
-- **First Hunt:** defeat 10 Undead creatures.
-- **Troll Hunter:** after the first stage, defeat 10 Humanoid creatures.
-- **Scaled Hunter:** after the second stage, defeat 10 Reptilian creatures.
-- **Scorpion Hunter:** after the third stage, defeat 10 eligible Scorpions.
-- **Earth Elemental Hunter:** after the fourth stage, defeat 10 eligible Earth
-  Elementals.
-- **Harpy Hunter:** after the fifth stage, defeat 10 eligible Harpies.
-- **Orc Hunter:** after the sixth stage, defeat 10 eligible Orcs.
-- **Ettin Hunter:** after the seventh stage, defeat 10 eligible Ettins.
+**Bram, the Mentor**, stands on the street east of the Britain bank, with a
+golden exclamation mark over his head. Double-click him to open his window: he
+dresses your starter kit and takes you for free to the **Refuge of the
+Apprentice**, a cave where no player attacks and nobody dies. There he calls the
+creatures for each of the eight starting achievements, **5** creatures per
+stage, heals you during the fight and brings you back to Britain whenever you
+want. The Refuge is for players in their **7 days** as Young who have not
+finished the path.
 
-The hints point to Britain Cemetery, Despise Trolls, Despise Lizardmen, Desert of
-Compassion, Shame, Covetous, Orc Cave, and Despise, but other eligible locations
-also count. Each stage grants PvM Mastery XP. Since 2.7.1, all eight stages grant
-**2,000** gold (was **1,000**) and two Tomes of Expertise. **First PvM Hunt**,
-**First Daily Dungeon Kill**, **Area Miner**, **Area Fisher**, **Area Lumberjack**,
-and **First Trainer Fight** also grant **2,000** gold and two Tomes, as well as
-their XP. This applies to completions from the patch onward; rewards already
-received are not paid again. See [Achievements](../sistemas/achievements.md) for
-the specific rewards.
+After the eight stages, the Young moves on to the **Apprentice's Cave**, with
+gates beside Bram in Britain and in Nujel'm: a dungeon with no PvP, with
+creatures growing stronger deeper in and goals of **10**, **25**, **50** and
+**100** kills. Seven achievements teach the rest of the game: cast Pluvia Ignea,
+buy a level in the Magnum Opus and the Codex, raise a Mastery, wear a jewel, use
+the Bag of Sending and own a house.
+
+There are **19** starting achievements, with step-by-step hover tips. Completing
+them all gives a golden **Mantle of the Titan**. For the Young, the other
+achievements open after those 19. See [Achievements](../sistemas/achievements.md)
+for the rewards.
 
 ### 4. Choose a first playstyle
 

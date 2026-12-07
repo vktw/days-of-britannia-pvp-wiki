@@ -55,5 +55,13 @@ but remain usable normally in PvM.
 - [Player Vendors](player-vendors.md): Nujelm's protected public market.
 - [Royal Banking Charter](royal-banking-charter.md): permanent character bank expansion.
 
+## Systems added in 3.0.0
+
+- [Familiars](familiares.md): Comes Ignis and Comes Vacui, PvM companions that grow with you.
+- [Lux and Nox](lux-e-nox.md): the war of the cities, with nightly battles and city rule.
+- [PvM Rogue](ladino.md): stealing from creatures, Smuggler's Strongboxes and Rogue Masteries.
+- [Sharks of Britannia](tubaroes.md): sea hunting, trophies, a tank and shark leather armor.
+- [Camping fire](camping.md): a recovery fire and return point in Felucca.
+
 !!! success "Status: 0.45.0"
     The availability below corresponds to the official ruleset.

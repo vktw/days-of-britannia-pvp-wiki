@@ -39,6 +39,16 @@ Deserto da Compaixão, Shame, Covetous, Orc Cave e Despise, mas não bloqueiam
 outros locais elegíveis. Depois da oitava etapa, o catálogo completo é liberado.
 Perfis antigos que já desbloquearam o catálogo preservam o acesso.
 
+No 3.0.0, **Bram, o Mentor**, a leste do banco de Britain, conduz o Young
+pela trilha no **Refúgio do Aprendiz**, e as oito etapas pedem **5** criaturas
+cada (antes **10**); quem já tinha 5 ou mais conclui ao entrar no jogo. Os
+répteis passaram a ser indicados no pântano a sudeste do Deserto da Compaixão e
+os ettins perto do Ice Dungeon. Depois da trilha vêm as metas da **Gruta do
+Aprendiz** e sete conquistas que ensinam o jogo, somando **19** conquistas
+iniciais; veja [Comece aqui](../primeiros-passos/index.md).
+Para o Young, o catálogo completo abre depois dessas 19 ou quando ele deixa de
+ser Young.
+
 ## Catálogo de atividades
 
 O catálogo completo inclui:
@@ -130,6 +140,31 @@ Consulte [Spawns raros](spawns-raros.md) para os ciclos e requisitos de doma.
   (**3.000** de XP) e **Mestre dos Haras** (**5.000** de XP e o título **the
   Master Breeder**), da criação de montarias raras, e **Death Rider** (domar o
   Skeletal Steed, com o título **the Death Rider**).
+
+## Pontos de Conquista (AP) no 3.0.0
+
+Toda conquista vale **Pontos de Conquista (AP)**. A janela de Conquistas mostra
+o seu total no topo e, em cada conquista, a recompensa (AP, XP, gold, pontos do
+Kharag e título) e uma dica ao passar o mouse com o progresso e onde fazer. O
+total conta também as conquistas que você já tinha.
+
+- Cada conquista feita a partir do 3.0.0 dá **40 pontos do Kharag por AP** e gold direto no banco: as que já pagavam gold continuam iguais, as outras pagam **400** de gold por AP. Conquistas anteriores não pagam o gold nem os pontos novos.
+- O `.rankings` ganhou a aba **Conquistas**, com os 10 personagens com mais AP e a sua posição; `.achievements top` abre direto nela. No empate, fica na frente quem chegou primeiro.
+- As conquistas lendárias são anunciadas ao servidor e no Discord, e todo título de conquista começa com "the".
+
+| Novas conquistas | Requisito | AP |
+|---|---|---|
+| Caçador, Carrasco e Terror de cada grupo de Slayer | **1.000**, **5.000** e **15.000** abates do grupo, contados a partir do 3.0.0 | 25, 50 e 100 |
+| Caçador, Carrasco e Exterminador de Britannia | As mesmas metas nos sete grupos | 50, 100 e 150 |
+| Maestrias aprendidas | **5**, **10**, **20** e **30** Maestrias | 10, 25, 50 e 100 |
+| Arcanos | **4**, **8**, **16** e **32** habilidades; as quatro de uma escola; as quatro escolas da luz ou da sombra | 10 a 100 |
+| Conjuntos | Completar grupos de conquistas existentes, como os seis Great Harts ou os seis bosses raros | 15 a 125 |
+| Faixas de AP | **500**, **1.500**, **3.000** e **4.500** AP | Sem AP |
+| Sociais | Vender no `.auction` ou no vendor, doar ao Kharag, caçar em party ou estar em guilda com jogador de outra conta | 500 XP e 1.000 gold cada |
+| Krampus | Minions, vitórias e baús roubados no raid de Natal | Varia |
+| Lux e Nox | **24** conquistas da guerra das cidades | Varia |
+
+Veja [Lux e Nox](lux-e-nox.md) e [Kharag](kharag.md).
 
 ## Limites
 

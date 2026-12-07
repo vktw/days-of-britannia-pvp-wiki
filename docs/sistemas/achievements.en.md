@@ -38,6 +38,16 @@ Compassion, Shame, Covetous, Orc Cave, and Despise, but they do not lock the
 achievement to those locations. After the eighth stage, the full catalogue
 unlocks. Existing profiles that already unlocked the catalogue keep access.
 
+In 3.0.0, **Bram, the Mentor**, east of the Britain bank, guides the Young
+through the path in the **Refuge of the Apprentice**, and the eight stages ask
+for **5** creatures each (formerly **10**); anyone who already had 5 or more
+completes them on login. Reptiles are now pointed to the swamp southeast of the
+Desert of Compassion and ettins near the Ice Dungeon. After the path come the
+**Apprentice's Cave** goals and seven achievements that teach the game, for
+**19** starting achievements in all; see
+[Start here](../primeiros-passos/index.md). For the
+Young, the full catalogue opens after those 19 or when they stop being Young.
+
 ## Activity catalogue
 
 The full catalogue includes:
@@ -128,6 +138,31 @@ See [Rare spawns](spawns-raros.md) for cycles and taming requirements.
   XP) and **Master Breeder** (**5,000** XP and the title **the Master
   Breeder**), from rare mount breeding, and **Death Rider** (taming the
   Skeletal Steed, with the title **the Death Rider**).
+
+## Achievement Points (AP) in 3.0.0
+
+Every achievement is worth **Achievement Points (AP)**. The Achievements window
+shows your total at the top and, on each achievement, its reward (AP, XP, gold,
+Kharag points and title) and a hover tip with progress and where to do it. The
+total also counts achievements you already had.
+
+- Each achievement earned from 3.0.0 on gives **40 Kharag points per AP** and gold straight to the bank: those that already paid gold stay the same, the others pay **400** gold per AP. Earlier achievements don't pay the new gold or points.
+- `.rankings` gained an **Achievements** tab with the 10 characters with the most AP and your own place; `.achievements top` opens it directly. In a tie, whoever got there first stands ahead.
+- Legendary achievements are announced to the server and on Discord, and every achievement title now starts with "the".
+
+| New achievements | Requirement | AP |
+|---|---|---|
+| Hunter, Scourge and Terror of each Slayer group | **1,000**, **5,000** and **15,000** kills of the group, counted from 3.0.0 | 25, 50 and 100 |
+| Hunter, Scourge and Bane of Britannia | The same goals in all seven groups | 50, 100 and 150 |
+| Masteries learned | **5**, **10**, **20** and **30** Masteries | 10, 25, 50 and 100 |
+| Arcana | **4**, **8**, **16** and **32** abilities; all four of a school; all four schools of light or shadow | 10 to 100 |
+| Sets | Completing groups of existing achievements, such as the six Great Harts or the six rare bosses | 15 to 125 |
+| AP tiers | **500**, **1,500**, **3,000** and **4,500** AP | No AP |
+| Social | Selling at `.auction` or a vendor, donating to Kharag, hunting in a party or sharing a guild with a player of another account | 500 XP and 1,000 gold each |
+| Krampus | Minions, victories and stolen chests in the Christmas raid | Varies |
+| Lux and Nox | **24** war of the cities achievements | Varies |
+
+See [Lux and Nox](lux-e-nox.md) and [Kharag](kharag.md).
 
 ## Limits
 

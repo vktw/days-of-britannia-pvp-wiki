@@ -1,0 +1,79 @@
+---
+description: "Sharks of Britannia: shark maps, the weekly shark, harpoon, net, trophy, tank, leather and bait."
+---
+
+# Sharks of Britannia
+
+Patch 3.0.0 brought three sharks: the **blue shark**, the **hammerhead** and
+the **Britannian shark**. They only swim and never roam the world: you reach
+them by boat.
+
+| Shark | How to find it | Threat | Leather |
+|---|---|---|---|
+| Blue shark | Shark map | Deadly | 3 |
+| Hammerhead | Shark map | Deadly | 3 |
+| Britannian shark | Weekly event | Legendary | 6 |
+
+## Shark map
+
+- Fishing with the **Driftseeker Pole** from a boat over deep water at **100.0** Fishing has a **0.01%** chance to bring up a map in a bottle: **75%** blue and **25%** hammerhead.
+- In the **Fortune Tide** the chance is **0.3%**, one map per tide on the whole shard, and everyone is told who fished it.
+- Open the bottle in your backpack to take out the map. It shows the spot and coordinates, can be traded and never expires.
+- With the map in your backpack, cast the Driftseeker into the water within **8 tiles** of the spot, from a boat: the shark takes the line and stays for **20 minutes**.
+
+A **raw shark steak** is bait, not food: double-click it and for **1 hour**
+your chance to fish up a map is **6x** (blue), **9x** (hammerhead) or **12x**
+(Britannian). The Fortune Tide still gives one map per tide, and a new bait
+replaces the old one.
+
+## Britannian shark
+
+Once a week the Britannian shark appears on Felucca's open sea. The notice
+never says where, but the world map shows its region. It moves to other waters
+every **12 hours** unless someone is fighting it.
+
+## How to fight
+
+Sharks strike back at range: whoever hurts one from outside its bite gets leapt
+at and bitten up to **8 tiles** away. If nobody who hurts it is in reach, it
+dives and comes back at full health.
+
+The **shark harpoon** is a Spear made at **101.0** Blacksmithy from **500**
+bronze ingots and **200** boards. It deals **25%** more damage to sharks and is
+an ordinary Spear against anything else.
+
+## Loot
+
+- Every shark leaves its leather and a raw steak, and may leave a clothing dye in its species' hue: **5%** (blue), **10%** (hammerhead) or **25%** (Britannian).
+- When the harpoon lands the last blow, the corpse may hold the **head trophy** deed: **20%** blue, **30%** hammerhead and always the Britannian. It hangs on a house wall, facing south or east, with the hunter's name and the date.
+
+## Shark leather armor
+
+At **101.0** Tailoring, shark leather makes the six leather armor pieces with
+the same leather cost as plain leather armor (gorget 4, cap 4, gloves 4,
+sleeves 6, leggings 8, tunic 9), never failing and with a chance of
+Exceptional. Pieces come in the shark's hue with plain leather's durability.
+
+| Leather | Armor Rating equal to | Creature magic damage reduction |
+|---|---|---|
+| Blue shark | Bloodrock | 1% per piece |
+| Hammerhead | Blackrock | 2% per piece |
+| Britannian shark | Mythril | 3% per piece |
+
+The reduction works in PvM only and shows on the piece and in the Hunter's Compendium,
+under Magic Damage Resistance, as "+N% Armor".
+
+## Capturing alive and the tank
+
+- The **shark net** is sold by the Fisherman for **5,000** gold. With **101.0** effective Fishing and the shark at a quarter of its health or less, within **6 tiles**, cast the net: **50%** (blue), **40%** (hammerhead) or **30%** (Britannian) to take it alive. Each try spends the net, and a failure puts the shark back at half health.
+- A map's shark can be netted only by the map's user and their party, once; the event shark once by each person.
+- A captured shark becomes a statuette in its species' hue. It can be traded, never becomes a pet and only goes in a tank.
+- The **shark tank** is made at **101.0** effective Carpentry from **200,000** iron ingots and **100,000** wood (boards or logs), from your backpack, commodity deeds in your backpack or the house's Resource Chest with crafting on. One per house, facing south or east.
+- If the tank is removed or the house is sold or falls, the shark goes to the owner's bank as a statuette; if the house falls, the tank's deed goes there too.
+
+## Keep exploring
+
+- [Houses](casas.md)
+- [Tailoring](../craft/tailoring.md)
+- [Threat Rating](../mundo/threat-rating.md)
+- [Patch notes](../patches.md)

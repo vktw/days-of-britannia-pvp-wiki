@@ -112,6 +112,32 @@ Titan, Windrunner Robe, and Sage's Robe for **80** points, the Thieving Cape
 for **100**, and the Trailseeker Cloak for **90**. Auctions for delivered
 items start at **100 gp** and rise by **100** (previously **500**).
 
+## Tabbed shop and 3.0.0 additions
+
+Kharag's shop now has tabs: **Elixirs**, **Tools**, **Dyes and Marks**,
+**Decoration**, **Mounts** and **Upgrades**, each from cheapest to dearest,
+with your balance on top. The exchange confirmation lets you choose the
+quantity (**1**, **2**, **5** or **10**) of items such as draughts and dyes,
+with the total cost already added up.
+
+| Reward | Points | Effect |
+|---|---|---|
+| Stable slot | 10,000, 20,000 and 40,000 | Up to three per character, bought in order; each is one more creature in your stable, for good |
+| Kharag's Backpack | 25,000 | **+25** backpack items, once per character; stacks with the Reinforced Backpack Kit up to **175** items |
+| Tome of Expertise of your choice | 2,500 | **+5.0** in a skill of your choice among those a tome teaches, craft and harvest included |
+| Armored horse | 120,000 | Charger of the Fallen art; the statuette releases a tamed horse with a plain horse's stats |
+| Ore armored horse | 135,000–240,000 | Bronze, Shadow, Silver, Gold, Bloodrock, Blackrock, Mythril and Brittanium, in the ore's color |
+
+Achievements earned from 3.0.0 on also give **40** Kharag points per AP. See
+[Achievements](achievements.md).
+
+### Fidelity titles
+
+Kharag counts the points you earn from 3.0.0 on, through donations, Aldric's
+craft orders, the Hall of Echoes and achievements, and shows the count in his
+window. **100,000** points give the title **Friend of Kharag**, and **500,000**
+the title **the Heart of the Earth** above your name.
+
 ## Keep exploring
 
 See [Craft](../craft/index.md), [PvM Mastery](pvm-mastery.md), and

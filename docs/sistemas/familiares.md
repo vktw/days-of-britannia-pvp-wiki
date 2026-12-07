@@ -1,0 +1,73 @@
+---
+description: "Familiares de PvM: Comes Ignis e Comes Vacui, fragmentos, níveis, Liber Comitum e como vincular com Orsolya."
+---
+
+# Familiares
+
+No 3.0.0, todo caçador pode ter um **familiar de PvM**: um companheiro que luta
+ao seu lado contra criaturas e cresce com as suas caçadas.
+
+## Como conseguir
+
+**Orsolya Vanthe**, a Guardiã dos Vínculos, fica no Safe Haven de Nujel'm. Ela
+vincula um familiar a quem carrega o **Magnum Opus** do Códice do Caçador.
+
+| Familiar | Elemento | Ponto forte | Fragmento |
+|---|---|---|---|
+| **Comes Ignis** | Fogo | Causa mais dano | Fragmentum Ignis |
+| **Comes Vacui** | Vazio | Toma menos dano | Fragmentum Vacui |
+
+Cada familiar custa **100** fragmentos da linha dele e **250.000** de gold,
+o primeiro e o segundo, tirados da mochila e do banco. Orsolya vincula na hora,
+sem prova. O familiar vem com o **Liber Comitum**, um livro abençoado; se
+perder o livro, Orsolya dá outro de graça. O livro aceita encadernação, como o
+Slayer's Codex e o Hunter's Compendium.
+
+## Fragmentos
+
+Os fragmentos empilham e podem ser negociados.
+
+- **Fragmentum Ignis** cai das criaturas fracas aos Arcanos da luz: mortos-vivos, aracnídeos, répteis e abissais.
+- **Fragmentum Vacui** cai das criaturas fracas aos Arcanos da sombra: humanoides, fadas e elementais.
+- Os bosses raros dão **5** fragmentos a cada jogador que os feriu.
+- Orsolya troca um pergaminho dos Arcanos por **3** fragmentos da linha dele.
+
+Com o familiar vinculado, dois cliques em um fragmento da linha dele na mochila
+dão **+1** nível temporário por **60 minutos** de jogo, até **+10** ao mesmo
+tempo, cada fragmento com o seu tempo. O familiar fica mais forte, mas não muda
+de forma antes do nível dele.
+
+## Como ele luta
+
+- Luta só contra criaturas: nenhum jogador o ataca, ele não ataca jogadores e você passa por cima dele sem esforço.
+- Segue você em viagens, um pouco mais rápido que você, a pé ou montado.
+- Some no PvP, nas arenas e no Safe Haven, e volta quando você sai.
+- Não ocupa vaga de seguidor. Se cair, volta ao seu lado em **1 minuto**.
+- Conta na sua party para as Arcanas: as marcas suas e da sua party aumentam o dano dele, e as curas e escudos de área das Arcanas também o alcançam.
+
+Dois cliques no familiar ou no livro abrem a janela dele: chamar, dispensar,
+trocar de familiar, comprar níveis, renomear e escolher o modo. No modo
+**próprio** ele protege você e entra na sua luta; no modo **comandado** ele
+obedece às ordens de pet. Trocas e chamados só funcionam fora de combate.
+
+## Níveis
+
+O familiar recebe uma cópia do XP de PvM das suas caçadas quando está perto de
+você e sobe de nível **sem limite**, pagando com gold no Liber Comitum, como no
+Códice do Caçador. Ele ganha vida, dano, armadura, resistência e skills de luta
+a cada nível:
+
+| Nível | Forma | Força aproximada |
+|---|---|---|
+| 1 | Nascens | Luta como um Nightmare |
+| 50 | Vigilans | Luta como um dragão |
+| 100 | Potens | Luta como um Cu Sidhe, e segue crescendo |
+
+O familiar também pode ganhar um nome dado por você.
+
+## Continue explorando
+
+- [Arcanos](arcana.md)
+- [Slayer's Codex](slayers-codex.md)
+- [Caça PvM](caca-pvm.md)
+- [Patch notes](../patches.md)
