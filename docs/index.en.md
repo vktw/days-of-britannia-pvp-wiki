@@ -36,6 +36,47 @@ hide:
   <a class="dob-landing-stat" href="patches/"><strong>Vinculum</strong><small>Latest update</small></a>
 </section>
 
+<section class="dob-landing-section dob-patch-highlight" aria-labelledby="dob-landing-patch">
+  <span class="dob-landing-kicker">New in patch 3.0</span>
+  <h2 id="dob-landing-patch" class="dob-landing-section__title">Vinculum is here</h2>
+  <p class="dob-patch-highlight__lede">Familiars, faction war, the PvM Rogue and sharks, plus achievements with points, new Kharag rewards and a guided start for newcomers.</p>
+  <ul class="dob-relief dob-patch-highlight__cards">
+    <li>
+      <a href="sistemas/familiares/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3c2 3 5 4.5 5 9a5 5 0 0 1-10 0c0-2.2 1-3.6 2-4.6.3 1.6 1.2 2.6 2.3 2.6C11 8 11 5.5 12 3Z"/><path d="M12 21v-3"/></svg>
+        <strong>Familiars</strong>
+        <p>Bind Comes Ignis or Comes Vacui: a companion that fights at your side in PvM and levels up without a cap.</p>
+        <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
+      </a>
+    </li>
+    <li>
+      <a href="sistemas/lux-e-nox/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16Z" fill="currentColor"/></svg>
+        <strong>Lux and Nox</strong>
+        <p>The war of the cities: pick a side, take the altars in 20-minute battles and rule a Felucca city.</p>
+        <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
+      </a>
+    </li>
+    <li>
+      <a href="sistemas/ladino/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11c3-3 15-3 18 0"/><path d="M6 10.5c0-3 2.7-6.5 6-6.5s6 3.5 6 6.5"/><circle cx="9" cy="15" r="2"/><circle cx="15" cy="15" r="2"/><path d="M11 15h2"/></svg>
+        <strong>PvM Rogue</strong>
+        <p>Steal from Felucca's creatures without crime, open Smuggler's Strongboxes and raise nine Rogue Masteries.</p>
+        <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
+      </a>
+    </li>
+    <li>
+      <a href="sistemas/tubaroes/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 16c2.5 2 5 2 7.5 0s5-2 7.5 0 3.5 1.5 5 1"/><path d="M5 13c2-4 6-8 11-9-1 3-1 6 1 9"/></svg>
+        <strong>Sharks of Britannia</strong>
+        <p>Fish up the map, call the shark from your boat and come back with a trophy, shark leather armor or a house tank.</p>
+        <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
+      </a>
+    </li>
+  </ul>
+  <p class="dob-patch-highlight__notes"><a href="patches/">Read the patch notes <span aria-hidden="true">→</span></a></p>
+</section>
+
 <section class="dob-landing-section" aria-labelledby="dob-landing-pillars">
   <span class="dob-landing-kicker">Why play</span>
   <h2 id="dob-landing-pillars" class="dob-landing-section__title">What makes DoB different</h2>

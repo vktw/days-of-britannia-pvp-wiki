@@ -36,6 +36,47 @@ hide:
   <a class="dob-landing-stat" href="patches/"><strong>Vinculum</strong><small>Última atualização</small></a>
 </section>
 
+<section class="dob-landing-section dob-patch-highlight" aria-labelledby="dob-landing-patch">
+  <span class="dob-landing-kicker">Novo no patch 3.0</span>
+  <h2 id="dob-landing-patch" class="dob-landing-section__title">Vinculum chegou</h2>
+  <p class="dob-patch-highlight__lede">Familiares, guerra de facções, ladino de PvM e tubarões, além de conquistas com pontos, novidades no Kharag e um começo guiado para quem chega.</p>
+  <ul class="dob-relief dob-patch-highlight__cards">
+    <li>
+      <a href="sistemas/familiares/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3c2 3 5 4.5 5 9a5 5 0 0 1-10 0c0-2.2 1-3.6 2-4.6.3 1.6 1.2 2.6 2.3 2.6C11 8 11 5.5 12 3Z"/><path d="M12 21v-3"/></svg>
+        <strong>Familiares</strong>
+        <p>Vincule o Comes Ignis ou o Comes Vacui: um companheiro que luta ao seu lado no PvM e sobe de nível sem limite.</p>
+        <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
+      </a>
+    </li>
+    <li>
+      <a href="sistemas/lux-e-nox/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16Z" fill="currentColor"/></svg>
+        <strong>Lux e Nox</strong>
+        <p>A guerra das cidades: escolha um lado, tome os altares em batalhas de 20 minutos e domine uma cidade de Felucca.</p>
+        <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
+      </a>
+    </li>
+    <li>
+      <a href="sistemas/ladino/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11c3-3 15-3 18 0"/><path d="M6 10.5c0-3 2.7-6.5 6-6.5s6 3.5 6 6.5"/><circle cx="9" cy="15" r="2"/><circle cx="15" cy="15" r="2"/><path d="M11 15h2"/></svg>
+        <strong>Ladino de PvM</strong>
+        <p>Furte criaturas de Felucca sem crime, abra Caixas de Contrabando e suba nove Maestrias de Ladino.</p>
+        <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
+      </a>
+    </li>
+    <li>
+      <a href="sistemas/tubaroes/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 16c2.5 2 5 2 7.5 0s5-2 7.5 0 3.5 1.5 5 1"/><path d="M5 13c2-4 6-8 11-9-1 3-1 6 1 9"/></svg>
+        <strong>Tubarões de Britannia</strong>
+        <p>Pesque o mapa, chame o tubarão de barco e volte com troféu, armadura de couro de tubarão ou um tanque para a casa.</p>
+        <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
+      </a>
+    </li>
+  </ul>
+  <p class="dob-patch-highlight__notes"><a href="patches/">Ler as notas do patch <span aria-hidden="true">→</span></a></p>
+</section>
+
 <section class="dob-landing-section" aria-labelledby="dob-landing-pillars">
   <span class="dob-landing-kicker">Por que jogar</span>
   <h2 id="dob-landing-pillars" class="dob-landing-section__title">O que faz o DoB diferente</h2>
