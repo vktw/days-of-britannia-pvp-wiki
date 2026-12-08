@@ -17,6 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          # Full history: hooks/seo.py reads each page's last commit date for
+          # the sitemap <lastmod>. On a shallow clone it omits lastmod.
+          fetch-depth: 0
 
       - uses: actions/setup-python@v7
         with:

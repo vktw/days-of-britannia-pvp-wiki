@@ -1,9 +1,10 @@
 {% extends "base.html" %}
 
 {% block extrahead %}
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+  {#- Fontes servidas pelo próprio site (docs/stylesheets/fonts.css). -#}
+  <link rel="preload" href="{{ 'assets/fonts/dm-sans-latin.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ 'assets/fonts/big-shoulders-display-latin.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ 'stylesheets/fonts.css' | url }}?v=20261208.1">
   {% if not page.canonical_url and config.site_url %}
     <link rel="canonical" href="{{ config.site_url.rstrip('/') }}{{ page.url }}">
   {% endif %}

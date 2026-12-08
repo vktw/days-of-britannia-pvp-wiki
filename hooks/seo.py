@@ -4,15 +4,19 @@ mkdocs-static-i18n 1.3.1 writes per-page hreflang links as relative paths that
 Material renders without the site_url separator (for example
 ``https://dobshard.comarena/``). This hook rewrites those links from the page
 URL, aligns ``html lang`` with hreflang, points compatibility stubs at their
-canonical pages, and adds breadcrumbs plus social/structured metadata. It does
-not change the build pipeline or any theme template.
+canonical pages, and adds breadcrumbs plus social/structured metadata
+(wiki titles carry "Ultima Online", one preview image per section). After the
+build it drops compatibility stubs from the sitemap, sets <lastmod> from git,
+and writes the .htaccess that redirects the old broken "/en<path>" URLs.
 """
 
 from __future__ import annotations
 
+import gzip
 import html
 import json
 import re
+import subprocess
 from pathlib import Path
 from urllib.parse import urljoin
 
@@ -20,7 +24,27 @@ ROOT = Path(__file__).resolve().parents[1]
 OVERRIDES = json.loads((ROOT / "scripts" / "seo_config.json").read_text(encoding="utf-8"))
 
 SITE_NAME = "Days of Britannia Wiki"
-OG_IMAGE = "assets/card-britannia-exploration.webp?v=20260813.1"
+# Wiki pages: "<page> - Ultima Online | Days of Britannia". Players search for
+# "<skill/system> ultima online", so the game name goes next to the topic.
+TITLE_SUFFIX = f" - {SITE_NAME}"
+WIKI_TITLE_SUFFIX = " - Ultima Online | Days of Britannia"
+WIKI_TITLE_SUFFIX_SHORT = " | Days of Britannia"
+# Link preview image (Discord, WhatsApp, redes sociais) per top-level section,
+# 1200x630 JPEG in docs/assets/og/. Anything not listed uses "wiki".
+OG_VERSION = "20261208"
+OG_SECTIONS = {
+    "primeiros-passos": "primeiros-passos",
+    "combate": "combate",
+    "arena": "combate",
+    "craft": "craft",
+    "itens": "craft",
+    "mundo": "mundo",
+    "sistemas": "sistemas",
+    "sistemas-desativados": "sistemas",
+    "patches": "patches",
+    "proximo-patch": "patches",
+}
+OG_SIZE = (1200, 630)
 SECTIONS = {
     "pt-BR": {
         "primeiros-passos": "Primeiros passos",
@@ -214,12 +238,23 @@ def on_post_page(output: str, page, config, **kwargs) -> str:
     locale = "en_US" if is_en else "pt_BR"
     alternate_locale = "pt_BR" if is_en else "en_US"
     is_home = base == "" and not target
-    image = _absolute(site_url, HOME_IMAGE if is_home else OG_IMAGE)
+    section = base.split("/", 1)[0] if base else ""
+    og_name = OG_SECTIONS.get(section, "wiki")
+    image = _absolute(site_url, HOME_IMAGE if is_home else f"assets/og/{og_name}.jpg?v={OG_VERSION}")
+    if not target and page.file and page.file.abs_src_path:
+        _SITEMAP_SOURCES[_local_path(f"{base}/" if base else "", is_en)] = page.file.abs_src_path
+    crumb_title = title.removesuffix(TITLE_SUFFIX)
     if is_home:
         title = HOME_TITLE[lang]
-        output = TITLE_RE.sub(f"<title>{html.escape(title)}</title>", output, count=1)
+    elif title.endswith(TITLE_SUFFIX):
+        topic = crumb_title
+        if topic in ("Visão geral", "Overview") and section in SECTIONS[lang]:
+            # Section landing pages share the nav label "Visão geral"; name the section.
+            topic = SECTIONS[lang][section]
+        suffix = WIKI_TITLE_SUFFIX_SHORT if "ultima online" in topic.lower() else WIKI_TITLE_SUFFIX
+        title = f"{topic}{suffix}"
+    output = TITLE_RE.sub(lambda _: f"<title>{html.escape(title)}</title>", output, count=1)
 
-    crumb_title = title.removesuffix(f" - {SITE_NAME}")
     crumbs = _breadcrumbs(base, is_en, site_url, crumb_title, canonical, lang) if base and ARTICLE_MARKER in output else []
     if crumbs:
         esc = lambda value: html.escape(value, quote=True)
@@ -245,8 +280,8 @@ def on_post_page(output: str, page, config, **kwargs) -> str:
         f'<meta property="og:title" content="{esc(title)}">',
         f'<meta property="og:description" content="{esc(description)}">',
         f'<meta property="og:image" content="{esc(image)}">',
-        f'<meta property="og:image:width" content="{1600 if is_home else 1536}">',
-        f'<meta property="og:image:height" content="{899 if is_home else 1024}">',
+        f'<meta property="og:image:width" content="{1600 if is_home else OG_SIZE[0]}">',
+        f'<meta property="og:image:height" content="{899 if is_home else OG_SIZE[1]}">',
         f'<meta name="twitter:title" content="{esc(title)}">',
         f'<meta name="twitter:description" content="{esc(description)}">',
         f'<meta name="twitter:image" content="{esc(image)}">',
@@ -263,3 +298,80 @@ def on_post_page(output: str, page, config, **kwargs) -> str:
     ]
     head_block = "    " + "\n    ".join(tags) + "\n  "
     return output.replace("</head>", f"{head_block}</head>", 1)
+
+
+# --- Sitemap and legacy redirects -------------------------------------------
+
+# Site-relative URL ("", "en/", "combate/", "en/combate/") -> Markdown source,
+# filled by on_post_page for every canonical page. Not cleared between builds:
+# mkdocs-static-i18n runs one build pass per language into the same dict.
+_SITEMAP_SOURCES: dict[str, str] = {}
+URL_BLOCK_RE = re.compile(r"\s*<url>.*?</url>", re.S)
+LOC_RE = re.compile(r"<loc>([^<]+)</loc>")
+
+# Before the 2026-11-22 hreflang fix, English links were published as
+# "https://dobshard.comen<path>", which Google still crawls as /encombate/,
+# /ensistemas/wild-hunt/ and so on. Send those to /en/<path> with a 301.
+# Real files and folders (anything that exists on the server) are untouched.
+HTACCESS = """# Gerado por hooks/seo.py (on_post_build). Nao editar no servidor.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^en([a-z].*)$ /en/$1 [R=301,L]
+</IfModule>
+"""
+
+
+def _git_dates(paths: list[str]) -> dict[str, str]:
+    """Last commit date (YYYY-MM-DD) per source file; empty on shallow clones."""
+    try:
+        shallow = subprocess.run(
+            ["git", "rev-parse", "--is-shallow-repository"],
+            cwd=ROOT, capture_output=True, text=True, check=True,
+        ).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return {}
+    if shallow != "false":
+        return {}
+    dates: dict[str, str] = {}
+    for path in paths:
+        result = subprocess.run(
+            ["git", "log", "-1", "--format=%cs", "--", path],
+            cwd=ROOT, capture_output=True, text=True,
+        )
+        if result.returncode == 0 and result.stdout.strip():
+            dates[path] = result.stdout.strip()
+    return dates
+
+
+def on_post_build(config, **kwargs) -> None:
+    site_dir = Path(config["site_dir"])
+    site_url = config.get("site_url") or ""
+    (site_dir / ".htaccess").write_text(HTACCESS, encoding="utf-8")
+
+    sitemap = site_dir / "sitemap.xml"
+    if not site_url or not sitemap.exists():
+        return
+    base = site_url if site_url.endswith("/") else f"{site_url}/"
+    dates = _git_dates(sorted(set(_SITEMAP_SOURCES.values())))
+
+    def rewrite(match: re.Match[str]) -> str:
+        block = match.group(0)
+        loc = LOC_RE.search(block)
+        if not loc or not loc.group(1).startswith(base):
+            return block
+        path = loc.group(1)[len(base):]
+        source = _SITEMAP_SOURCES.get(path)
+        if source is None:
+            # Compatibility stubs canonicalize to another page: keep them out.
+            return ""
+        block = re.sub(r"\s*<changefreq>[^<]*</changefreq>", "", block)
+        if source in dates:
+            return re.sub(r"<lastmod>[^<]*</lastmod>", f"<lastmod>{dates[source]}</lastmod>", block)
+        return re.sub(r"\s*<lastmod>[^<]*</lastmod>", "", block)
+
+    text = URL_BLOCK_RE.sub(rewrite, sitemap.read_text(encoding="utf-8"))
+    sitemap.write_text(text, encoding="utf-8")
+    with gzip.open(site_dir / "sitemap.xml.gz", "wb") as handle:
+        handle.write(text.encode("utf-8"))
