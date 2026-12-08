@@ -4005,3 +4005,14 @@ body:has(.dob-landing-hero--v2) .md-container::before {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.md-typeset .dob-patch-highlight__cards .dob-patch-highlight__img {
+  display: block;
+  width: calc(100% + 2.4rem);
+  max-width: none;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: -1.1rem -1.2rem 0.9rem;
+  border-radius: 6px 6px 0 0;
+  object-fit: cover;
+}

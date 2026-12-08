@@ -43,7 +43,7 @@ hide:
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
       <a href="sistemas/familiares/">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3c2 3 5 4.5 5 9a5 5 0 0 1-10 0c0-2.2 1-3.6 2-4.6.3 1.6 1.2 2.6 2.3 2.6C11 8 11 5.5 12 3Z"/><path d="M12 21v-3"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-3-familiares.webp?v=20261208" alt="Comes Ignis, of fire, and Comes Vacui, of the void, beside two mounted players in front of a cave" width="960" height="540" loading="lazy">
         <strong>Familiars</strong>
         <p>Bind Comes Ignis or Comes Vacui: a companion that fights at your side in PvM and levels up without a cap.</p>
         <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
@@ -51,7 +51,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/lux-e-nox/">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16Z" fill="currentColor"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-3-lux-nox.webp?v=20261208" alt="Lux riders in gold and Nox riders in blue fighting over an altar in the war of the cities" width="960" height="540" loading="lazy">
         <strong>Lux and Nox</strong>
         <p>The war of the cities: pick a side, take the altars in 20-minute battles and rule a Felucca city.</p>
         <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
@@ -59,7 +59,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/ladino/">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11c3-3 15-3 18 0"/><path d="M6 10.5c0-3 2.7-6.5 6-6.5s6 3.5 6 6.5"/><circle cx="9" cy="15" r="2"/><circle cx="15" cy="15" r="2"/><path d="M11 15h2"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-3-ladino.webp?v=20261208" alt="Two mounted rogues stealing from a red dragon in a Felucca forest" width="960" height="540" loading="lazy">
         <strong>PvM Rogue</strong>
         <p>Steal from Felucca's creatures without crime, open Smuggler's Strongboxes and raise nine Rogue Masteries.</p>
         <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
@@ -67,7 +67,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/tubaroes/">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 16c2.5 2 5 2 7.5 0s5-2 7.5 0 3.5 1.5 5 1"/><path d="M5 13c2-4 6-8 11-9-1 3-1 6 1 9"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-3-tubaroes.webp?v=20261208" alt="Players on a boat at sea with a shark swimming beside the hull" width="960" height="540" loading="lazy">
         <strong>Sharks of Britannia</strong>
         <p>Fish up the map, call the shark from your boat and come back with a trophy, shark leather armor or a house tank.</p>
         <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
