@@ -17,7 +17,7 @@ theme:
   palette:
     scheme: dob
 extra:
-  dob_version: "2.11.0"
+  dob_version: "3.0.0"
   # Temporadas mensais da home (selo do topo, cartão da temporada e linha do
   # tempo). Ordem cronológica. Datas no fuso de Brasília; a página escolhe a
   # temporada ativa pela data do visitante, então a troca de mês não exige
@@ -89,9 +89,11 @@ extra:
         pt:
           - Os jogadores doam lingotes à árvore de Nujel'm e liberam bônus globais juntos.
           - Com 100 ou mais de Stealing, dá para roubar os três baús do acampamento do Krampus durante o raid.
+          - Amigo secreto de volta no 3.0.0: inscreva-se com o Christmas Keeper até 15/12; o Papai Noel entrega no banco no dia 24.
         en:
           - Players donate ingots to the Nujel'm tree and unlock global bonuses together.
           - With 100 or more Stealing, you can rob the three chests in Krampus's camp during the raid.
+          - Secret santa is back in 3.0.0: sign up with the Christmas Keeper by Dec 15; Santa delivers to your bank on the 24th.
       boss:
         name: Krampus
         pt: No castelo em Dagger Isle. Cerca de 250 minions mortos chamam o raid, no máximo um a cada 12 horas. Vença os bodes para abrir os portões; no salão, os presentes explodem.
@@ -106,7 +108,7 @@ extra:
           pt: Montaria preta (hue 1175), prêmio por 620.000 pontos doados à árvore.
           en: Black mount (hue 1175), awarded for 620,000 points donated to the tree.
 extra_css:
-  - stylesheets/extra.css?v=20261124.2
+  - stylesheets/extra.css?v=20261208.1
 extra_javascript:
   - scripts/blacksmith.js?v=20260906.1
   - scripts/dob.js?v=20261123.2
@@ -138,6 +140,11 @@ plugins:
             Nujelm Safe Haven: Nujelm Safe Haven
             Spawns raros: Rare spawns
             Chamado da Podridão: "The Rot's Call"
+            Familiares: Familiars
+            Ladino de PvM: PvM Rogue
+            Tubarões de Britannia: Sharks of Britannia
+            Acampamento de Camping: Camping fire
+            Lux e Nox: Lux and Nox
             Whispers of Britannia: Whispers of Britannia
             PvP: PvP
             Como funciona o PvP: How PvP works
@@ -228,6 +235,8 @@ nav:
           - Mapas do Tesouro: sistemas/mapas-tesouro.md
           - Slayer's Codex: sistemas/slayers-codex.md
           - Arcanos: sistemas/arcana.md
+          - Familiares: sistemas/familiares.md
+          - Ladino de PvM: sistemas/ladino.md
           - Recompensas PvM: itens/recompensas-pvm.md
           - Tomes of Expertise: sistemas/tomes-expertise.md
       - Mundo e eventos:
@@ -236,6 +245,8 @@ nav:
           - Chamado da Podridão: sistemas/chamado-da-podridao.md
           - Bonsais: sistemas/bonsais.md
           - Whispers of Britannia: sistemas/whispers-britannia.md
+          - Tubarões de Britannia: sistemas/tubaroes.md
+          - Acampamento de Camping: sistemas/camping.md
           - Nujelm Safe Haven: mundo/nujelm.md
           - Threat Rating: mundo/threat-rating.md
       - Temporadas:
@@ -251,6 +262,7 @@ nav:
           - Royal Banking Charter: sistemas/royal-banking-charter.md
       - Arena e treino:
           - Arena e treinamento: arena.md
+          - Lux e Nox: sistemas/lux-e-nox.md
           - Free-for-All: sistemas/free-for-all.md
           - Hall of Echoes: sistemas/hall-of-echoes.md
   # Os URLs mundo/ permanecem estáveis para links publicados; o antigo hub

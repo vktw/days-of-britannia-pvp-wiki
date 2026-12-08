@@ -101,13 +101,23 @@ pets ou summons de jogadores, nem em quem você cura.
 | **Corda Sibilante** | Reptilian | Pode adiantar um disparo em **1 segundo**, sem passar do piso de **1,25 segundo**. |
 | **Estopim da Ira** | Elemental | Pode disparar uma **Explosion** na criatura ao acertar com uma arma. |
 | **Carne Indômita** | Undead | Um golpe de criatura de **10** ou mais pode curar você como **Greater Heal**, no máximo a cada **4 segundos**. |
-| **Desafio à Morte** | Abyssal | Pode recusar uma morte causada por criatura e devolver metade da vida, no máximo a cada **10 minutos**. |
+| **Desafio à Morte** | Abyssal | Pode recusar uma morte causada por criatura e devolver metade da vida, no máximo a cada **5 minutos** (eram **10** até o 2.11.0). |
 | **Mãos de Campanha** | Fey | Aumenta a cura de bandagens em combate PvM. |
 | **Fio da Tecelã** | Arachnid | Pode deixar uma magia nociva de Magery mirada em uma criatura pronta **1 segundo** antes; não afeta magias de área, viagem ou cura. |
 
 Elas têm chance de **0,03%** por criatura do grupo, **2%** no scroll
 garantido de boss e um décimo da chance das outras Maestrias em joias e no
 Treasure Scroll of Knowledge.
+
+No 3.0.0, as Maestrias Lendárias ficaram mais fortes. **Estopim da Ira**
+começa em **15%** de chance (antes **5%**); **Lâmina Fugaz**, **Corda
+Sibilante**, **Fio da Tecelã**, **Carne Indômita** e **Mãos de Campanha**
+começam em **25%**. Todas sobem **0,5%** por nível até o nível 10 e depois
+seguem a curva das outras Maestrias. **Desafio à Morte** começa em **25%**,
+sobe **0,25%** por nível e chega a **90%** no nível 261. Quem já as tinha ganhou
+os números novos no mesmo nível. **Spell Damage Increase**, **Relentless
+Focus** e **Focused Hunter** também aumentam o dano do Hit Lightning e da Explosion do
+Estopim da Ira.
 
 ## Sacrifício de joias no 2.7.1
 

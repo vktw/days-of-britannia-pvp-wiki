@@ -104,7 +104,7 @@ cada stat efetivo até 120.
 
 ### Skills iniciais em 100.0
 
-Novos personagens começam com estas oito skills centrais em **100.0**:
+Novos personagens começam com estas nove skills centrais em **100.0**:
 
 - Swords
 - Tactics
@@ -114,8 +114,9 @@ Novos personagens começam com estas oito skills centrais em **100.0**:
 - Meditation
 - Focus
 - Resisting Spells
+- Wrestling (desde o 3.0.0)
 
-As skills específicas da profissão continuam sendo atribuídas separadamente.
+Desde o 3.0.0, todas as outras skills começam em **30.0**. As skills específicas da profissão continuam sendo atribuídas separadamente.
 Personagens existentes preservam seus valores; esta mudança não reduz skills já
 salvas.
 
@@ -136,9 +137,10 @@ O personagem começa com:
 - 10.000 gold, somente para o primeiro personagem elegível por IP.
 - Um **Starter PvP Iron kit** comum e lootável, com armor Regular, armas, Black
   Staff e suprimentos. O kit não inclui joias nem bag de potions.
-- 15 Heal Potions normais diretamente na mochila.
+- 15 Greater Heal Potions diretamente na mochila, que curam **40** de vida.
+- O **Códice do Caçador** com a escola **Ignis**: Pluvia Ignea já vem na barra de Arcanos e o Magnum Opus na mochila.
 
-O Starter kit e as 15 Heal Potions são itens comuns e podem ser perdidos no
+O Starter kit e as 15 poções de cura são itens comuns e podem ser perdidos no
 loot. Spellbook, Runebook, cavalo e gold inicial continuam vinculados ao
 personagem que os recebe. O starter gold pode pagar compras de NPC, não vira
 gold da conta e não financia Player Vendors.
@@ -180,30 +182,34 @@ Newcomers.
 Ocllo continua sendo uma cidade de Felucca sem guards, mas não é mais o ponto
 seguro do shard.
 
-### 3. Siga as Achievements iniciais
+### 3. Siga o Bram e as conquistas iniciais
 
-Antes de investir em uma build, abra `.achievements` e siga a trilha recomendada
-pelo jogo. As oito etapas iniciais são sequenciais:
+No primeiro login, uma janela de **primeiros passos** explica o Códice do
+Caçador e a Ignis, e uma seta leva ao cemitério de Britain. Cace dez criaturas
+usando Pluvia Ignea e procure **Maelis Greyveil** no Safe Haven de Nujel'm para
+ganhar **5.000** de XP de Ignis e o título the Initiate. Enquanto Pluvia Ignea
+for sua única habilidade, ainda no nível 1, você pode trocar a Ignis uma vez,
+de graça, por outra primeira escola com a Maelis.
 
-- **First Hunt:** derrote 10 criaturas Undead.
-- **Troll Hunter:** depois da primeira etapa, derrote 10 criaturas Humanoid.
-- **Scaled Hunter:** depois da segunda, derrote 10 criaturas Reptilian.
-- **Scorpion Hunter:** depois da terceira, derrote 10 Scorpions elegíveis.
-- **Earth Elemental Hunter:** depois da quarta, derrote 10 Earth Elementals
-  elegíveis.
-- **Harpy Hunter:** depois da quinta, derrote 10 Harpies elegíveis.
-- **Orc Hunter:** depois da sexta, derrote 10 Orcs elegíveis.
-- **Ettin Hunter:** depois da sétima, derrote 10 Ettins elegíveis.
+**Bram, o Mentor**, fica na rua a leste do banco de Britain, com um ponto de
+exclamação dourado acima da cabeça. Dois cliques nele abrem a janela dele: ele
+veste o seu kit inicial e leva você de graça ao **Refúgio do Aprendiz**, uma
+caverna onde nenhum jogador ataca e ninguém morre. Lá ele chama as criaturas
+de cada uma das oito conquistas iniciais, **5** criaturas por etapa, cura você
+durante a luta e traz você de volta a Britain quando quiser. O Refúgio é para
+quem está nos **7 dias** de Young e ainda não terminou o caminho.
 
-As dicas apontam para Britain Cemetery, Despise Trolls, Despise Lizardmen,
-Deserto da Compaixão, Shame, Covetous, Orc Cave e Despise, mas outros locais
-elegíveis também contam. Cada etapa entrega XP de Maestria PvM. Desde o 2.7.1,
-cada uma das oito etapas dá **2.000** de gold (antes **1.000**) e dois Tomes of
-Expertise. **First PvM Hunt**, **First Daily Dungeon Kill**, **Area Miner**,
-**Area Fisher**, **Area Lumberjack** e **First Trainer Fight** também dão
-**2.000** de gold e dois Tomes, além do XP. Vale para conclusões a partir do
-patch; recompensas já recebidas não são pagas novamente. As recompensas
-específicas ficam em [Achievements](../sistemas/achievements.md).
+Depois das oito etapas, o Young segue para a **Gruta do Aprendiz**, com portões
+ao lado do Bram em Britain e em Nujel'm: uma dungeon sem PvP, com criaturas
+mais fortes quanto mais fundo e metas de **10**, **25**, **50** e **100**
+abates. Sete conquistas ensinam o resto do jogo: usar Pluvia Ignea, comprar
+nível no Magnum Opus e no Códice, subir uma Maestria, usar uma joia, usar a Bag
+of Sending e ter uma casa.
+
+São **19** conquistas iniciais, com instruções passo a passo ao passar o mouse.
+Quem completa todas ganha um **Mantle of the Titan** dourado. Para o Young, as
+demais conquistas abrem depois dessas 19. As recompensas ficam em
+[Achievements](../sistemas/achievements.md).
 
 ### 4. Escolha um primeiro estilo
 

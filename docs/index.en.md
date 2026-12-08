@@ -32,8 +32,49 @@ hide:
 
 <section class="dob-landing-strip" aria-label="Server status">
   <a class="dob-landing-stat" href="https://uoservers.com/server/dob-shard-days-of-britannia" target="_blank" rel="noopener noreferrer" data-dob-player-count data-dob-player-source="https://dobshard.com/api/player-status.php" data-dob-player-state="loading"><strong><i aria-hidden="true"></i><span data-dob-player-value>— online</span></strong><small>Players right now</small></a>
-  <span class="dob-landing-stat"><strong>2.11.0</strong><small>Current version</small></span>
-  <a class="dob-landing-stat" href="patches/"><strong>Legendary Masteries</strong><small>Latest update</small></a>
+  <span class="dob-landing-stat"><strong>3.0.0</strong><small>Current version</small></span>
+  <a class="dob-landing-stat" href="patches/"><strong>Vinculum</strong><small>Latest update</small></a>
+</section>
+
+<section class="dob-landing-section dob-patch-highlight" aria-labelledby="dob-landing-patch">
+  <span class="dob-landing-kicker">New in patch 3.0</span>
+  <h2 id="dob-landing-patch" class="dob-landing-section__title">Vinculum is here</h2>
+  <p class="dob-patch-highlight__lede">Familiars, faction war, the PvM Rogue and sharks, plus achievements with points, new Kharag rewards and a guided start for newcomers.</p>
+  <ul class="dob-relief dob-patch-highlight__cards">
+    <li>
+      <a href="sistemas/familiares/">
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-3-familiares.webp?v=20261208" alt="Comes Ignis, of fire, and Comes Vacui, of the void, beside two mounted players in front of a cave" width="960" height="540" loading="lazy">
+        <strong>Familiars</strong>
+        <p>Bind Comes Ignis or Comes Vacui: a companion that fights at your side in PvM and levels up without a cap.</p>
+        <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
+      </a>
+    </li>
+    <li>
+      <a href="sistemas/lux-e-nox/">
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-3-lux-nox.webp?v=20261208" alt="Lux riders in gold and Nox riders in blue fighting over an altar in the war of the cities" width="960" height="540" loading="lazy">
+        <strong>Lux and Nox</strong>
+        <p>The war of the cities: pick a side, take the altars in 20-minute battles and rule a Felucca city.</p>
+        <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
+      </a>
+    </li>
+    <li>
+      <a href="sistemas/ladino/">
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-3-ladino.webp?v=20261208" alt="Two mounted rogues stealing from a red dragon in a Felucca forest" width="960" height="540" loading="lazy">
+        <strong>PvM Rogue</strong>
+        <p>Steal from Felucca's creatures without crime, open Smuggler's Strongboxes and raise nine Rogue Masteries.</p>
+        <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
+      </a>
+    </li>
+    <li>
+      <a href="sistemas/tubaroes/">
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-3-tubaroes.webp?v=20261208" alt="Players on a boat at sea with a shark swimming beside the hull" width="960" height="540" loading="lazy">
+        <strong>Sharks of Britannia</strong>
+        <p>Fish up the map, call the shark from your boat and come back with a trophy, shark leather armor or a house tank.</p>
+        <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
+      </a>
+    </li>
+  </ul>
+  <p class="dob-patch-highlight__notes"><a href="patches/">Read the patch notes <span aria-hidden="true">→</span></a></p>
 </section>
 
 <section class="dob-landing-section" aria-labelledby="dob-landing-pillars">

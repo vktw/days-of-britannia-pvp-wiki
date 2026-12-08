@@ -3943,3 +3943,76 @@ body:has(.dob-landing-hero--v2) .md-container::before {
 .md-typeset .dob-landing-hero--v2 .dob-landing-hero__title em {
   display: block;
 }
+
+/* Faixa do patch 3.0 na home: quatro destaques com link para a wiki. */
+.md-typeset .dob-patch-highlight__lede {
+  max-width: 44rem;
+  margin: 0.9rem 0 1.4rem;
+  color: var(--dob-text-muted);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.md-typeset ul.dob-patch-highlight__cards {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.md-typeset ul.dob-patch-highlight__cards li {
+  padding: 0;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.md-typeset ul.dob-patch-highlight__cards li:hover {
+  border-color: var(--dob-gold);
+  transform: translateY(-2px);
+}
+
+.md-typeset .dob-patch-highlight__cards a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.1rem 1.2rem;
+  color: inherit;
+}
+
+.md-typeset .dob-patch-highlight__cards p {
+  flex: 1;
+}
+
+.md-typeset .dob-patch-highlight__more,
+.md-typeset .dob-patch-highlight__notes a {
+  color: var(--dob-gold);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.md-typeset .dob-patch-highlight__more {
+  margin-top: 0.8rem;
+}
+
+.md-typeset .dob-patch-highlight__notes {
+  margin: 1rem 0 0;
+}
+
+@media screen and (max-width: 59.984375em) {
+  .md-typeset ul.dob-patch-highlight__cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 44.984375em) {
+  .md-typeset ul.dob-patch-highlight__cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.md-typeset .dob-patch-highlight__cards .dob-patch-highlight__img {
+  display: block;
+  width: calc(100% + 2.4rem);
+  max-width: none;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: -1.1rem -1.2rem 0.9rem;
+  border-radius: 6px 6px 0 0;
+  object-fit: cover;
+}

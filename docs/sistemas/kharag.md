@@ -113,6 +113,32 @@ Titan, Windrunner Robe e Sage's Robe por **80** pontos, Thieving Cape por
 **100** e Trailseeker Cloak por **90**. Os leilões dos itens entregues começam
 em **100 gp** e sobem em incrementos de **100** (antes **500**).
 
+## Loja com abas e novidades no 3.0.0
+
+A loja do Kharag agora tem abas: **Elixires**, **Ferramentas**, **Tintas e
+Marcas**, **Decoração**, **Montarias** e **Melhorias**, cada uma do mais barato
+ao mais caro, com o seu saldo no topo. A confirmação de troca deixa escolher a
+quantidade (**1**, **2**, **5** ou **10**) de itens como elixires e tintas, com
+o custo total já somado.
+
+| Recompensa | Pontos | Efeito |
+|---|---|---|
+| Vaga de estábulo | 10.000, 20.000 e 40.000 | Até três por personagem, compradas em ordem; cada uma é mais uma criatura no estábulo, para sempre |
+| Mochila do Kharag | 25.000 | **+25** itens na mochila, uma vez por personagem; soma com o Reinforced Backpack Kit e chega a **175** itens |
+| Tome of Expertise à escolha | 2.500 | **+5.0** na skill escolhida entre as que um tomo ensina, craft e coleta incluídos |
+| Cavalo com armadura | 120.000 | Arte do Charger of the Fallen; a estatueta solta um cavalo domado com atributos de cavalo comum |
+| Cavalo com armadura de minério | 135.000–240.000 | Bronze, Shadow, Silver, Gold, Bloodrock, Blackrock, Mythril e Brittanium, na cor do minério |
+
+As conquistas feitas a partir do 3.0.0 também dão **40** pontos do Kharag por
+AP. Veja [Achievements](achievements.md).
+
+### Títulos de fidelidade
+
+Kharag conta os pontos que você ganha a partir do 3.0.0, por doações,
+encomendas do Aldric, Hall of Echoes e conquistas, e mostra a conta na janela
+dele. **100.000** pontos dão o título **Friend of Kharag**, e **500.000** o
+título **the Heart of the Earth** acima do nome.
+
 ## Continue explorando
 
 Consulte [Craft](../craft/index.md), [Maestria PvM](pvm-mastery.md) e
