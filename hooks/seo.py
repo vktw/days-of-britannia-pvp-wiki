@@ -27,11 +27,11 @@ OVERRIDES = json.loads((ROOT / "scripts" / "seo_config.json").read_text(encoding
 # and "dobshard" is how they spell the brand; both belong in the site name.
 SITE_NAME = "Days of Britannia Shard"
 BRAND_NAMES = ["Days of Britannia", "DoB Shard", "dobshard", "DoB"]
-# Wiki pages: "<page> - Ultima Online | Days of Britannia". Players search for
+# Wiki pages: "<page> - Ultima Online | DoB Shard". Players search for
 # "<skill/system> ultima online", so the game name goes next to the topic.
 TITLE_SUFFIX = f" - {SITE_NAME}"
-WIKI_TITLE_SUFFIX = " - Ultima Online | Days of Britannia"
-WIKI_TITLE_SUFFIX_SHORT = " | Days of Britannia"
+WIKI_TITLE_SUFFIX = " - Ultima Online | DoB Shard"
+WIKI_TITLE_SUFFIX_SHORT = " | DoB Shard"
 # Link preview image (Discord, WhatsApp, redes sociais) per top-level section,
 # 1200x630 JPEG in docs/assets/og/. Anything not listed uses "wiki".
 OG_VERSION = "20261208"

@@ -18,7 +18,7 @@ hide:
   <div data-dob-slot="season-badge"></div>
   <span class="dob-landing-kicker">Brazilian Ultima Online shard</span>
   <h1 id="dob-landing-title" class="dob-landing-hero__title">Classic Felucca. <em>A real challenge.</em></h1>
-  <p class="dob-landing-hero__lede">The Ultima Online you know, with modern ARPG combat and progression. Master 8 schools of Arcana, face enemies with tactical AI, breed rare mount bloodlines, and compete in a new season every month.</p>
+  <p class="dob-landing-hero__lede">DoB Shard is a free Brazilian Ultima Online shard: the Ultima Online you know, with modern ARPG combat and progression. Master 8 schools of Arcana, face enemies with tactical AI, breed rare mount bloodlines, and compete in a new season every month.</p>
   <div class="dob-landing-cta">
     <a class="dob-landing-btn dob-landing-btn--fire" href="https://downloads.dobshard.com/launcher/latest/DoBLauncher.exe">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"></path></svg>
