@@ -77,6 +77,8 @@ HOME_IMAGE = "assets/home/hero-britain.webp?v=20261123.2"
 SAME_AS = [
     "https://discord.gg/e2VDbg2NYw",
     "https://www.youtube.com/@DaysOfBritannia",
+    "https://x.com/dobshard",
+    "https://www.instagram.com/dobshard/",
     "https://uoservers.com/server/dob-shard-days-of-britannia",
 ]
 
