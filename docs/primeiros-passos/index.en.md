@@ -266,7 +266,7 @@ training fight.
 - [Maps and travel](../mundo/mapas-viagem.md)
 - [Player commands](../comandos.md)
 - [Systems and ruleset limits](../sistemas/index.md)
-- [Ultima Online Brasil: shards, servers, and community](ultima-online-brasil.md)
+- [Brazilian Ultima Online shard: UO servers in Brazil](ultima-online-brasil.md)
 
 !!! success "Status: 0.40.0"
     The information on this page corresponds to the official server.

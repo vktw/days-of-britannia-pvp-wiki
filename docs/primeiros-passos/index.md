@@ -270,7 +270,7 @@ treino.
 - [Mapas e viagem](../mundo/mapas-viagem.md)
 - [Comandos de jogador](../comandos.md)
 - [Sistemas e limites do ruleset](../sistemas/index.md)
-- [Ultima Online Brasil: shards, servidores e comunidade](ultima-online-brasil.md)
+- [Shard brasileiro de Ultima Online: servidores de UO no Brasil](ultima-online-brasil.md)
 
 !!! success "Status: 0.40.0"
     As informações desta página correspondem ao servidor oficial.

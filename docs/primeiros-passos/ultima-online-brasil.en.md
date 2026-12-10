@@ -1,10 +1,13 @@
 ---
-description: "Days of Britannia is a Brazilian Ultima Online shard with custom PvP and PvM, an official launcher, and a manual in Portuguese and English."
+title: "Brazilian Ultima Online shard: UO servers in Brazil"
+description: "Looking for a Brazilian Ultima Online shard? Learn what a UO shard, server, and freeshard are, and meet DoB Shard: free, with no shop and no donations."
 ---
 
-# Ultima Online Brasil: shards, servers, and community
+# Brazilian Ultima Online shard: UO servers in Brazil
 
-Players searching for **Ultima Online Brasil**, an **Ultima Online Shard Brasil**, or an **Ultima Online Server International** will find in Days of Britannia a community-maintained world with its own PvP and PvM rules and documentation in Portuguese and English. This page introduces the origins of **UO**, the rise of Brazilian freeshards, and what you find on this server before you start.
+Looking for a **Brazilian Ultima Online shard**, an **Ultima Online server** with an English manual, or a **UO shard** you can play for free? **Days of Britannia (DoB Shard)** is a free Brazilian Ultima Online shard, with no shop and no donations, classic Felucca, its own PvP and PvM, and a manual in Portuguese and English.
+
+This page explains what a UO shard is, how **Ultima Online servers in Brazil** emerged, and what you find on DoB before you start. To see the server in action, with the trailer and the current season, visit the [DoB Shard home page](../index.md).
 
 ## What is Ultima Online?
 
@@ -34,9 +37,9 @@ In this setting, each **Brazilian Ultima Online shard** brought together players
 
 There is no complete public chronology that reliably identifies a single “first Brazilian freeshard.” Many records lived on forums and pages that later disappeared. The most important legacy is collective: different projects helped keep UO known in the country, formed lasting friendships, and introduced new generations to Britannia.
 
-## Days of Britannia: an Ultima Online Shard Brasil
+## DoB Shard: a free Brazilian Ultima Online shard
 
-Days of Britannia is part of this tradition of community-maintained worlds. It is a **Brazilian Ultima Online Shard** running on a modern emulator with custom PvP and PvM, plus documentation for new players. It is not an official Electronic Arts Server and does not represent the official Ultima Online service.
+Days of Britannia, or **DoB Shard**, is part of this tradition of community-maintained worlds. It is a **Brazilian Ultima Online shard** running on a modern emulator with custom PvP and PvM, plus documentation for new players. Playing is free: the server has no shop and does not accept donations. It is not an official Electronic Arts Server and does not represent the official Ultima Online service.
 
 To play, always use the [official Days of Britannia launcher](index.md). Then follow the [getting started guide](index.md), read about your first character, and consult this wiki for the current rules. Experience from another Servidor may help you adapt, but it does not replace information specific to this world.
 
@@ -76,6 +79,26 @@ International players can access the same connection, character, combat, item, s
 The server retains its Brazilian identity. English documentation reduces the entry barrier, lets visitors understand the rules before playing, and welcomes groups from different countries.
 
 ## Frequently asked questions
+
+### What is an Ultima Online shard?
+
+It is a separate Ultima Online world with its own accounts, characters, economy, and rules. Community-run shards, outside the official servers, are also called **freeshards**. The section [What do Server, Servidor, and Shard mean?](#what-do-server-servidor-and-shard-mean) explains where the term comes from.
+
+### Are shard, server, and UO freeshard the same thing?
+
+In player conversation, almost always. A **server** is the service that keeps the world online; a **shard** is the world itself, with its community and rules; a **freeshard** is a community-run shard, outside Electronic Arts.
+
+### Is DoB Shard free?
+
+Yes. There is no subscription, shop, or donations.
+
+### Is DoB Shard an official Ultima Online server?
+
+No. It is a community-run Brazilian shard and does not represent Electronic Arts or the official Ultima Online service.
+
+### How do I download and play?
+
+Download the [official launcher](index.md) and create your account in it. There is a Windows package plus preview versions for Linux and macOS. You do not need to configure a client or connection details.
 
 ### Do I need to know Ultima Online to start?
 

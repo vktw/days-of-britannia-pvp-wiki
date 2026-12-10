@@ -1,10 +1,13 @@
 ---
-description: "Days of Britannia é um shard brasileiro de Ultima Online com PvP e PvM customizados, launcher oficial e manual em português e inglês."
+title: "Shard brasileiro de Ultima Online: servidores de UO no Brasil"
+description: "Procurando um shard brasileiro de Ultima Online? Entenda o que é shard, servidor e freeshard de UO e conheça o DoB Shard: grátis, sem loja e sem doações."
 ---
 
-# Ultima Online Brasil: shards, servidores e comunidade
+# Shard brasileiro de Ultima Online: servidores de UO no Brasil
 
-Quem procura por **Ultima Online Brasil**, por um **Ultima Online Shard Brasil** ou por um **Ultima Online Server International** encontra no Days of Britannia um mundo mantido por comunidade, com regras próprias de PvP e PvM e documentação em português e inglês. Esta página apresenta a origem de **UO**, o surgimento dos freeshards brasileiros e o que você encontra neste servidor antes de começar.
+Procurando um **shard brasileiro de Ultima Online**, um **servidor de Ultima Online** em português ou um **shard de UO** para jogar de graça? O **Days of Britannia (DoB Shard)** é um shard brasileiro de Ultima Online grátis, sem loja e sem doações, com Felucca clássico, PvP e PvM próprios e manual em português e inglês.
+
+Esta página explica o que é um shard de UO, como surgiram os servidores de **Ultima Online no Brasil** e o que você encontra no DoB antes de começar. Para ver o servidor em ação, com trailer e temporada atual, visite a [página inicial do DoB Shard](../index.md).
 
 ## O que é Ultima Online?
 
@@ -34,9 +37,9 @@ Nesse cenário, cada **Ultima Online shard brasileiro** aproximava jogadores que
 
 Não existe uma cronologia pública completa que permita apontar com segurança um único “primeiro freeshard brasileiro”. Muitos registros estavam em fóruns e páginas que desapareceram. O legado mais importante é coletivo: diferentes projetos ajudaram a manter UO conhecido no país, formaram amizades duradouras e ensinaram novas gerações a explorar Britannia.
 
-## Days of Britannia: um Ultima Online Shard Brasil
+## DoB Shard: um shard brasileiro de Ultima Online grátis
 
-Days of Britannia faz parte dessa tradição de mundos mantidos por comunidade. É um **Shard brasileiro de Ultima Online** rodando em um emulador moderno, com PvP e PvM customizados e documentação para novos jogadores. Não é um Server oficial da Electronic Arts nem representa o serviço oficial de Ultima Online.
+Days of Britannia, ou **DoB Shard**, faz parte dessa tradição de mundos mantidos por comunidade. É um **shard brasileiro de Ultima Online** rodando em um emulador moderno, com PvP e PvM customizados e documentação para novos jogadores. Jogar é grátis: o servidor não tem loja nem aceita doações. Não é um Server oficial da Electronic Arts nem representa o serviço oficial de Ultima Online.
 
 Para jogar, use sempre o [launcher oficial de Days of Britannia](index.md). Depois, siga o guia de [primeiros passos](index.md), consulte a seção sobre seu primeiro personagem e leia as regras atuais desta wiki. Experiências trazidas de outro Servidor podem ajudar na adaptação, mas não substituem as informações específicas deste mundo.
 
@@ -76,6 +79,26 @@ Jogadores internacionais podem acessar as mesmas informações sobre conexão, p
 O servidor continua tendo identidade brasileira. A documentação em inglês existe para reduzir a barreira de entrada, permitir que visitantes entendam as regras antes de jogar e acolher grupos de diferentes países.
 
 ## Perguntas frequentes
+
+### O que é um shard de Ultima Online?
+
+É um mundo de Ultima Online separado, com contas, personagens, economia e regras próprias. Shards mantidos por comunidades, fora dos servidores oficiais, também são chamados de **freeshards**. A seção [O que significa Server, Servidor e Shard?](#o-que-significa-server-servidor-e-shard) explica a origem do termo.
+
+### Shard, servidor e freeshard de UO são a mesma coisa?
+
+Na conversa entre jogadores, quase sempre. **Servidor** é o serviço que mantém o mundo no ar; **shard** é o mundo em si, com sua comunidade e suas regras; **freeshard** é um shard mantido por comunidade, fora da Electronic Arts.
+
+### O DoB Shard é grátis?
+
+Sim. Não há mensalidade, loja ou doações.
+
+### O DoB Shard é um servidor oficial de Ultima Online?
+
+Não. É um shard brasileiro mantido por comunidade e não representa a Electronic Arts nem o serviço oficial de Ultima Online.
+
+### Como baixar e jogar?
+
+Baixe o [launcher oficial](index.md) e crie a conta nele mesmo. Há pacote para Windows e versões preview para Linux e macOS. Não é preciso configurar cliente nem dados de conexão.
 
 ### Preciso conhecer Ultima Online para começar?
 

@@ -23,12 +23,15 @@ from urllib.parse import urljoin
 ROOT = Path(__file__).resolve().parents[1]
 OVERRIDES = json.loads((ROOT / "scripts" / "seo_config.json").read_text(encoding="utf-8"))
 
-SITE_NAME = "Days of Britannia Wiki"
-# Wiki pages: "<page> - Ultima Online | Days of Britannia". Players search for
+# "shard" is the word players search for ("shard ultima online", "shard uo"),
+# and "dobshard" is how they spell the brand; both belong in the site name.
+SITE_NAME = "Days of Britannia Shard"
+BRAND_NAMES = ["Days of Britannia", "DoB Shard", "dobshard", "DoB"]
+# Wiki pages: "<page> - Ultima Online | DoB Shard". Players search for
 # "<skill/system> ultima online", so the game name goes next to the topic.
 TITLE_SUFFIX = f" - {SITE_NAME}"
-WIKI_TITLE_SUFFIX = " - Ultima Online | Days of Britannia"
-WIKI_TITLE_SUFFIX_SHORT = " | Days of Britannia"
+WIKI_TITLE_SUFFIX = " - Ultima Online | DoB Shard"
+WIKI_TITLE_SUFFIX_SHORT = " | DoB Shard"
 # Link preview image (Discord, WhatsApp, redes sociais) per top-level section,
 # 1200x630 JPEG in docs/assets/og/. Anything not listed uses "wiki".
 OG_VERSION = "20261208"
@@ -67,13 +70,15 @@ HOME = {"pt-BR": "Início", "en": "Home"}
 # The home page targets the game, not the manual: brand first, then the query
 # players type ("shard brasileiro de Ultima Online").
 HOME_TITLE = {
-    "pt-BR": "Days of Britannia: shard brasileiro de Ultima Online grátis",
-    "en": "Days of Britannia: free Brazilian Ultima Online shard",
+    "pt-BR": "Days of Britannia (DoB Shard): shard brasileiro de Ultima Online grátis",
+    "en": "Days of Britannia (DoB Shard): free Brazilian Ultima Online shard",
 }
 HOME_IMAGE = "assets/home/hero-britain.webp?v=20261123.2"
 SAME_AS = [
     "https://discord.gg/e2VDbg2NYw",
     "https://www.youtube.com/@DaysOfBritannia",
+    "https://x.com/dobshard",
+    "https://www.instagram.com/dobshard/",
     "https://uoservers.com/server/dob-shard-days-of-britannia",
 ]
 
@@ -140,6 +145,7 @@ def _json_ld(
             "@id": f"{site_url}#website",
             "url": site_url,
             "name": SITE_NAME,
+            "alternateName": BRAND_NAMES,
             "inLanguage": ["pt-BR", "en"],
             "description": description,
         },
@@ -158,6 +164,7 @@ def _json_ld(
                 "@type": "Organization",
                 "@id": f"{site_url}#organization",
                 "name": "Days of Britannia",
+                "alternateName": BRAND_NAMES[1:],
                 "url": site_url,
                 "logo": _absolute(site_url, "assets/logo.png"),
                 "sameAs": SAME_AS,
@@ -168,7 +175,7 @@ def _json_ld(
                 "@type": "VideoGame",
                 "@id": f"{site_url}#game",
                 "name": "Days of Britannia",
-                "alternateName": ["DoB Shard", "DoB"],
+                "alternateName": BRAND_NAMES[1:],
                 "url": url,
                 "description": description,
                 "image": image,
