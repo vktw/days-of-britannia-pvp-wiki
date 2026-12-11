@@ -32,45 +32,45 @@ hide:
 
 <section class="dob-landing-strip" aria-label="Server status">
   <a class="dob-landing-stat" href="https://uoservers.com/server/dob-shard-days-of-britannia" target="_blank" rel="noopener noreferrer" data-dob-player-count data-dob-player-source="https://dobshard.com/api/player-status.php" data-dob-player-state="loading"><strong><i aria-hidden="true"></i><span data-dob-player-value>— online</span></strong><small>Players right now</small></a>
-  <span class="dob-landing-stat"><strong>3.0.0</strong><small>Current version</small></span>
-  <a class="dob-landing-stat" href="patches/"><strong>Vinculum</strong><small>Latest update</small></a>
+  <span class="dob-landing-stat"><strong>3.1.0</strong><small>Current version</small></span>
+  <a class="dob-landing-stat" href="patches/"><strong>Protected Account</strong><small>Latest update</small></a>
 </section>
 
 <section class="dob-landing-section dob-patch-highlight" aria-labelledby="dob-landing-patch">
-  <span class="dob-landing-kicker">New in patch 3.0</span>
-  <h2 id="dob-landing-patch" class="dob-landing-section__title">Vinculum is here</h2>
-  <p class="dob-patch-highlight__lede">Familiars, faction war, the PvM Rogue and sharks, plus achievements with points, new Kharag rewards and a guided start for newcomers.</p>
+  <span class="dob-landing-kicker">New in patch 3.1</span>
+  <h2 id="dob-landing-patch" class="dob-landing-section__title">A Protected Account is here</h2>
+  <p class="dob-patch-highlight__lede">Recover your password by e-mail, steal the key of the Sealed Vault chests, put a bounty on a murderer's head and let the Map Book dig for you.</p>
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
-      <a href="sistemas/familiares/">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-3-familiares.webp?v=20261208" alt="Comes Ignis, of fire, and Comes Vacui, of the void, beside two mounted players in front of a cave" width="960" height="540" loading="lazy">
-        <strong>Familiars</strong>
-        <p>Bind Comes Ignis or Comes Vacui: a companion that fights at your side in PvM and levels up without a cap.</p>
-        <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
+      <a href="sistemas/cofre-selado/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="9" width="18" height="11" rx="1.5"/><path d="M3 13h18"/><path d="M5 9c0-3 3-5 7-5s7 2 7 5"/><circle cx="12" cy="16.5" r="1.3"/></svg>
+        <strong>Sealed Vault chests</strong>
+        <p>An ownerless chest rises every two hours. Wait for the keeper to turn its back and steal the key with Stealing, no crime.</p>
+        <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/lux-e-nox/">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-3-lux-nox.webp?v=20261208" alt="Lux riders in gold and Nox riders in blue fighting over an altar in the war of the cities" width="960" height="540" loading="lazy">
-        <strong>Lux and Nox</strong>
-        <p>The war of the cities: pick a side, take the altars in 20-minute battles and rule a Felucca city.</p>
-        <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
+      <a href="comandos/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.2 7 10 4-1.8 7-5.5 7-10V6Z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10 11V9.5a2 2 0 0 1 4 0V11"/></svg>
+        <strong>A protected account</strong>
+        <p>Link an e-mail in .options to recover a forgotten password, and change your password in the game.</p>
+        <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/ladino/">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-3-ladino.webp?v=20261208" alt="Two mounted rogues stealing from a red dragon in a Felucca forest" width="960" height="540" loading="lazy">
-        <strong>PvM Rogue</strong>
-        <p>Steal from Felucca's creatures without crime, open Smuggler's Strongboxes and raise nine Rogue Masteries.</p>
-        <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
+      <a href="combate/#murderer-bounty-in-310">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a7 7 0 0 0-7 7c0 2.4 1.2 4 2.5 5v3h9v-3c1.3-1 2.5-2.6 2.5-5a7 7 0 0 0-7-7Z"/><circle cx="9.3" cy="10.5" r="1.4"/><circle cx="14.7" cy="10.5" r="1.4"/><path d="M10 18v3M14 18v3"/></svg>
+        <strong>Murderer Bounty</strong>
+        <p>Put bank gold on the head of a Felucca murderer and climb the new hunter rankings.</p>
+        <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/tubaroes/">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-3-tubaroes.webp?v=20261208" alt="Players on a boat at sea with a shark swimming beside the hull" width="960" height="540" loading="lazy">
-        <strong>Sharks of Britannia</strong>
-        <p>Fish up the map, call the shark from your boat and come back with a trophy, shark leather armor or a house tank.</p>
-        <span class="dob-patch-highlight__more">See it in the wiki <span aria-hidden="true">→</span></span>
+      <a href="sistemas/mapas-tesouro/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20Z"/><path d="M9 4v13.5M15 6.5V20"/><path d="m16.5 10 2 2m0-2-2 2"/></svg>
+        <strong>Map Book</strong>
+        <p>Holds maps not yet decoded, loses no map at the 30-day reset and digs your nearest map with one button.</p>
+        <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
   </ul>

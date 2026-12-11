@@ -106,7 +106,7 @@ The window is an open book, like the Slayer's Codex: **6** maps per page, with
 level, place, days left and a take button, arrows to turn the page, and a tier
 filter (all plus each tier, from Stash to Trove, with the map count).
 
-A map that completes **30** days goes to your bank, with a notice at your first
+Up to 3.0.0, a map that completed **30** days went to your bank (see the 3.1.0 update below), with a notice at your first
 login if you were offline; beside each map, in how many days it leaves, in red
 in the last **3**.
 
@@ -116,6 +116,12 @@ Runebook, the Hunter's Compendium, the Slayer's Codex and the Magnum Opus.
 ## Book update in 2.11.0
 
 The **Treasure Map Book** counts as **one item** in the container that holds it, even with up to **100** maps inside. It still accepts a map when your backpack is full; the **100**-map limit does not change.
+
+## Book update in 3.1.0
+
+- The book also holds maps **not yet decoded**. Each shows its level and facet and has a **Decode** button, which uses your Cartography and leaves the map in the book. A map decoded by another player is still refused. As the book is blessed, these maps also stay with you when you die.
+- At the **30**-day reset no map leaves the book: an undecoded map stays and only its chest moves; a decoded map becomes undecoded again, its chest moves and you can decode it again right there. You are told at once, or at your next login if you were offline. The index and the list show when each map expires.
+- A **Dig** button digs, where you stand and with no cursor, your nearest map in the book; the dug map leaves the book for your backpack.
 
 ## Keep exploring
 

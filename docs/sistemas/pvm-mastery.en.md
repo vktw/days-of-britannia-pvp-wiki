@@ -217,6 +217,8 @@ Four Masteries revolve around the **Venom Flask** (see
 
 **Ambush** (Humanoid): the first hit landing out of Hiding or Stealth deals
 bonus damage, with a 10-second cooldown. Missing neither reveals nor spends.
+In 3.1.0, Ambush left the PvM Compendium for the Rogue tab, keeping your level
+and refunding the PvM points: see [PvM Rogue](ladino.md).
 
 ## Fire Field in 1.0.0
 

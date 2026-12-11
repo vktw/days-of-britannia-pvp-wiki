@@ -108,7 +108,7 @@ página, com nível, lugar, dias restantes e botão de tirar, setas para virar a
 página e um filtro por nível (todos e cada nível, de Stash a Trove, com a
 contagem de mapas).
 
-O mapa que completa **30** dias vai para o seu banco, com aviso no primeiro
+Até o 3.0.0, o mapa que completava **30** dias ia para o seu banco (veja a atualização do 3.1.0 abaixo), com aviso no primeiro
 login se você estava offline; ao lado de cada mapa, em quantos dias ele sai,
 em vermelho nos últimos **3**.
 
@@ -118,6 +118,12 @@ como o Runebook, o Hunter's Compendium, o Slayer's Codex e a Magnum Opus.
 ## Atualização do livro no 2.11.0
 
 O **Treasure Map Book** conta como **um único item** no container que o guarda, mesmo com até **100** mapas dentro. Ele continua aceitando um mapa com a mochila cheia; o limite de **100** mapas não muda.
+
+## Atualização do livro no 3.1.0
+
+- O livro guarda também mapas **ainda não decodificados**. Cada um mostra o nível e a facet e tem o botão **Decodificar**, que usa a sua Cartography e deixa o mapa no livro. Mapa decodificado por outro jogador continua recusado. Como o livro é blessed, esses mapas também ficam com você ao morrer.
+- No reset de **30** dias, nenhum mapa sai do livro: o não decodificado fica e só o baú muda de lugar; o decodificado volta a ser não decodificado, o baú muda de lugar e você pode decodificá-lo de novo ali mesmo. O aviso chega na hora, ou no próximo login se você estava offline. O índice e a lista mostram quando cada mapa expira.
+- Um botão **Dig** escava, onde você está e sem cursor, o mapa seu do livro mais próximo; o mapa escavado sai do livro para a mochila.
 
 ## Continue explorando
 

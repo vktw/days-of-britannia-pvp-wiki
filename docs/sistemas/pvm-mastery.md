@@ -218,6 +218,8 @@ Quatro Maestrias giram em torno do **Venom Flask** (consulte
 
 **Ambush** (Humanoid): o primeiro golpe que acerta saindo de Hiding ou Stealth
 causa dano adicional, com 10 segundos de recarga. Errar não revela nem gasta.
+No 3.1.0, a Ambush saiu do Compêndio PvM e foi para a aba Ladino, com o nível
+que você tinha e os pontos PvM devolvidos: veja [Ladino de PvM](ladino.md).
 
 ## Fire Field no 1.0.0
 

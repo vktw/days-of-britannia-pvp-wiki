@@ -63,5 +63,9 @@ but remain usable normally in PvM.
 - [Sharks of Britannia](tubaroes.md): sea hunting, trophies, a tank and shark leather armor.
 - [Camping fire](camping.md): a recovery fire and return point in Felucca.
 
+## Systems added in 3.1.0
+
+- [Sealed Vault chests](cofre-selado.md): ownerless chests watched by a keeper; steal the key with Stealing and Snooping.
+
 !!! success "Status: 0.45.0"
     The availability below corresponds to the official ruleset.

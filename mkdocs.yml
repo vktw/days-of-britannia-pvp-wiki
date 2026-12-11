@@ -17,7 +17,7 @@ theme:
   palette:
     scheme: dob
 extra:
-  dob_version: "3.0.0"
+  dob_version: "3.1.0"
   # Temporadas mensais da home (selo do topo, cartão da temporada e linha do
   # tempo). Ordem cronológica. Datas no fuso de Brasília; a página escolhe a
   # temporada ativa pela data do visitante, então a troca de mês não exige
@@ -142,6 +142,7 @@ plugins:
             Chamado da Podridão: "The Rot's Call"
             Familiares: Familiars
             Ladino de PvM: PvM Rogue
+            Baús do Cofre Selado: Sealed Vault chests
             Tubarões de Britannia: Sharks of Britannia
             Acampamento de Camping: Camping fire
             Lux e Nox: Lux and Nox
@@ -243,6 +244,7 @@ nav:
           - Pets e montarias: sistemas/pets-montarias.md
           - Spawns raros: sistemas/spawns-raros.md
           - Chamado da Podridão: sistemas/chamado-da-podridao.md
+          - Baús do Cofre Selado: sistemas/cofre-selado.md
           - Bonsais: sistemas/bonsais.md
           - Whispers of Britannia: sistemas/whispers-britannia.md
           - Tubarões de Britannia: sistemas/tubaroes.md

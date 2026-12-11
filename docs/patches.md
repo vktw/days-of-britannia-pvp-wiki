@@ -6,6 +6,47 @@ description: "Patch notes oficiais do servidor, da versão atual às mudanças p
 
 Esta página resume mudanças percebidas pelos jogadores. Números atuais e instruções completas ficam nas páginas de referência.
 
+## 3.1.0 · Conta Protegida
+
+Publicado em 11 de dezembro de 2026. Exige o cliente DoB atualizado e o launcher 1.6.0.
+
+**Conta e senha**
+
+- Em `.options`, na seção **Conta**, vincule um e-mail à sua conta: um código chega no e-mail e você o digita na janela. Um mesmo e-mail serve até **três** contas.
+- Esqueceu a senha? Na tela de login, digite sua conta e, no lugar da senha, `recuperar`. Uma senha nova chega no e-mail vinculado: ela vale por **24 horas**, e a antiga continua funcionando até você entrar com a nova. O launcher 1.6.0 tem **Esqueci minha senha** e **Esqueci minha conta**.
+- Em `.options`, Conta, **Mudar senha**, troque a senha quando quiser, com a atual e uma nova de pelo menos **8** caracteres. Os comandos `.email` e `.senha` (ou `.password`) abrem as mesmas janelas. Para trocar o e-mail, confirme o novo com um código: a troca vale em **24 horas**, e o e-mail antigo recebe um aviso.
+- As preferências de PvP agora ficam em `.options`, na seção **PvP**, também em português (o `.pvp` abre essa janela), e a seta dos primeiros passos pode ser desligada na seção **Guia**.
+
+**Baús do Cofre Selado**
+
+- A cada duas horas, mais ou menos, um baú sem dono surge numa dungeon ou no mundo aberto, com aviso para todos. Um guardião vigia cada um com a chave na mochila: roube-a escondido, com Stealing (**100**, **103** ou **106**, pelo nível do baú) e sem crime; com **100** de Snooping você espia e escolhe a chave entre três iscas.
+- O guardião detecta quem está visível, mais rápido pela frente, projeta o cone de visão no chão e mostra uma janela de alerta. Na primeira vez que o alerta enche ele bloqueia o roubo por **30 segundos**; na segunda, ataca. Quem abre tem **um minuto** sozinho com o baú; depois o saque é livre.
+- Conquistas **Caçador de Cofres** (10 baús), **Quebra-Selos** (50) e **Senhor do Cofre Selado** (200), cada uma com título. A magia Unlock não abre mais baú de mapa enquanto os guardiões dele vivem.
+
+**Ladino**
+
+- O ladino também rouba a chave dos guardiões, ganhando Pontos de Ladino e XP, e a aba Ladino ganha **Mãos de Cofre**, **Saque Duplo** (**1%** + **0,25%** por nível, até **15%**) e **Segundo Passe** (**5%** + **0,75%** por nível, até **45%**). **Emboscada (Ambush)** saiu do Compêndio PvM para a aba Ladino, mantendo o nível e devolvendo os pontos.
+- Cada criatura só pode ser furtada uma vez, por um único ladino (eram três). O sucesso do Furto, a XP e o saque aparecem acima da criatura, e as descrições das Maestrias foram ampliadas.
+
+**Caça aos Assassinos**
+
+- Ao reportar um assassino em Felucca, você pode debitar gold do banco (mínimo de **5.000**) para colocá-lo como procurado. Em morte válida no mundo aberto, o gold é queimado e o caçador recebe a cabeça como troféu, entra em dois novos rankings no `.rankings` (sem mostrar valores) e pode ganhar títulos ao vivo e **6** títulos permanentes de conquista.
+
+**PvM, mapas e ofícios**
+
+- Em war mode, quando o seu alvo morre e outras criaturas selvagens ainda atacam você, o personagem passa a atacar a mais próxima, a até **12** tiles; se a criatura que você golpeia foge do alcance da arma por **3 segundos**, ele troca para outra que bate em você ao alcance. Nunca jogadores, pets ou invocações; magias continuam manuais.
+- O **Treasure Map Book** guarda também mapas ainda não decodificados, com o botão **Decodificar**. No reset de **30 dias**, nenhum mapa sai do livro: o baú muda de lugar e o mapa decodificado volta a ser não decodificado.
+- Em Bowcraft/Fletching, **Kindling (up to 100)** faz até **100** kindling com um clique, uma board cada.
+- Conquistas do **Chamado da Podridão**, com três títulos: the Wormbane, the Rotbane e the Lord of the Rot. As contagens começam neste patch.
+
+**Mar, facções e correções**
+
+- Abater ou capturar vivo qualquer um dos três tubarões é anunciado no jogo e no Discord, e os avisos da **Fortune Tide** incluem os Mapas de Tubarão.
+- **Buccaneer's Den** entra no rodízio noturno de Lux e Nox ao lado de Jhelom. O kit de PvP de Lux e Nox, das Arenas e do Free-for-All traz também Repeating Crossbow, Magical Shortbow e **100** bolts.
+- O DoB Companion e os familiares não impedem mais a Wall of Stone no tile alvo, e o serviço Convert Mage Armor saiu do Mage Guildmaster e do Gnosos, porque não tinha efeito no shard.
+
+Consulte [Baús do Cofre Selado](sistemas/cofre-selado.md), [Ladino de PvM](sistemas/ladino.md), [Mapas do Tesouro](sistemas/mapas-tesouro.md), [Comandos](comandos.md), [Lux e Nox](sistemas/lux-e-nox.md), [Achievements](sistemas/achievements.md) e [Tubarões de Britannia](sistemas/tubaroes.md).
+
 ## 3.0.0 · Vinculum
 
 Publicado em 8 de dezembro de 2026. Exige o cliente DoB atualizado.

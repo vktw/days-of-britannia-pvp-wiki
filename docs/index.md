@@ -32,44 +32,44 @@ hide:
 
 <section class="dob-landing-strip" aria-label="Status do servidor">
   <a class="dob-landing-stat" href="https://uoservers.com/server/dob-shard-days-of-britannia" target="_blank" rel="noopener noreferrer" data-dob-player-count data-dob-player-source="https://dobshard.com/api/player-status.php" data-dob-player-state="loading"><strong><i aria-hidden="true"></i><span data-dob-player-value>— online</span></strong><small>Jogadores agora</small></a>
-  <span class="dob-landing-stat"><strong>3.0.0</strong><small>Versão atual</small></span>
-  <a class="dob-landing-stat" href="patches/"><strong>Vinculum</strong><small>Última atualização</small></a>
+  <span class="dob-landing-stat"><strong>3.1.0</strong><small>Versão atual</small></span>
+  <a class="dob-landing-stat" href="patches/"><strong>Conta Protegida</strong><small>Última atualização</small></a>
 </section>
 
 <section class="dob-landing-section dob-patch-highlight" aria-labelledby="dob-landing-patch">
-  <span class="dob-landing-kicker">Novo no patch 3.0</span>
-  <h2 id="dob-landing-patch" class="dob-landing-section__title">Vinculum chegou</h2>
-  <p class="dob-patch-highlight__lede">Familiares, guerra de facções, ladino de PvM e tubarões, além de conquistas com pontos, novidades no Kharag e um começo guiado para quem chega.</p>
+  <span class="dob-landing-kicker">Novo no patch 3.1</span>
+  <h2 id="dob-landing-patch" class="dob-landing-section__title">Conta Protegida chegou</h2>
+  <p class="dob-patch-highlight__lede">Recupere a senha pelo e-mail, roube a chave dos Baús do Cofre Selado, ponha a cabeça de um assassino a prêmio e deixe o Livro de Mapas cavar por você.</p>
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
-      <a href="sistemas/familiares/">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-3-familiares.webp?v=20261208" alt="Comes Ignis, de fogo, e Comes Vacui, do vazio, ao lado de dois jogadores montados diante de uma caverna" width="960" height="540" loading="lazy">
-        <strong>Familiares</strong>
-        <p>Vincule o Comes Ignis ou o Comes Vacui: um companheiro que luta ao seu lado no PvM e sobe de nível sem limite.</p>
+      <a href="sistemas/cofre-selado/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="9" width="18" height="11" rx="1.5"/><path d="M3 13h18"/><path d="M5 9c0-3 3-5 7-5s7 2 7 5"/><circle cx="12" cy="16.5" r="1.3"/></svg>
+        <strong>Baús do Cofre Selado</strong>
+        <p>Um baú sem dono surge a cada duas horas. Espere o guardião dar as costas e roube a chave com Stealing, sem crime.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/lux-e-nox/">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-3-lux-nox.webp?v=20261208" alt="Cavaleiros de Lux, em dourado, e de Nox, em azul, disputando um altar da guerra das cidades" width="960" height="540" loading="lazy">
-        <strong>Lux e Nox</strong>
-        <p>A guerra das cidades: escolha um lado, tome os altares em batalhas de 20 minutos e domine uma cidade de Felucca.</p>
+      <a href="comandos/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.2 7 10 4-1.8 7-5.5 7-10V6Z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10 11V9.5a2 2 0 0 1 4 0V11"/></svg>
+        <strong>Conta protegida</strong>
+        <p>Vincule um e-mail em .options para recuperar a senha esquecida e troque a senha dentro do jogo.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/ladino/">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-3-ladino.webp?v=20261208" alt="Dois ladinos montados furtando um dragão vermelho numa floresta de Felucca" width="960" height="540" loading="lazy">
-        <strong>Ladino de PvM</strong>
-        <p>Furte criaturas de Felucca sem crime, abra Caixas de Contrabando e suba nove Maestrias de Ladino.</p>
+      <a href="combate/#caca-aos-assassinos-no-310">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a7 7 0 0 0-7 7c0 2.4 1.2 4 2.5 5v3h9v-3c1.3-1 2.5-2.6 2.5-5a7 7 0 0 0-7-7Z"/><circle cx="9.3" cy="10.5" r="1.4"/><circle cx="14.7" cy="10.5" r="1.4"/><path d="M10 18v3M14 18v3"/></svg>
+        <strong>Caça aos Assassinos</strong>
+        <p>Ponha gold do banco a prêmio pela cabeça de um assassino de Felucca e suba nos novos rankings de caçadores.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/tubaroes/">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-3-tubaroes.webp?v=20261208" alt="Jogadores num barco em alto-mar com um tubarão nadando ao lado do casco" width="960" height="540" loading="lazy">
-        <strong>Tubarões de Britannia</strong>
-        <p>Pesque o mapa, chame o tubarão de barco e volte com troféu, armadura de couro de tubarão ou um tanque para a casa.</p>
+      <a href="sistemas/mapas-tesouro/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20Z"/><path d="M9 4v13.5M15 6.5V20"/><path d="m16.5 10 2 2m0-2-2 2"/></svg>
+        <strong>Livro de Mapas</strong>
+        <p>Guarda mapas ainda não decodificados, não perde mapa no reset de 30 dias e cava o mapa mais próximo com um botão.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>

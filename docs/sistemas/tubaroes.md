@@ -71,6 +71,13 @@ Resistência a Dano Mágico, como "+N% Armadura".
 - O **tanque de tubarão** é feito em Carpentry com **101.0** efetivo, **200.000** iron ingots e **100.000** de madeira (boards ou logs), da mochila, de commodity deeds na mochila ou do Baú de Recursos da casa com o craft ligado. É um por casa, virado para o sul ou para o leste.
 - Se o tanque for retirado ou a casa for vendida ou cair, o tubarão vai para o banco do dono como estatueta; se a casa cair, o deed do tanque também.
 
+## Anúncios no 3.1.0
+
+Abater ou capturar vivo qualquer um dos três tubarões envia um anúncio global no
+jogo e no Discord com o nome do jogador e a espécie. Os avisos da Fortune Tide
+(`.fortunetide`, anúncios no jogo e no Discord) incluem também os Mapas de
+Tubarão pescáveis com a Driftseeker Pole durante a maré.
+
 ## Continue explorando
 
 - [Casas](casas.md)

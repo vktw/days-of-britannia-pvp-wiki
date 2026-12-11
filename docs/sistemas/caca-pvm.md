@@ -74,6 +74,16 @@ quem cura seus inimigos e chama outros orcs para a luta. Criaturas com essa
 inteligência valem mais Threat, com mais gold, XP e loot. No 0.51.0, ela
 resiste a Peacemaking e Provocation encadeados.
 
+## Troca automática de alvo no 3.1.0
+
+Em war mode, quando o seu alvo morre e outras criaturas ainda estão atacando
+você, o personagem passa a atacar sozinho a mais próxima delas, a até **12**
+tiles. Vale só para criaturas selvagens que atacaram você primeiro: nunca
+jogadores, pets ou invocações de jogadores. Se a criatura que você está
+golpeando foge do alcance da sua arma por **3 segundos** e outra está batendo
+em você ao alcance, o personagem passa para essa outra. As magias continuam
+manuais, e fora do war mode nada muda.
+
 ## Dicas
 
 Consulte [Maestria PvM](pvm-mastery.md) para entender a progressão e

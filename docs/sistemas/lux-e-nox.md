@@ -33,6 +33,11 @@ noite seguinte. O servidor avisa **15** e **5 minutos** antes do início.
 - Quem cai volta em **30 segundos**, imune, no ponto do seu lado, sem veneno, paralisia ou efeitos de combate. A zona segura tem o chão na cor do lado, o inimigo não entra nela e quem sai não volta.
 - Quem desconectar pode voltar enquanto a batalha durar. Ficar **60 segundos** sem adversário online encerra a batalha com vitória.
 
+Desde o 3.1.0, **Buccaneer's Den** entra no rodízio noturno ao lado de Jhelom,
+com três marcos, pontos de entrada próprios, decoração, sentinelas e votação de
+guardas após a conquista. O equipamento emprestado traz também Repeating
+Crossbow, Magical Shortbow e **100** bolts.
+
 ## Domínio da cidade
 
 O lado vencedor domina a cidade:

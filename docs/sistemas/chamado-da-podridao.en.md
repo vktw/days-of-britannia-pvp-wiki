@@ -67,6 +67,10 @@ Str, Dex, and Int, dyeable), the **Carapace of the Brood**, an Invulnerability
 shield with **Infestation** against the creatures that strike you, and the Rot
 King's binding. Whoever hurt Grummoth earns the title **the Rotcleaver**.
 
+Since 3.1.0 the Call has its own achievements, with the titles **the
+Wormbane**, **the Rotbane** and **the Lord of the Rot**; the counts start with
+that patch. See [Achievements](achievements.md).
+
 ## Interface and terrain
 
 With the updated DoB client, the world map shows the Call as soon as it is told

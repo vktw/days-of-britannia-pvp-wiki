@@ -24,6 +24,11 @@ Felucca de Threat **Dangerous** para cima. Furtar criaturas **nunca é crime**.
 
 Os chefes do DoB sempre dão uma Caixa de Contrabando.
 
+Desde o 3.1.0, cada criatura só pode ser furtada **uma vez**, por um único
+ladino (eram três); quem tentar depois lê o aviso sobre a criatura. O sucesso
+do Furto, a XP de Maestria e o saque (gold, pontos, Caixa de Contrabando e
+Pergaminho do Ladino) aparecem acima da criatura.
+
 ## Maestrias de Ladino
 
 Com o Furto aprendido, o Compêndio do Caçador ganha a aba **Ladino**, com nove
@@ -31,6 +36,19 @@ Maestrias próprias. Elas se aprendem com o **Pergaminho do Ladino**, que
 continua caindo para venda mesmo depois de você aprender todas, e sobem sem
 teto de nível. Níveis além do teto dão um bônus universal de **+0,5%** de gold
 no Furto.
+
+O 3.1.0 trouxe mais quatro Maestrias para a aba, e as descrições de todas foram
+ampliadas na tooltip:
+
+| Maestria | Efeito |
+|---|---|
+| **Saque Duplo** | Chance de dobrar o saque do Furto, de **1%** + **0,25%** por nível até **15%**, rolada à parte da Roupa de Ladino |
+| **Segundo Passe** | Chance, ao concluir um Furto, de liberar mais um furto seu na mesma criatura, de **5%** + **0,75%** por nível até **45%** |
+| **Emboscada (Ambush)** | Veio do Compêndio PvM com o nível que você tinha; os pontos PvM foram devolvidos e o slot PvM ficou livre para combar com Sem Rastro |
+| **Mãos de Cofre** | Reduz o ruído e o alerta dos guardiões dos [Baús do Cofre Selado](cofre-selado.md); o Pergaminho do Ladino pode trazê-la |
+
+O ladino também rouba a chave dos guardiões dos Baús do Cofre Selado e ganha
+Pontos de Ladino e XP com isso.
 
 ## Itens de Silvo
 

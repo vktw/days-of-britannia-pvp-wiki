@@ -25,9 +25,26 @@ menus. When a translation does not exist, the system uses the available
 language. The preference also applies to Help, Patch Notes, Achievements, and
 the Hunter's Compendium.
 
+Since 3.1.0 the window also has these sections:
+
+- **Account:** link an e-mail (a code comes to it and you type it in the window; one e-mail serves up to three accounts), change the e-mail by confirming the new one with a code (it takes effect in 24 hours, and the old one is told) and use **Change password**, with the current password and a new one of at least 8 characters.
+- **PvP:** the PvP preferences, also in Portuguese.
+- **Guide:** turns off the first steps' arrow; the message naming the next place stays.
+
+## `.email` and `.senha` (`.password`)
+
+Open the same e-mail and password windows as the Account section of
+`.options`.
+
+!!! tip "Forgot your password?"
+    At the login screen, type your account and, as the password, `recover`. A
+    new password comes to the linked e-mail and is valid for 24 hours; the old
+    one keeps working until you log in with the new one. Launcher 1.6.0 also
+    adds password and account recovery.
+
 ## `.pvp`
 
-Open PvP preferences for the colored potion cooldown bar, which empties each second, and poison application messages.
+Open the PvP preferences, in the PvP section of `.options`, for the colored potion cooldown bar, which empties each second, and poison application messages.
 
 ## `.skillcheck`
 

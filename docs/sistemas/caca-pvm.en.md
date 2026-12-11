@@ -73,6 +73,15 @@ and calls other orcs to the fight. Creatures with this mind are worth more
 Threat, with more gold, XP, and loot. In 0.51.0, it resists chained Peacemaking
 and Provocation.
 
+## Automatic retarget in 3.1.0
+
+In war mode, when your target dies and other creatures are still attacking you,
+your character attacks the nearest of them by itself, up to **12** tiles away.
+Only wild creatures that attacked you first: never players, pets or players'
+summons. If the creature you are hitting runs out of your weapon's reach for
+**3 seconds** while another one is hitting you within reach, your character
+turns to that one. Spells stay manual, and outside war mode nothing changes.
+
 ## Tips
 
 See [PvM Mastery](pvm-mastery.md) for progression and [PvM rewards](../itens/recompensas-pvm.md)

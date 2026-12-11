@@ -87,7 +87,7 @@ fórmula de PvP não mudam.
 
 ## Kits oficiais
 
-Arena e o Starter PvP Iron kit compartilham sete opções: **Bow, War Mace, Kryss, Bardiche, Black Staff, War Hammer e Axe**. Kryss, Bardiche e Axe chegam com Deadly Poison; as outras quatro mantêm seu papel sem poison.
+Arena e o Starter PvP Iron kit compartilham sete opções: **Bow, War Mace, Kryss, Bardiche, Black Staff, War Hammer e Axe**. Kryss, Bardiche e Axe chegam com Deadly Poison; as outras quatro mantêm seu papel sem poison. Desde o 3.1.0, o kit Iron das Arenas e do Free-for-All e o kit de Lux e Nox trazem também Repeating Crossbow, Magical Shortbow e **100** bolts.
 
 Nem toda arma existente no cliente circula para jogadores. O catálogo do shard prioriza opções compatíveis com humanos e com o ruleset clássico.
 

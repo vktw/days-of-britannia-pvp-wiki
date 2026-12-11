@@ -68,6 +68,10 @@ of the Brood**, um escudo Invulnerability com **Infestation** contra as
 criaturas que te acertam, e a encadernação do Rei. Quem feriu Grummoth recebe o
 título **the Rotcleaver**.
 
+Desde o 3.1.0, o Chamado tem conquistas próprias, com os títulos **the
+Wormbane**, **the Rotbane** e **the Lord of the Rot**; as contagens começam
+nesse patch. Veja [Achievements](achievements.md).
+
 ## Interface e terreno
 
 Com o cliente DoB atualizado, o mapa-múndi mostra o Chamado assim que ele é
