@@ -43,7 +43,7 @@ hide:
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
       <a href="sistemas/cofre-selado/">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="9" width="18" height="11" rx="1.5"/><path d="M3 13h18"/><path d="M5 9c0-3 3-5 7-5s7 2 7 5"/><circle cx="12" cy="16.5" r="1.3"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-31-cofre-selado.webp?v=20261212" alt="A hidden player behind a Sealed Vault keeper, with its vision cone on the ground and the vigilance bar on screen" width="960" height="540" loading="lazy">
         <strong>Sealed Vault chests</strong>
         <p>An ownerless chest rises every two hours. Wait for the keeper to turn its back and steal the key with Stealing, no crime.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
@@ -51,7 +51,7 @@ hide:
     </li>
     <li>
       <a href="comandos/">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.2 7 10 4-1.8 7-5.5 7-10V6Z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10 11V9.5a2 2 0 0 1 4 0V11"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-31-conta.webp?v=20261212" alt="The in-game account e-mail window, with new e-mail, password and code fields and the password recovery tip" width="960" height="540" loading="lazy">
         <strong>A protected account</strong>
         <p>Link an e-mail in .options to recover a forgotten password, and change your password in the game.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
@@ -59,7 +59,7 @@ hide:
     </li>
     <li>
       <a href="combate/#murderer-bounty-in-310">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a7 7 0 0 0-7 7c0 2.4 1.2 4 2.5 5v3h9v-3c1.3-1 2.5-2.6 2.5-5a7 7 0 0 0-7-7Z"/><circle cx="9.3" cy="10.5" r="1.4"/><circle cx="14.7" cy="10.5" r="1.4"/><path d="M10 18v3M14 18v3"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-31-assassinos.webp?v=20261212" alt="Mounted players in a Felucca graveyard, with chests on the ground, fighting a murderer" width="960" height="540" loading="lazy">
         <strong>Murderer Bounty</strong>
         <p>Put bank gold on the head of a Felucca murderer and climb the new hunter rankings.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
@@ -67,7 +67,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/mapas-tesouro/">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20Z"/><path d="M9 4v13.5M15 6.5V20"/><path d="m16.5 10 2 2m0-2-2 2"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-31-livro-mapas.webp?v=20261212" alt="The Treasure Map Book open at its index, with maps by level, by deadline and undecoded" width="960" height="540" loading="lazy">
         <strong>Map Book</strong>
         <p>Holds maps not yet decoded, loses no map at the 30-day reset and digs your nearest map with one button.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>

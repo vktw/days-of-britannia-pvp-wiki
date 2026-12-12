@@ -43,7 +43,7 @@ hide:
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
       <a href="sistemas/cofre-selado/">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="9" width="18" height="11" rx="1.5"/><path d="M3 13h18"/><path d="M5 9c0-3 3-5 7-5s7 2 7 5"/><circle cx="12" cy="16.5" r="1.3"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/patch-31-cofre-selado.webp?v=20261212" alt="Jogador escondido atrás de um guardião do Cofre Selado, com o cone de visão no chão e a barra de vigilância na tela" width="960" height="540" loading="lazy">
         <strong>Baús do Cofre Selado</strong>
         <p>Um baú sem dono surge a cada duas horas. Espere o guardião dar as costas e roube a chave com Stealing, sem crime.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
@@ -51,7 +51,7 @@ hide:
     </li>
     <li>
       <a href="comandos/">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.2 7 10 4-1.8 7-5.5 7-10V6Z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10 11V9.5a2 2 0 0 1 4 0V11"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/patch-31-conta.webp?v=20261212" alt="Janela E-mail da conta no jogo, com os campos de novo e-mail, senha e código e a dica de recuperar a senha" width="960" height="540" loading="lazy">
         <strong>Conta protegida</strong>
         <p>Vincule um e-mail em .options para recuperar a senha esquecida e troque a senha dentro do jogo.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
@@ -59,7 +59,7 @@ hide:
     </li>
     <li>
       <a href="combate/#caca-aos-assassinos-no-310">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a7 7 0 0 0-7 7c0 2.4 1.2 4 2.5 5v3h9v-3c1.3-1 2.5-2.6 2.5-5a7 7 0 0 0-7-7Z"/><circle cx="9.3" cy="10.5" r="1.4"/><circle cx="14.7" cy="10.5" r="1.4"/><path d="M10 18v3M14 18v3"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/patch-31-assassinos.webp?v=20261212" alt="Jogadores montados num cemitério de Felucca, com baús no chão, lutando contra um assassino" width="960" height="540" loading="lazy">
         <strong>Caça aos Assassinos</strong>
         <p>Ponha gold do banco a prêmio pela cabeça de um assassino de Felucca e suba nos novos rankings de caçadores.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
@@ -67,7 +67,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/mapas-tesouro/">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20Z"/><path d="M9 4v13.5M15 6.5V20"/><path d="m16.5 10 2 2m0-2-2 2"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/patch-31-livro-mapas.webp?v=20261212" alt="Livro de Mapas do Tesouro aberto no índice, com mapas por nível, por prazo e não decodificados" width="960" height="540" loading="lazy">
         <strong>Livro de Mapas</strong>
         <p>Guarda mapas ainda não decodificados, não perde mapa no reset de 30 dias e cava o mapa mais próximo com um botão.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>

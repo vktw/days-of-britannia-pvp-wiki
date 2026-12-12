@@ -123,7 +123,7 @@ O **Treasure Map Book** conta como **um único item** no container que o guarda,
 
 - O livro guarda também mapas **ainda não decodificados**. Cada um mostra o nível e a facet e tem o botão **Decodificar**, que usa a sua Cartography e deixa o mapa no livro. Mapa decodificado por outro jogador continua recusado. Como o livro é blessed, esses mapas também ficam com você ao morrer.
 - No reset de **30** dias, nenhum mapa sai do livro: o não decodificado fica e só o baú muda de lugar; o decodificado volta a ser não decodificado, o baú muda de lugar e você pode decodificá-lo de novo ali mesmo. O aviso chega na hora, ou no próximo login se você estava offline. O índice e a lista mostram quando cada mapa expira.
-- Um botão **Dig** escava, onde você está e sem cursor, o mapa seu do livro mais próximo; o mapa escavado sai do livro para a mochila.
+- O botão **Cavar** escava, onde você está e sem cursor, o mapa seu do livro mais próximo; o mapa escavado sai do livro para a mochila.
 
 ## Continue explorando
 
