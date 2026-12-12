@@ -71,6 +71,13 @@ under Magic Damage Resistance, as "+N% Armor".
 - The **shark tank** is made at **101.0** effective Carpentry from **200,000** iron ingots and **100,000** wood (boards or logs), from your backpack, commodity deeds in your backpack or the house's Resource Chest with crafting on. One per house, facing south or east.
 - If the tank is removed or the house is sold or falls, the shark goes to the owner's bank as a statuette; if the house falls, the tank's deed goes there too.
 
+## Announcements in 3.1.0
+
+Slaying or capturing alive any of the three sharks broadcasts globally in game
+and on Discord with the player's name and species. Fortune Tide notices
+(`.fortunetide`, in-game broadcasts and Discord) also mention the Shark Maps
+catchable with a Driftseeker Pole during the tide.
+
 ## Keep exploring
 
 - [Houses](casas.md)

@@ -63,5 +63,9 @@ jogadores, mas continuam utilizáveis normalmente em PvM.
 - [Tubarões de Britannia](tubaroes.md): caça no mar, troféus, tanque e armadura de couro de tubarão.
 - [Acampamento de Camping](camping.md): fogueira de recuperação e ponto de retorno em Felucca.
 
+## Sistemas adicionados no 3.1.0
+
+- [Baús do Cofre Selado](cofre-selado.md): baús sem dono vigiados por um guardião; roube a chave com Stealing e Snooping.
+
 !!! success "Status: 0.45.0"
     A disponibilidade abaixo corresponde ao ruleset oficial.

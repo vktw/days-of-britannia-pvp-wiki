@@ -250,6 +250,7 @@ protection](newcomer.md) before leaving a safe area.
 
 - `.patchnotes`: shows the current version and changes.
 - `.arena`: opens challenges against players or training with the PvP Trainer.
+- `.options`: language, PvP preferences, the guide arrow and the **Account** section, where you link an e-mail to recover a forgotten password.
 - `.pvp`: opens potion notice and cooldown preferences.
 - `.skillcheck`: separates success from gain, explains non-training or saturated
   attempts, and displays protected progress.

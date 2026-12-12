@@ -175,6 +175,16 @@ hours of play**; murderer status takes precedence. Say `*i must consider my sins
 to check the count. The [DoB Cloth Thieving Cape](../craft/tailoring.md) can hide
 the gray status from viewers who have not revealed the wearer.
 
+## Murderer Bounty in 3.1.0
+
+When reporting a killer in Felucca, you may debit gold from your bank (**5,000**
+at least) to place a bounty. If the amount is refused (too low, not a number or
+not enough in the bank), a small window gives you one more try.
+
+On a valid open-world kill, the gold is burned and the hunter claims the
+murderer's head as a trophy. Hunters enter two new `.rankings` tabs, which show
+no amounts, and can earn live titles and **6** permanent achievement titles.
+
 ## After PvP
 
 In 1.3.0, **Spirit Speak** does not heal in PvP: for **2 minutes** after a fight

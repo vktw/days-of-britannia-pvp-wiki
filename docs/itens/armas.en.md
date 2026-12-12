@@ -85,7 +85,7 @@ applies in PvP; skill caps and the PvP formula do not change.
 
 ## Official kits
 
-Arena and the Starter PvP Iron kit share seven choices: **Bow, War Mace, Kryss, Bardiche, Black Staff, War Hammer, and Axe**. Kryss, Bardiche, and Axe arrive with Deadly Poison; the other four keep their non-poison role.
+Arena and the Starter PvP Iron kit share seven choices: **Bow, War Mace, Kryss, Bardiche, Black Staff, War Hammer, and Axe**. Kryss, Bardiche, and Axe arrive with Deadly Poison; the other four keep their non-poison role. Since 3.1.0 the Iron kit of the Arenas and the Free-for-All and the Lux and Nox kit also hold a Repeating Crossbow, a Magical Shortbow and **100** bolts.
 
 Not every weapon present in the client circulates among players. The shard catalog prioritizes options compatible with humans and the classic ruleset.
 

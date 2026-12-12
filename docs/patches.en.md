@@ -6,6 +6,47 @@ description: "Official server patch notes, from the current version back through
 
 This page summarizes changes players can notice. Current numbers and full instructions belong on the reference pages.
 
+## 3.1.0 · A Protected Account
+
+Published on December 11, 2026. Requires the updated DoB client and launcher 1.6.0.
+
+**Account and password**
+
+- In `.options`, under **Account**, link an e-mail to your account: a code comes to the e-mail and you type it in the window. One e-mail serves up to **three** accounts.
+- Forgot your password? At the login screen, type your account and, as the password, `recover`. A new password comes to the linked e-mail: it is valid for **24 hours**, and the old one keeps working until you log in with the new one. Launcher 1.6.0 adds password and account recovery (**Esqueci minha senha** and **Esqueci minha conta**).
+- In `.options`, Account, **Change password**, change your password whenever you like, with the current one and a new one of at least **8** characters. The commands `.email` and `.senha` (or `.password`) open the same windows. To change the e-mail, confirm the new one with a code: the change takes effect in **24 hours**, and the old e-mail is told.
+- The PvP preferences now live in `.options`, in the **PvP** section, also in Portuguese (`.pvp` opens that window), and the first steps' arrow can be turned off in the **Guide** section.
+
+**Sealed Vault chests**
+
+- About every two hours an ownerless chest rises in a dungeon or in the open world, announced to all. A keeper watches each one with the key in its backpack: steal it while hidden, with Stealing (**100**, **103** or **106**, by the chest's level) and no crime; with **100** Snooping you peek and choose the key among three decoys.
+- The keeper detects visible players, faster from the front, projects its vision cone on the ground and shows an alert window. The first time the alert fills it blocks the theft for **30 seconds**; the second time, it attacks. Who opens the chest has **one minute** alone with it; then anyone loots.
+- Achievements **Vault Seeker** (10 chests), **Seal Breaker** (50) and **Lord of the Sealed Vault** (200), each with a title. The Unlock spell no longer opens a map chest while its guardians live.
+
+**Rogue**
+
+- The Rogue also steals the key from the keepers, earning Rogue's Points and XP, and the Rogue tab gains **Vault Hands**, **Double Take** (**1%** + **0.25%** per level, up to **15%**) and **Second Pass** (**5%** + **0.75%** per level, up to **45%**). **Ambush** moved from the PvM Compendium to the Rogue tab, keeping its level and refunding the points.
+- Each creature can be pilfered only once, by a single Rogue (it was three). Pilfer success, XP and loot show over the creature, and the Mastery descriptions were expanded.
+
+**Murderer Bounty**
+
+- When reporting a killer in Felucca, you may debit gold from your bank (**5,000** at least) to place a bounty. On a valid open-world kill, the gold is burned and the hunter claims the murderer's head as a trophy, enters two new `.rankings` tabs (without showing amounts) and can earn live titles and **6** permanent achievement titles.
+
+**PvM, maps and crafting**
+
+- In war mode, when your target dies and other wild creatures are still attacking you, your character attacks the nearest of them, up to **12** tiles away; if the creature you are hitting runs out of your weapon's reach for **3 seconds**, it turns to another one hitting you within reach. Never players, pets or summons; spells stay manual.
+- The **Treasure Map Book** also holds maps not yet decoded, with a **Decode** button. At the **30-day** reset no map leaves the book: the chest moves and a decoded map becomes undecoded again.
+- In Bowcraft/Fletching, **Kindling (up to 100)** makes up to **100** kindling in one click, one board each.
+- **Rot's Call** achievements, with three titles: the Wormbane, the Rotbane and the Lord of the Rot. The counts start with this patch.
+
+**Sea, factions and fixes**
+
+- Slaying or capturing alive any of the three sharks is announced in game and on Discord, and **Fortune Tide** notices include the Shark Maps.
+- **Buccaneer's Den** joins the nightly Lux and Nox rotation alongside Jhelom. The PvP kit of Lux and Nox, the Arenas and the Free-for-All also holds a Repeating Crossbow, a Magical Shortbow and **100** bolts.
+- The DoB Companion and the familiars no longer block Wall of Stone on the target tile, and the Convert Mage Armor service left the Mage Guildmaster and Gnosos, as it had no effect on the shard.
+
+See [Sealed Vault chests](sistemas/cofre-selado.md), [PvM Rogue](sistemas/ladino.md), [Treasure Maps](sistemas/mapas-tesouro.md), [Commands](comandos.md), [Lux and Nox](sistemas/lux-e-nox.md), [Achievements](sistemas/achievements.md) and [Sharks of Britannia](sistemas/tubaroes.md).
+
 ## 3.0.0 · Vinculum
 
 Published on December 8, 2026. Requires the updated DoB client.

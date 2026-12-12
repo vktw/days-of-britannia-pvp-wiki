@@ -171,6 +171,17 @@ diminui em **1 a cada 6 horas de jogo**; murderer tem precedência. Diga
 Cloth](../craft/tailoring.md) pode ocultar o estado cinza de quem ainda não
 revelou o usuário.
 
+## Caça aos Assassinos no 3.1.0
+
+Ao reportar um assassino em Felucca, você pode debitar gold do banco (mínimo de
+**5.000**) para colocá-lo como procurado. Se o valor for recusado (baixo demais,
+não é número ou banco sem saldo), uma janela pequena dá mais uma tentativa.
+
+Em morte válida no mundo aberto, o gold é queimado e o caçador recebe a cabeça
+do assassino como troféu. Os caçadores entram em dois novos rankings no
+`.rankings`, que não mostram valores, e podem ganhar títulos ao vivo e **6**
+títulos permanentes de conquista.
+
 ## Depois do PvP
 
 No 1.3.0, **Spirit Speak** não cura em PvP: até **2 minutos** depois de luta

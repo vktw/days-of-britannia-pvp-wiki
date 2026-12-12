@@ -33,6 +33,11 @@ are drawn. The server calls it **15** and **5 minutes** before it starts.
 - Whoever falls returns after **30 seconds**, immune, at their side's point, cleared of poison, paralysis and combat effects. The safe zone's floor is in the side's color, no enemy enters it and nobody re-enters once out.
 - Whoever disconnects may return while the battle lasts. **60 seconds** with no online opponent ends the battle in victory.
 
+Since 3.1.0, **Buccaneer's Den** joins the nightly rotation alongside Jhelom,
+with three marks, its own spawn points, decoration, sentinels and guard voting
+after the conquest. The lent equipment also holds a Repeating Crossbow, a
+Magical Shortbow and **100** bolts.
+
 ## Ruling the city
 
 The winning side rules the city:

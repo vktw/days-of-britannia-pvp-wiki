@@ -166,6 +166,12 @@ total conta também as conquistas que você já tinha.
 
 Veja [Lux e Nox](lux-e-nox.md) e [Kharag](kharag.md).
 
+## Conquistas do 3.1.0
+
+- **Baús do Cofre Selado:** **Caçador de Cofres** (10 baús), **Quebra-Selos** (50) e **Senhor do Cofre Selado** (200), cada uma com seu título acima do nome. Conta quem abre o baú com a chave; só saquear não conta. Veja [Baús do Cofre Selado](cofre-selado.md).
+- **Chamado da Podridão:** **Chamado Atendido**, **Ceifador de Vermes** e **Flagelo dos Vermes** (50, 500 e 2.500 abates no Chamado), **Despertador** (ser um dos três nomes do nascimento), **Selador de Túmulos** (5 Rasgatúmulos), **Libertador** (25 tentáculos), **Fome do Rei** (100 coágulos), **Regicida da Podridão** e **Fim do Reinado** (10 e 25 quedas de Grummoth) e o conjunto **Senhor da Podridão**. Três dão título acima do nome: **the Wormbane**, **the Rotbane** e **the Lord of the Rot**. As contagens começam no 3.1.0. Veja [O Chamado da Podridão](chamado-da-podridao.md).
+- **Caça aos Assassinos:** **6** títulos permanentes de conquista para quem cobra recompensas por assassinos. Veja [Caça aos Assassinos](../combate/index.md).
+
 ## Limites
 
 Achievements não adicionam pontos, rankings, títulos ou recompensas cosméticas.

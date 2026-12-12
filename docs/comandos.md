@@ -25,9 +25,26 @@ Abre as preferências do personagem, incluindo o idioma **Português** ou
 idioma disponível. A preferência também se aplica a Help, Patch Notes,
 Achievements e Hunter's Compendium.
 
+Desde o 3.1.0, a janela tem também as seções:
+
+- **Conta:** vincule um e-mail (um código chega nele e você o digita na janela; um e-mail serve até três contas), troque o e-mail confirmando o novo com um código (vale em 24 horas, e o antigo recebe aviso) e use **Mudar senha**, com a senha atual e uma nova de pelo menos 8 caracteres.
+- **PvP:** as preferências de PvP, também em português.
+- **Guia:** desliga a seta dos primeiros passos; a mensagem com o próximo lugar continua.
+
+## `.email` e `.senha` (`.password`)
+
+Abrem as mesmas janelas de e-mail e de troca de senha da seção Conta do
+`.options`.
+
+!!! tip "Esqueceu a senha?"
+    Na tela de login, digite sua conta e, no lugar da senha, `recuperar`. Uma
+    senha nova chega no e-mail vinculado e vale por 24 horas; a antiga continua
+    funcionando até você entrar com a nova. O launcher 1.6.0 também tem
+    **Esqueci minha senha** e **Esqueci minha conta**.
+
 ## `.pvp`
 
-Abre as preferências de PvP para a barra colorida de cooldown de poções, que esvazia a cada segundo, e para as mensagens de aplicação de poison.
+Abre as preferências de PvP, na seção PvP do `.options`, para a barra colorida de cooldown de poções, que esvazia a cada segundo, e para as mensagens de aplicação de poison.
 
 ## `.skillcheck`
 

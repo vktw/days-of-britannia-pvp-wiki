@@ -25,12 +25,30 @@ creatures of Threat **Dangerous** and above. Stealing from creatures is
 
 DoB bosses always give a Smuggler's Strongbox.
 
+Since 3.1.0, each creature can be pilfered only **once**, by a single Rogue (it
+was three); whoever tries afterwards reads it over the creature. Pilfer
+success, Mastery XP and loot (gold, points, Smuggler's Strongbox and Rogue's
+Scroll) show over the creature.
+
 ## Rogue Masteries
 
 With Pilfer learned, the Hunter's Compendium gains the **Rogue** tab, with
 nine Masteries of its own. They are learned from the **Rogue's Scroll**, which
 keeps dropping for trade even after you learn them all, and rise with no level
 cap. Levels past the cap give a universal **+0.5%** gold bonus on Pilfer.
+
+Patch 3.1.0 brought four more Masteries to the tab, and the descriptions of all
+of them were expanded in the tooltip:
+
+| Mastery | Effect |
+|---|---|
+| **Double Take** | Chance to double Pilfer loot, from **1%** + **0.25%** per level up to **15%**, rolled apart from the Rogue's Outfit |
+| **Second Pass** | Chance, on a successful Pilfer, to allow one more theft of your own from the same creature, from **5%** + **0.75%** per level up to **45%** |
+| **Ambush** | Moved from the PvM Compendium with the level you had; the PvM points were refunded and its PvM slot freed to combo with Traceless |
+| **Vault Hands** | Lowers the noise and alert of the [Sealed Vault](cofre-selado.md) keepers; the Rogue's Scroll can bring it |
+
+The Rogue also steals the key from the Sealed Vault keepers and earns Rogue's
+Points and XP for it.
 
 ## Silvo's items
 
