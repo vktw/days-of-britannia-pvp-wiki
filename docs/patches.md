@@ -6,6 +6,27 @@ description: "Patch notes oficiais do servidor, da versão atual às mudanças p
 
 Esta página resume mudanças percebidas pelos jogadores. Números atuais e instruções completas ficam nas páginas de referência.
 
+## 3.1.1 · Correções do 3.1
+
+Publicado em 12 de dezembro de 2026. É um hotfix sobre o 3.1.0.
+
+**Ladino**
+
+- Com o **Elixir do Contrabandista** ativo, a mochila também conta o gold **75%** mais leve. O limite da mochila continua em **550 stones**, e o gold do Furto de Criaturas passa a caber nela; quando o elixir acaba, um aviso aparece sobre sua cabeça (ou no login seguinte, se acabou enquanto você estava fora).
+- O Elixir do Contrabandista agora vem no frasco dos elixires, não no vidro das tintas.
+- O Furto de Criaturas permite **duas tentativas falhas por criatura**. Falhas encobertas por Sem Rastro ou Cinza da Sombra também contam; depois da segunda, a criatura vigia sua mochila e você não pode furtá-la. Outros ladinos mantêm suas próprias tentativas.
+- Óleo de Mãos Leves e Elixir do Contrabandista não podem ser usados enquanto o efeito ainda está ativo: o aviso mostra os minutos restantes e o item não é gasto. O aviso de Cinza da Sombra já pronta também aparece sobre sua cabeça.
+
+**Baús do Cofre Selado**
+
+- Quando alguém abre um baú com a chave, todos recebem um aviso no jogo e no Discord com o nome do personagem, o nível do baú e o lugar. Se o baú se destrancar sozinho, o primeiro jogador que o abrir também é anunciado. O anúncio não publica coordenadas.
+
+**Montaria rara**
+
+- Uma 11ª cor entra no sorteio da montaria rara diária: **Moonshroud**, prata perolado do primeiro Great Hart raro, disponível nos oito corpos (llama, cavalos e ostards).
+
+Consulte [Baús do Cofre Selado](sistemas/cofre-selado.md), [Ladino de PvM](sistemas/ladino.md) e [Spawns raros](sistemas/spawns-raros.md).
+
 ## 3.1.0 · Conta Protegida
 
 Publicado em 11 de dezembro de 2026. Exige o cliente DoB atualizado e o launcher 1.6.0.

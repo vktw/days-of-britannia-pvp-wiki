@@ -26,9 +26,11 @@ creatures of Threat **Dangerous** and above. Stealing from creatures is
 DoB bosses always give a Smuggler's Strongbox.
 
 Since 3.1.0, each creature can be pilfered only **once**, by a single Rogue (it
-was three); whoever tries afterwards reads it over the creature. Pilfer
-success, Mastery XP and loot (gold, points, Smuggler's Strongbox and Rogue's
-Scroll) show over the creature.
+was three); whoever tries afterwards reads it over the creature. In 3.1.1, each
+Rogue has **two failed tries** per creature. Failures covered by Traceless or
+Shadow Ash also count; after the second, the creature watches that Rogue's pack,
+without closing the other Rogues' tries. Pilfer success, Mastery XP and loot
+(gold, points, Smuggler's Strongbox and Rogue's Scroll) show over the creature. Pilfer
 
 ## Rogue Masteries
 
@@ -61,9 +63,20 @@ Silvo trades Rogue's Points for the Rogue's items:
 | **Smuggler's Key** | Upgrades a closed Smuggler's Strongbox by +1 tier, or empowers a tier 4 one |
 | **Light Fingers Oil** | Rogue consumable |
 | **Shadow Ash** | Rogue consumable |
-| **Smuggler's Elixir** | -75% gold weight |
+| **Smuggler's Elixir** | -75% gold weight; the backpack applies the relief to gold too |
 
 The robe and outfit can be worn with chainmail or platemail.
+
+## Active consumables in 3.1.1
+
+While **Light-Fingers Oil** or **Smuggler's Elixir** is active, using another
+one of the same type is refused. The item is not spent and the message shows the
+minutes left over your head. **Shadow Ash** also reports over your head when it
+is already ready.
+
+When Smuggler's Elixir ends, the game tells you over your head; if it ends while
+you are away, the message appears at the next login. The elixir uses the elixir
+flask, not the dye bottle.
 
 ## Keep exploring
 

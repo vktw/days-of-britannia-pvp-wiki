@@ -6,6 +6,27 @@ description: "Official server patch notes, from the current version back through
 
 This page summarizes changes players can notice. Current numbers and full instructions belong on the reference pages.
 
+## 3.1.1 · 3.1 Fixes
+
+Published on December 12, 2026. This is a hotfix on 3.1.0.
+
+**Rogue**
+
+- With **Smuggler's Elixir** active, the backpack also counts gold **75%** lighter. The backpack limit remains **550 stones**, and Pilfer gold now fits in it; when the elixir ends, a message appears over your head (or at the next login if it ended while you were away).
+- Smuggler's Elixir now comes in the elixir flask, not the dye bottle.
+- Pilfer allows **two failed tries per creature**. Failures covered by Traceless or Shadow Ash also count; after the second, the creature watches its pack and you can no longer pilfer it. Other Rogues keep their own tries.
+- Light-Fingers Oil and Smuggler's Elixir cannot be used while their effect is active: the message shows the minutes left and the item is not spent. The already-ready Shadow Ash message also appears over your head.
+
+**Sealed Vault chests**
+
+- When someone opens a chest with its key, everyone is told in game and on Discord with the character's name, the chest's level and the place. If the chest unlocks by itself, the first player who opens it is also announced. The announcement never publishes coordinates.
+
+**Rare mount**
+
+- An 11th hue joins the daily rare mount draw: **Moonshroud**, the pearl silver of the first rare Great Hart, available on all eight bodies (llama, horses and ostards).
+
+See [Sealed Vault chests](sistemas/cofre-selado.md), [PvM Rogue](sistemas/ladino.md) and [Rare spawns](sistemas/spawns-raros.md).
+
 ## 3.1.0 · A Protected Account
 
 Published on December 11, 2026. Requires the updated DoB client and launcher 1.6.0.
