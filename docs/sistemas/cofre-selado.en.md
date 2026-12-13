@@ -39,6 +39,11 @@ progress bar.
 - **Thirty minutes** after it unlocks, the chest is gone.
 - The **Unlock** spell does not open a map chest while its guardians live.
 
+When someone opens the chest with its key, everyone is told in game and on
+Discord with the character's name, the chest's level and the place. If the key
+expires or is lost and the chest unlocks by itself, the first player who opens
+it is also announced. The place is shown by name, never by coordinates.
+
 ## Rogue
 
 The [PvM Rogue](ladino.md) also steals the key from the keepers, with a compact

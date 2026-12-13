@@ -47,6 +47,10 @@ accessible area of pre-T2A Felucca wilderness. It appears with one of the
 available families and color variations and requires **90.0 Animal Taming** to
 tame.
 
+Since 3.1.1, the draw has **11** hues. The last is **Moonshroud**, the pearl
+silver of the first rare Great Hart, and it can appear on all eight bodies: the
+llama, four horses and three ostards.
+
 **When it is tamed or dies, replacement starts without a scheduled wait**, as
 soon as a valid location is available for the new mount. There is no 12-hour wait.
 

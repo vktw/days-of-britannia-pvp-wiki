@@ -25,9 +25,12 @@ Felucca de Threat **Dangerous** para cima. Furtar criaturas **nunca é crime**.
 Os chefes do DoB sempre dão uma Caixa de Contrabando.
 
 Desde o 3.1.0, cada criatura só pode ser furtada **uma vez**, por um único
-ladino (eram três); quem tentar depois lê o aviso sobre a criatura. O sucesso
-do Furto, a XP de Maestria e o saque (gold, pontos, Caixa de Contrabando e
-Pergaminho do Ladino) aparecem acima da criatura.
+ladino (eram três); quem tentar depois lê o aviso sobre a criatura. No 3.1.1,
+cada ladino tem **duas tentativas falhas** por criatura. Falhas encobertas por
+Sem Rastro ou Cinza da Sombra também contam; depois da segunda, a criatura vigia
+a mochila desse ladino, sem fechar as tentativas dos outros. O sucesso do Furto,
+a XP de Maestria e o saque (gold, pontos, Caixa de Contrabando e Pergaminho do
+Ladino) aparecem acima da criatura.
 
 ## Maestrias de Ladino
 
@@ -61,9 +64,20 @@ Silvo troca Pontos de Ladino pelos itens do ladino:
 | **Chave de Contrabandista** | Melhora uma Caixa de Contrabando fechada em +1 tier, ou potencializa uma de tier 4 |
 | **Óleo de Mãos Leves** | Consumível do ladino |
 | **Cinza da Sombra** | Consumível do ladino |
-| **Elixir do Contrabandista** | -75% no peso do gold |
+| **Elixir do Contrabandista** | -75% no peso do gold; a mochila também aplica esse alívio ao gold |
 
 O robe e o conjunto podem ser usados com chainmail ou platemail.
+
+## Consumíveis ativos no 3.1.1
+
+Enquanto o **Óleo de Mãos Leves** ou o **Elixir do Contrabandista** estiver
+ativo, usar outro do mesmo tipo é recusado. O item não é gasto e o aviso mostra
+os minutos restantes sobre sua cabeça. A **Cinza da Sombra** já pronta também
+informa isso sobre sua cabeça.
+
+Quando o Elixir do Contrabandista termina, o jogo avisa sobre sua cabeça; se ele
+terminar enquanto você estiver fora, o aviso aparece no login seguinte. O elixir
+usa o frasco dos elixires, não o vidro de tinta.
 
 ## Continue explorando
 

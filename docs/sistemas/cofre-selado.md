@@ -39,6 +39,11 @@ projeta o cone de visão no chão. A janela de alerta mostra o estado (**Calmo**
 - **Trinta minutos** depois de destrancado, o baú some.
 - A magia **Unlock** não abre baú de mapa enquanto os guardiões dele vivem.
 
+Quando alguém abre o baú com a chave, todos recebem um anúncio no jogo e no
+Discord com o nome do personagem, o nível do baú e o lugar. Se a chave vencer
+ou se perder e o baú se destrancar sozinho, o primeiro jogador que o abrir
+também é anunciado. O lugar é mostrado pelo nome, nunca por coordenadas.
+
 ## Ladino
 
 O [Ladino de PvM](ladino.md) também rouba a chave dos guardiões, com um alerta

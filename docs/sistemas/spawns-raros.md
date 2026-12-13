@@ -47,6 +47,10 @@ uma área acessível da natureza pré-T2A de Felucca. Ela aparece com uma das
 famílias e variações de cor disponíveis e exige **Animal Taming 90.0** para ser
 domada.
 
+Desde o 3.1.1, o sorteio tem **11** cores. A última é **Moonshroud**, prata
+perolado do primeiro Great Hart raro, e pode aparecer nos oito corpos: llama,
+os quatro cavalos e os três ostards.
+
 **Ao ser domada ou morrer, a reposição começa sem espera programada**, assim
 que houver um local válido para a nova montaria. Não é preciso aguardar 12 horas.
 
