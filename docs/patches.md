@@ -6,6 +6,36 @@ description: "Patch notes oficiais do servidor, da versão atual às mudanças p
 
 Esta página resume mudanças percebidas pelos jogadores. Números atuais e instruções completas ficam nas páginas de referência.
 
+## 3.2.0 · Familiares de todas as escolas
+
+Publicado em 15 de dezembro de 2026. Exige o cliente DoB com **dob-uikit.14**.
+
+**Familiares e lore**
+
+- Orsolya Vanthe, no **Safe Haven** de Nujel'm, agora vincula também **Comes Glaciei**, **Comes Vitae**, **Comes Umbrae**, **Comes Sanguinis**, **Comes Tempestatis** e **Comes Mortis**. Cada escola tem seu fragmento, sua arte e as formas **Nascens**, **Vigilans** e **Potens**, nos níveis **1**, **50** e **100**. O vínculo custa **100** fragmentos da escola e **250.000** de gold.
+- Os novos fragmentos caem do grupo de criaturas fraco à escola correspondente, como os pergaminhos dos Arcanos. Um pergaminho da escola ainda pode ser trocado por **3** fragmentos; os fragmentos Ignis e Vacui que você já tinha continuam válidos. O **Liber Comitum** reúne todos os familiares.
+- Ignis ganhou resistência mágica e Vacui ganhou vida; as oito escolas têm perfis próprios. O XP pronto para comprar continua acumulando no Liber Comitum, sem reiniciar.
+- Criaturas que dão loot podem deixar folhas da história do DoB. Leve-as a **Maren Wren**, no Safe Haven de Nujel'm: duas folhas repetidas valem uma que falta. A primeira entrega libera somente o capítulo de **Modry**, com **6** folhas, e dá uma pintura de Modry uma vez por conta.
+
+**Itens, craft e recompensas**
+
+- O **Quiver of Infinity** pode aparecer raramente no Loot Pack, no lugar de parte do Powder of Translocation. Guarda até **500** flechas ou bolts, reduz o peso da munição pela metade, pesa **1 stone**, não é blessed e ocupa o lugar da capa.
+- Em Bowcraft/Fletching, **Campfire Kindling** usa **100 boards** da madeira escolhida para fazer um kindling de acampamento. Com menos de 100 boards nada é criado nem gasto. O kindling comum continua usando uma board; com **101.0 Camping**, acendê-lo informa como fazer o acampamento.
+- O Armory aceita deeds de commodity de reagentes: guardar a deed adiciona os reagentes ao estoque e consome a deed. Deeds de outros recursos e deeds vazias continuam recusadas.
+- O **Shark Tank** fica na categoria **Misc. Add-Ons** de Carpentry. O loot de um tubarão morto pelo seu pet, familiar ou summon passa a deixar o loot próprio; o troféu ainda exige seu golpe final com o arpão. Tanques já colocados corrigem a água sob a borda.
+- O **Santa's Robe**, vendido pelo Christmas Keeper por **2.500 Christmas Candy**, é limitado a uma por conta, dá **+5** STR, DEX e INT, tem **250** de durabilidade e não aceita dye. Cada candy agora pesa **0,01** stone.
+- O **Galewrap** (+**3** DEX, **200** de durabilidade) e o Vault Coffer/Chest entram nos Baús do Cofre Selado, junto de Vault Dye e Vault Binding. Os dois chests comportam **250** itens; o Galewrap e o Coffer aparecem em Hoard e Trove, e o Chest somente em Trove.
+
+**Regras e temporada**
+
+- Diga `*i must consider my sins*` para abrir a janela com kills, steal counts, próxima queda em tempo jogado e dois controles independentes para pausar a decadência. Ao retomar, o relógio continua do ponto em que parou.
+- Títulos do DoB passam a aparecer acima do nome, nunca como subtítulo; um novo título substitui o que está visível, e os demais continuam no menu.
+- Pets, familiares e summons não revelam mais o jogador escondido com Detect Hidden. Um tubarão morto por essas criaturas deixa couro, bife e a chance de dye como se você o tivesse matado; o troféu continua exigindo o arpão.
+- A **Season of the Frozen Tide** acontece de **1 a 31 de janeiro**. A cada quatro horas surge um iceberg no mar de Felucca. Navegar até **12 tiles** dele puxa você, montaria e pets para o gelo em **5 segundos**; no iceberg há três ondas de piratas espectrais e orcs, depois o fantasma do Admiral Jack. Apenas golpes desferidos do gelo causam dano. O Shipwreck Master troca Tidemarks por recompensas até **7 de fevereiro**, e **10** icebergs dão o título **the Tidebinder**.
+- A arte nova do capitão e as recompensas decorativas piratas permanecem indisponíveis até um cliente que as carregue; o town decor também não está ativo.
+
+Consulte [Familiares](sistemas/familiares.md), [Baús do Cofre Selado](sistemas/cofre-selado.md), [Acampamento de Camping](sistemas/camping.md), [Tubarões de Britannia](sistemas/tubaroes.md), [Casas](sistemas/casas.md), [Recompensas PvM](itens/recompensas-pvm.md) e [Season of the Frozen Tide](sistemas/season-of-frozen-tide.md).
+
 ## 3.1.1 · Correções do 3.1
 
 Publicado em 12 de dezembro de 2026. É um hotfix sobre o 3.1.0.

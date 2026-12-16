@@ -78,6 +78,10 @@ jogo e no Discord com o nome do jogador e a espécie. Os avisos da Fortune Tide
 (`.fortunetide`, anúncios no jogo e no Discord) incluem também os Mapas de
 Tubarão pescáveis com a Driftseeker Pole durante a maré.
 
+## Ajustes no 3.2.0
+
+Se o último golpe de um tubarão for dado pelo seu pet, familiar ou summon, ele deixa o loot próprio, incluindo couro, bife e a chance de dye. O troféu de cabeça ainda exige seu próprio golpe final com o arpão. A água de tanques já colocados é migrada para ficar abaixo da borda.
+
 ## Continue explorando
 
 - [Casas](casas.md)

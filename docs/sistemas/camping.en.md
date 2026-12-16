@@ -10,9 +10,12 @@ creature.
 
 ## How to make one
 
-1. Use a blade on **100** logs of one wood in your backpack to make camp kindling.
-2. Place the kindling on the ground in Felucca's open world, outside guarded towns, houses and dungeons.
-3. With **101.0** Camping, from an amulet or a Treasure Tome of Expertise, double-click it to light it.
+1. In Bowcraft/Fletching, choose **Campfire Kindling** and use **100 boards** of the selected wood; with fewer than 100, nothing is made or spent.
+2. Or use a blade on **100** logs of one wood in your backpack to make camp kindling.
+3. Place the kindling on the ground in Felucca's open world, outside guarded towns, houses and dungeons.
+4. With **101.0** Camping, double-click it to light it. Amulets and Treasure Tomes of Expertise remain valid.
+
+Ordinary kindling still uses one board. When you light it with **101.0** Camping, the game says it is an ordinary campfire and explains how to make camp kindling.
 
 Fires of special woods show their logs painted in that wood's color.
 

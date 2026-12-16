@@ -36,7 +36,6 @@ description: "Bowcraft e Fletching: arcos, flechas, curvas de sucesso e simulado
   </div>
 </section>
 
-## Kindling em lote no 3.1.0
+## Campfire Kindling no 3.2.0
 
-Na categoria **Materials**, a opção **Kindling (up to 100)** faz até **100**
-kindling com um clique, gastando uma board por kindling.
+Na categoria **Materials**, **Campfire Kindling** usa **100 boards** da madeira selecionada para fazer um kindling de acampamento. Com menos de 100 boards, nada é criado nem gasto. **Kindling** continua fazendo o kindling comum com uma board.

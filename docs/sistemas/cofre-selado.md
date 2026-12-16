@@ -44,6 +44,16 @@ Discord com o nome do personagem, o nível do baú e o lugar. Se a chave vencer
 ou se perder e o baú se destrancar sozinho, o primeiro jogador que o abrir
 também é anunciado. O lugar é mostrado pelo nome, nunca por coordenadas.
 
+## Itens novos no 3.2.0
+
+Os baús podem trazer cinco itens que não aparecem em baús de mapas:
+
+- **Vault Dye**, de uma aplicação, e **Vault Binding**, na cor cobre **3010**;
+- **Galewrap**, um half apron com **+3** de DEX, **200** de durabilidade e possibilidade de dye;
+- **Vault Coffer** e **Vault Chest**, containers para casa com capacidade de **250** itens cada.
+
+O Galewrap e o Vault Coffer aparecem nos níveis **Hoard** e **Trove**. O Vault Chest aparece somente em **Trove**.
+
 ## Ladino
 
 O [Ladino de PvM](ladino.md) também rouba a chave dos guardiões, com um alerta

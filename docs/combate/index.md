@@ -169,7 +169,7 @@ interferem, e bancos, vendors e moongates continuam funcionando. A contagem
 diminui em **1 a cada 6 horas de jogo**; murderer tem precedência. Diga
 `*i must consider my sins*` para consultar a contagem. A [Thieving Cape de DoB
 Cloth](../craft/tailoring.md) pode ocultar o estado cinza de quem ainda não
-revelou o usuário.
+revelou o usuário. No 3.2.0, esse comando também abre a janela **Meus Pecados**, com kills recentes, kills totais e steal counts, o tempo até a próxima queda e um botão independente para pausar cada decadência. A pausa não tem limite; ao retomar, o relógio continua do ponto em que parou.
 
 ## Caça aos Assassinos no 3.1.0
 

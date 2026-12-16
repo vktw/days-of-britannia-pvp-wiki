@@ -98,6 +98,10 @@ durabilidade — grave de novo os seus loadouts para valer. A pausa entre açõe
 bônus em roxo e os atributos em menor (o amuleto mostra o bônus da perícia), e
 a busca também acha esses textos.
 
+## Deeds de reagentes no 3.2.0
+
+O Armory aceita **reagent commodity deeds**. Ao guardar uma deed preenchida, os reagentes são adicionados ao estoque e a deed é consumida, como no resgate pelo banco. Deeds de outros recursos e deeds vazias continuam fora.
+
 ## Krampus em Dagger Isle no 2.8.0
 
 A área ao sul da montanha de **Dagger Isle** não aceita mais casas nem cercados

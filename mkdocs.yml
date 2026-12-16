@@ -17,7 +17,7 @@ theme:
   palette:
     scheme: dob
 extra:
-  dob_version: "3.1.1"
+  dob_version: "3.2.0"
   # Temporadas mensais da home (selo do topo, cartão da temporada e linha do
   # tempo). Ordem cronológica. Datas no fuso de Brasília; a página escolhe a
   # temporada ativa pela data do visitante, então a troca de mês não exige
@@ -145,6 +145,7 @@ plugins:
             Baús do Cofre Selado: Sealed Vault chests
             Tubarões de Britannia: Sharks of Britannia
             Acampamento de Camping: Camping fire
+            Season of the Frozen Tide: Season of the Frozen Tide
             Lux e Nox: Lux and Nox
             Whispers of Britannia: Whispers of Britannia
             PvP: PvP
@@ -255,6 +256,7 @@ nav:
           - Season of the Wild Hunt: sistemas/wild-hunt.md
           - Season of the Witch: sistemas/season-of-the-witch.md
           - Season of Thorns: sistemas/season-of-thorns.md
+          - Season of the Frozen Tide: sistemas/season-of-frozen-tide.md
       - Casas e economia:
           - Casas: sistemas/casas.md
           - Kharag, o Coração da Terra: sistemas/kharag.md

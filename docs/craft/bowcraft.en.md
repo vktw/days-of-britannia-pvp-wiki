@@ -36,7 +36,6 @@ description: "Bowcraft and Fletching: bows, arrows, success curves, and the shar
   </div>
 </section>
 
-## Batch kindling in 3.1.0
+## Campfire Kindling in 3.2.0
 
-Under **Materials**, the option **Kindling (up to 100)** makes up to **100**
-kindling in one click, one board each.
+Under **Materials**, **Campfire Kindling** uses **100 boards** of the selected wood to make camp kindling. With fewer than 100 boards, nothing is made or spent. **Kindling** still makes ordinary kindling with one board.

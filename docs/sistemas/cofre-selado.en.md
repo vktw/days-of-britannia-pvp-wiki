@@ -44,6 +44,16 @@ Discord with the character's name, the chest's level and the place. If the key
 expires or is lost and the chest unlocks by itself, the first player who opens
 it is also announced. The place is shown by name, never by coordinates.
 
+## New items in 3.2.0
+
+The chests can contain five items that never appear in map chests:
+
+- **Vault Dye**, one use, and **Vault Binding**, in copper hue **3010**;
+- **Galewrap**, a half apron with **+3** Dexterity, **200** durability, and dye support;
+- **Vault Coffer** and **Vault Chest**, house containers holding **250** items each.
+
+Galewrap and Vault Coffer appear in **Hoard** and **Trove**. Vault Chest appears only in **Trove**.
+
 ## Rogue
 
 The [PvM Rogue](ladino.md) also steals the key from the keepers, with a compact
