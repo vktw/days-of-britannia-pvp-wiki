@@ -17,6 +17,8 @@ A custom Loot Pack delivers one item from one of these categories:
 - magical skill amulets;
 - utilities such as a Bag of Sending or Powder of Translocation.
 
+In 3.2.0, a rare utility can be the **Quiver of Infinity**, instead of some Powder of Translocation. It holds up to **500** arrows or bolts, halves ammunition weight, weighs **1 stone**, is not blessed, and takes the cloak slot.
+
 In 0.50.0, utilities rarely include **Academic Books**, the ingredient of the
 Carpentry Academic Bookcase. In 1.1.0 come **Reinforced Cloth** (cloth for
 double-durability garments, via Tailoring) and rare **masks**: one per Daily

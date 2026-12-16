@@ -6,6 +6,36 @@ description: "Official server patch notes, from the current version back through
 
 This page summarizes changes players can notice. Current numbers and full instructions belong on the reference pages.
 
+## 3.2.0 · Familiars of Every School
+
+Published on December 15, 2026. Requires the DoB client with **dob-uikit.14**.
+
+**Familiars and lore**
+
+- In the Nujel'm **Safe Haven**, Orsolya Vanthe now also binds **Comes Glaciei**, **Comes Vitae**, **Comes Umbrae**, **Comes Sanguinis**, **Comes Tempestatis**, and **Comes Mortis**. Each school has its own fragment, art, and the **Nascens**, **Vigilans**, and **Potens** forms at levels **1**, **50**, and **100**. Binding costs **100** fragments of the school and **250,000** gold.
+- The new fragments drop from creatures weak to the matching school, as Arcana scrolls do. A school scroll can still be exchanged for **3** fragments; your existing Ignis and Vacui fragments remain valid. The **Liber Comitum** lists every familiar.
+- Ignis gained magic resistance and Vacui gained life; all eight schools have their own profiles. XP ready to buy keeps accumulating in the Liber Comitum instead of resetting.
+- Creatures that give loot may leave leaves from DoB's story. Take them to **Maren Wren** in the Nujel'm Safe Haven: two repeated leaves buy one missing leaf. The first release contains only **Modry's** chapter, with **6** leaves, and gives one Modry painting per account.
+
+**Items, crafting, and rewards**
+
+- The **Quiver of Infinity** can rarely appear in a Loot Pack instead of some Powder of Translocation. It holds up to **500** arrows or bolts, halves ammunition weight, weighs **1 stone**, is not blessed, and takes the cloak slot.
+- In Bowcraft/Fletching, **Campfire Kindling** uses **100 boards** of the selected wood to make camp kindling. With fewer than 100 boards, nothing is made or spent. Ordinary kindling still uses one board; with **101.0 Camping**, lighting it explains how to make a camp.
+- The Armory accepts reagent commodity deeds: storing one adds its reagents to storage and spends the deed. Deeds for other resources and empty deeds remain refused.
+- The **Shark Tank** now sits under Carpentry's **Misc. Add-Ons**. A shark killed by your pet, familiar, or summon leaves its own loot; the trophy still requires your final harpoon blow. Existing tanks fix the water beneath their edging.
+- The **Santa's Robe**, sold by the Christmas Keeper for **2,500 Christmas Candy**, is limited to one per account, gives **+5** STR, DEX, and INT, has **250** durability, and cannot be dyed. Each candy now weighs **0.01** stone.
+- The **Galewrap** (+**3** DEX, **200** durability) and the Vault Coffer/Chest join the Sealed Vault chests, alongside Vault Dye and Vault Binding. Both chests hold **250** items; Galewrap and Coffer appear in Hoard and Trove, and the Chest only in Trove.
+
+**Rules and season**
+
+- Say `*i must consider my sins*` to open the window with kills, steal counts, the next fall in played time, and two independent controls to pause decay. When resumed, each clock continues where it stopped.
+- DoB titles now show above the name, never as a subtitle; a new title replaces the visible one, while the others remain in the menu.
+- Pets, familiars, and summons no longer reveal a hidden player with Detect Hidden. A shark killed by them leaves leather, steak, and its dye chance as if you killed it; the trophy still requires the harpoon.
+- The **Season of the Frozen Tide** runs from **1 to 31 January**. An iceberg rises in the Felucca sea every four hours. Sailing within **12 tiles** pulls you, your mount, and pets onto the ice in **5 seconds**; three waves of spectral pirates and orcs come first, then Admiral Jack's ghost. Only blows struck from the ice deal damage. The Shipwreck Master trades Tidemarks for rewards through **7 February**, and **10** icebergs grant **the Tidebinder** title.
+- The captain's new art and pirate decorative rewards remain unavailable until a client that carries them; town decoration is also off.
+
+See [Familiars](sistemas/familiares.md), [Sealed Vault chests](sistemas/cofre-selado.md), [Camping fire](sistemas/camping.md), [Sharks of Britannia](sistemas/tubaroes.md), [Houses](sistemas/casas.md), [PvM rewards](itens/recompensas-pvm.md), and [Season of the Frozen Tide](sistemas/season-of-frozen-tide.md).
+
 ## 3.1.1 · 3.1 Fixes
 
 Published on December 12, 2026. This is a hotfix on 3.1.0.

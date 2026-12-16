@@ -16,6 +16,12 @@ vincula um familiar a quem carrega o **Magnum Opus** do Códice do Caçador.
 |---|---|---|---|
 | **Comes Ignis** | Fogo | Causa mais dano | Fragmentum Ignis |
 | **Comes Vacui** | Vazio | Toma menos dano | Fragmentum Vacui |
+| **Comes Glaciei** | Gelo | Perfil próprio | Fragmentum Glaciei |
+| **Comes Vitae** | Vida | Perfil próprio | Fragmentum Vitae |
+| **Comes Umbrae** | Sombra | Perfil próprio | Fragmentum Umbrae |
+| **Comes Sanguinis** | Sangue | Perfil próprio | Fragmentum Sanguinis |
+| **Comes Tempestatis** | Tempestade | Perfil próprio | Fragmentum Tempestatis |
+| **Comes Mortis** | Morte | Perfil próprio | Fragmentum Mortis |
 
 Cada familiar custa **100** fragmentos da linha dele e **250.000** de gold,
 o primeiro e o segundo, tirados da mochila e do banco. Orsolya vincula na hora,
@@ -29,6 +35,7 @@ Os fragmentos empilham e podem ser negociados.
 
 - **Fragmentum Ignis** cai das criaturas fracas aos Arcanos da luz: mortos-vivos, aracnídeos, répteis e abissais.
 - **Fragmentum Vacui** cai das criaturas fracas aos Arcanos da sombra: humanoides, fadas e elementais.
+- Cada uma das outras seis escolas tem seu próprio fragmento, que cai do grupo de criaturas fraco a ela, seguindo a regra dos pergaminhos dos Arcanos.
 - Os bosses raros dão **5** fragmentos a cada jogador que os feriu.
 - Orsolya troca um pergaminho dos Arcanos por **3** fragmentos da linha dele.
 
@@ -64,6 +71,8 @@ a cada nível:
 | 100 | Potens | Luta como um Cu Sidhe, e segue crescendo |
 
 O familiar também pode ganhar um nome dado por você.
+
+O **Liber Comitum** lista os oito familiares e continua acumulando o XP pronto para compra de níveis. Comes Ignis agora tem resistência mágica e Comes Vacui tem mais vida; as demais escolas têm perfis próprios.
 
 ## Continue explorando
 

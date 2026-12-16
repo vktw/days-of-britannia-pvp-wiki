@@ -4,6 +4,8 @@ description: "Carpentry no Live: Driftseeker Pole, itens de casa, madeiras e cur
 
 # Carpentry
 
+No 3.2.0, o **Shark Tank** fica em **Misc. Add-Ons**, sem uma categoria própria.
+
 ## Driftseeker Pole no 1.0.0
 
 A **Driftseeker Pole** (Carpentry **85–110**, **100** boards de qualquer

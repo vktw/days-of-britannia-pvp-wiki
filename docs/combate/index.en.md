@@ -173,7 +173,7 @@ by any player without being considered criminal. Guards do not interfere, and
 banks, vendors, and moongates keep working. The count decreases by **1 every 6
 hours of play**; murderer status takes precedence. Say `*i must consider my sins*`
 to check the count. The [DoB Cloth Thieving Cape](../craft/tailoring.md) can hide
-the gray status from viewers who have not revealed the wearer.
+the gray status from viewers who have not revealed the wearer. In 3.2.0, this command also opens the **My Sins** window, with short-term kills, long-term kills, steal counts, the time until the next fall, and an independent button to pause each decay. A pause has no limit; when resumed, the clock continues where it stopped.
 
 ## Murderer Bounty in 3.1.0
 

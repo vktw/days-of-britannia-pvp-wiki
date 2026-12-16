@@ -16,6 +16,12 @@ a familiar to whoever carries the Slayer's Codex **Magnum Opus**.
 |---|---|---|---|
 | **Comes Ignis** | Fire | Deals more damage | Fragmentum Ignis |
 | **Comes Vacui** | Void | Takes less damage | Fragmentum Vacui |
+| **Comes Glaciei** | Ice | Own profile | Fragmentum Glaciei |
+| **Comes Vitae** | Life | Own profile | Fragmentum Vitae |
+| **Comes Umbrae** | Shadow | Own profile | Fragmentum Umbrae |
+| **Comes Sanguinis** | Blood | Own profile | Fragmentum Sanguinis |
+| **Comes Tempestatis** | Storm | Own profile | Fragmentum Tempestatis |
+| **Comes Mortis** | Death | Own profile | Fragmentum Mortis |
 
 Each familiar costs **100** fragments of its own line and **250,000** gold,
 the first and the second alike, taken from your backpack and bank. Orsolya
@@ -29,6 +35,7 @@ Fragments stack and can be traded.
 
 - **Fragmentum Ignis** drops from creatures weak to the Arcana of light: undead, arachnids, reptiles and abyssals.
 - **Fragmentum Vacui** drops from creatures weak to the Arcana of shadow: humanoids, fey and elementals.
+- Each of the other six schools has its own fragment, dropped by the creature group weak to that school, following the Arcana scroll rule.
 - Rare bosses give **5** fragments to every player who hurt them.
 - Orsolya changes an Arcana scroll into **3** fragments of its line.
 
@@ -63,6 +70,8 @@ Codex. It gains health, damage, armor, resistance and combat skills every level:
 | 100 | Potens | Fights like a Cu Sidhe, and keeps growing |
 
 You can also give the familiar a name of your own.
+
+The **Liber Comitum** lists all eight familiars and keeps accumulating XP ready to buy levels. Comes Ignis now has magic resistance and Comes Vacui has more life; the other schools have their own profiles.
 
 ## Keep exploring
 

@@ -10,9 +10,12 @@ uma morte para criaturas.
 
 ## Como fazer
 
-1. Use uma lâmina em **100** logs da mesma madeira, na mochila, para fazer um kindling de acampamento.
-2. Coloque o kindling no chão, no mundo aberto de Felucca, fora de cidades protegidas, casas e dungeons.
-3. Com **101,0** de Camping, usando amuleto ou Treasure Tome of Expertise, dê dois cliques para acender.
+1. Em Bowcraft/Fletching, escolha **Campfire Kindling** e use **100 boards** da madeira escolhida; com menos de 100 nada é criado nem gasto.
+2. Ou use uma lâmina em **100** logs da mesma madeira, na mochila, para fazer um kindling de acampamento.
+3. Coloque o kindling no chão, no mundo aberto de Felucca, fora de cidades protegidas, casas e dungeons.
+4. Com **101,0** de Camping, dê dois cliques para acender. Amuletos e Treasure Tomes of Expertise continuam válidos.
+
+O kindling comum continua sendo feito com uma board. Ao acendê-lo com **101,0** de Camping, o jogo informa que ele é uma fogueira comum e como fazer o kindling de acampamento.
 
 Fogueiras de madeiras especiais mostram as toras pintadas na cor da madeira.
 

@@ -17,6 +17,8 @@ Um Loot Pack personalizado entrega um item de uma destas categorias:
 - amuleto mágico de skill;
 - utilidades, como Bag of Sending ou Powder of Translocation.
 
+No 3.2.0, uma utilidade rara pode ser o **Quiver of Infinity**, em vez de parte do Powder of Translocation. Ele comporta até **500** flechas ou bolts, reduz o peso da munição pela metade, pesa **1 stone**, não é blessed e ocupa o lugar da capa.
+
 No 0.50.0, as utilidades incluem raramente **Academic Books**, o insumo da
 Academic Bookcase de Carpentry. No 1.1.0 chegam o **Reinforced Cloth** (tecido
 para roupas com o dobro de durabilidade, via Tailoring) e **máscaras** raras:

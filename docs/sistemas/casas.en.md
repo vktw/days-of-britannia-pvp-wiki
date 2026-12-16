@@ -97,6 +97,10 @@ list shows, beside each jewel, its Mastery with the bonus in purple and its
 stat bonuses smaller (an amulet shows its skill bonus), and search finds these
 words too.
 
+## Reagent deeds in 3.2.0
+
+The Armory accepts **reagent commodity deeds**. Storing a filled deed adds its reagents to storage and spends the deed, as redeeming it in the bank does. Deeds for other resources and empty deeds remain refused.
+
 ## Krampus on Dagger Isle in 2.8.0
 
 The area south of **Dagger Isle**'s mountain no longer takes houses or breeding

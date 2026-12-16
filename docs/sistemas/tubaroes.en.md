@@ -78,6 +78,10 @@ and on Discord with the player's name and species. Fortune Tide notices
 (`.fortunetide`, in-game broadcasts and Discord) also mention the Shark Maps
 catchable with a Driftseeker Pole during the tide.
 
+## Changes in 3.2.0
+
+If your pet, familiar, or summon lands the final blow on a shark, it leaves its own loot, including leather, steak, and the dye chance. The head trophy still requires your own final harpoon blow. Existing tanks migrate their water so it stays beneath the edging.
+
 ## Keep exploring
 
 - [Houses](casas.md)
