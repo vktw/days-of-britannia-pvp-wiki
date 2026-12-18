@@ -20,7 +20,7 @@ hide:
   <h1 id="dob-landing-title" class="dob-landing-hero__title">Classic Felucca. <em>A real challenge.</em></h1>
   <p class="dob-landing-hero__lede">DoB Shard is a free Brazilian Ultima Online shard: the Ultima Online you know, with modern ARPG combat and progression. Master 8 schools of Arcana, face enemies with tactical AI, breed rare mount bloodlines, and compete in a new season every month.</p>
   <div class="dob-landing-cta">
-    <a class="dob-landing-btn dob-landing-btn--fire" href="https://downloads.dobshard.com/launcher/latest/DoBLauncher.exe">
+    <a class="dob-landing-btn dob-landing-btn--fire" href="primeiros-passos/">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"></path></svg>
       <span>Download the Launcher and Play</span>
     </a>
@@ -211,12 +211,12 @@ hide:
   <span class="dob-landing-kicker">In 2 minutes</span>
   <h2 id="dob-landing-start" class="dob-landing-section__title">Start now</h2>
   <ol class="dob-landing-steps">
-    <li><strong>Download the launcher</strong><p>It installs and updates the game. Windows, with Linux and macOS previews.</p><a href="https://downloads.dobshard.com/launcher/latest/DoBLauncher.exe">DoBLauncher.exe <span aria-hidden="true">→</span></a></li>
+    <li><strong>Download the launcher</strong><p>It installs and updates the game. Windows, with Linux and macOS previews.</p><a href="primeiros-passos/">Download page <span aria-hidden="true">→</span></a></li>
     <li><strong>Create your account at login</strong><p>Type a new username and password: the account is created on the spot, with no website sign-up.</p><a href="primeiros-passos/">Getting started <span aria-hidden="true">→</span></a></li>
     <li><strong>Join Discord</strong><p>Event announcements, player trading, and guilds recruiting.</p><a href="https://discord.gg/e2VDbg2NYw" target="_blank" rel="noopener noreferrer">Open invite <span aria-hidden="true">→</span></a></li>
   </ol>
   <div class="dob-landing-cta dob-landing-cta--center">
-    <a class="dob-landing-btn dob-landing-btn--fire" href="https://downloads.dobshard.com/launcher/latest/DoBLauncher.exe">
+    <a class="dob-landing-btn dob-landing-btn--fire" href="primeiros-passos/">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"></path></svg>
       <span>Download the Launcher and Play</span>
     </a>
