@@ -142,6 +142,8 @@ In 2.3.0, every Mage sells the **Runic Atlas** for **250,000** Gold: a rune book
 
 In 2.4.0, the Mapmaker sells the **Treasure Map Book** for **250,000** Gold: a blessed **1**-stone book for up to **50** decoded maps, with an open-book window, a tier filter, and a cursor of its own; the **30**-day map goes to your bank. The book is brown leather, can be turned, and takes a book binding, as does the Runic Atlas — which also takes a binding without losing its entries, returning to the original with Restore.
 
+In 3.3.0, every Mage sells the **Recall Scroll** for **1,000** Gold, and the books you carry no longer weigh anything, including the ones that already exist: spellbooks, the Runebook, Runic Atlas, bulk orders, recipes, power scrolls, treasure maps, the Hunter's Compendium, Slayer's Codex, Magnum Opus, Liber Comitum, the Tomes of Expertise and the book bindings.
+
 See [Healing and resources](../combate/cura-recursos.md) for all values and delays.
 
 !!! success "Status: 0.45.1"

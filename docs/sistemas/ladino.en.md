@@ -64,6 +64,7 @@ Silvo trades Rogue's Points for the Rogue's items:
 | **Light Fingers Oil** | Rogue consumable |
 | **Shadow Ash** | Rogue consumable |
 | **Smuggler's Elixir** | -75% gold weight; the backpack applies the relief to gold too |
+| **Thief's Amulet** | +5 Stealing and Snooping, with 300 uses, for 500 Rogue's Points (3.3.0) |
 
 The robe and outfit can be worn with chainmail or platemail.
 
@@ -77,6 +78,12 @@ is already ready.
 When Smuggler's Elixir ends, the game tells you over your head; if it ends while
 you are away, the message appears at the next login. The elixir uses the elixir
 flask, not the dye bottle.
+
+## Changes in 3.3.0
+
+- The oil, the elixir and the ash show in the buff bar: the oil and the elixir with their time left, the ash until a theft fails.
+- The Rogue's Cloak weighs **1 stone** instead of **5**, including the ones that already exist.
+- The chance of a Rogue's Scroll from a theft on a common creature has doubled, and it is now dark grey.
 
 ## Keep exploring
 

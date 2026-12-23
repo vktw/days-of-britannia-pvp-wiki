@@ -15,6 +15,8 @@ uma morte para criaturas.
 3. Coloque o kindling no chão, no mundo aberto de Felucca, fora de cidades protegidas, casas e dungeons.
 4. Com **101,0** de Camping, dê dois cliques para acender. Amuletos e Treasure Tomes of Expertise continuam válidos.
 
+Desde o 3.3.0, o kindling de acampamento pesa **1 stone** em vez de **5**.
+
 O kindling comum continua sendo feito com uma board. Ao acendê-lo com **101,0** de Camping, o jogo informa que ele é uma fogueira comum e como fazer o kindling de acampamento.
 
 Fogueiras de madeiras especiais mostram as toras pintadas na cor da madeira.
@@ -24,7 +26,7 @@ Fogueiras de madeiras especiais mostram as toras pintadas na cor da madeira.
 Perto da fogueira, dentro do anel de brasas, fora de combate e de PvP, você e a
 sua party recuperam vida, stamina e mana mais rápido. Quanto melhor a madeira e
 maior o Camping, até **110**, mais forte e mais longa a fogueira: com **110**,
-ela dura de **10** a **30 minutos** e dá até **5x** a recuperação de vida e
+ela dura de **15** a **45 minutos** (50% mais desde o 3.3.0) e dá até **5x** a recuperação de vida e
 stamina e **3x** a de mana.
 
 ## Ponto de retorno

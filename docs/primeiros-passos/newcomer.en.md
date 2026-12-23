@@ -1,10 +1,10 @@
 ---
-description: "Newcomer: seven days of protection, the (Young) mark, gold and XP bonuses, and limits."
+description: "Newcomer: 40 played hours of protection, the (Young) mark, gold and XP bonuses, and limits."
 ---
 
 # Newcomer and protection
 
-Newcomer helps you get started safely. It lasts **168 hours** (seven days) and marks the character as `(Young)`.
+Newcomer helps you get started safely. Since 3.3.0, it lasts **40 hours** of logged-in time on the account, no longer 7 calendar days, and marks the character as `(Young)`. Accounts with less than 40 hours become Young again at their next login, with one Young account per IP.
 
 ## During the benefit
 

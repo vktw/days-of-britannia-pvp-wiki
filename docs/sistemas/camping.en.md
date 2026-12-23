@@ -15,6 +15,8 @@ creature.
 3. Place the kindling on the ground in Felucca's open world, outside guarded towns, houses and dungeons.
 4. With **101.0** Camping, double-click it to light it. Amulets and Treasure Tomes of Expertise remain valid.
 
+Since 3.3.0, camp kindling weighs **1 stone** instead of **5**.
+
 Ordinary kindling still uses one board. When you light it with **101.0** Camping, the game says it is an ordinary campfire and explains how to make camp kindling.
 
 Fires of special woods show their logs painted in that wood's color.
@@ -23,8 +25,8 @@ Fires of special woods show their logs painted in that wood's color.
 
 Near the fire, inside its ring of embers, out of combat and PvP, you and your
 party recover health, stamina and mana faster. Better wood and higher Camping,
-up to **110**, make it stronger and longer: at **110** it lasts **10** to
-**30 minutes** and gives up to **5x** health and stamina recovery and **3x**
+up to **110**, make it stronger and longer: at **110** it lasts **15** to
+**45 minutes** (50% longer since 3.3.0) and gives up to **5x** health and stamina recovery and **3x**
 mana.
 
 ## Return point

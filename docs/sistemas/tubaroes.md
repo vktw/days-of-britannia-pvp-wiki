@@ -82,6 +82,22 @@ Tubarão pescáveis com a Driftseeker Pole durante a maré.
 
 Se o último golpe de um tubarão for dado pelo seu pet, familiar ou summon, ele deixa o loot próprio, incluindo couro, bife e a chance de dye. O troféu de cabeça ainda exige seu próprio golpe final com o arpão. A água de tanques já colocados é migrada para ficar abaixo da borda.
 
+## Conquistas no 3.3.0
+
+São dez conquistas, contadas a partir do 3.3.0. O abate do seu pet, familiar ou
+summon vale para você, e a captura conta para quem lança a rede. Um tubarão
+capturado não conta como morto.
+
+| Conquista | Requisito | XP de Maestria PvM | AP | Título |
+|---|---|---:|---:|---|
+| Sangue na Água | Matar o primeiro tubarão, de qualquer espécie | 1.000 | 10 | the Sharkslayer |
+| Tubarão-azul | Matar / capturar vivo | 2.500 / 5.000 | 15 / 25 | — |
+| Tubarão-martelo | Matar / capturar vivo | 5.000 / 10.000 | 25 / 50 | — |
+| Tubarão de Britannia | Matar / capturar vivo | 10.000 / 20.000 | 50 / 100 | — |
+| Flagelo dos Mares | Matar as três espécies | — | 75 | — |
+| Guardião das Profundezas | Capturar as três espécies | — | 125 | the Keeper of the Deep |
+| Senhor dos Tubarões | Matar e capturar as três espécies | — | 100 | the Lord of Sharks |
+
 ## Continue explorando
 
 - [Casas](casas.md)

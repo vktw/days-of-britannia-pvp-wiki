@@ -197,7 +197,7 @@ veste o seu kit inicial e leva você de graça ao **Refúgio do Aprendiz**, uma
 caverna onde nenhum jogador ataca e ninguém morre. Lá ele chama as criaturas
 de cada uma das oito conquistas iniciais, **5** criaturas por etapa, cura você
 durante a luta e traz você de volta a Britain quando quiser. O Refúgio é para
-quem está nos **7 dias** de Young e ainda não terminou o caminho.
+quem está nas **40 horas** de jogo de Young e ainda não terminou o caminho.
 
 Depois das oito etapas, o Young segue para a **Gruta do Aprendiz**, com portões
 ao lado do Bram em Britain e em Nujel'm: uma dungeon sem PvP, com criaturas

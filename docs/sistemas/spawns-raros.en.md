@@ -214,6 +214,27 @@ achievement and the title **the Death Rider**. In this event death is real.
 Inside the crypt, arrows and spells are no longer blocked by its roof; its
 outer walls still block.
 
+## The Red Claw in 3.3.0
+
+Now and then, on a plain of Felucca, the knights of the **Order of the Red
+Claw** ride in **three** waves. Then comes **Sir Kaelen Vasthorne**, the last of
+the order, on his **Windrunner**. Every special blow of the order warns a moment
+before, with red marks on what it will strike.
+
+- **Squires** side by side take half the damage from the front: strike from behind or split the pair.
+- A planted **standard** heals and strengthens those near it until it is struck down.
+- The **crossbowmen** pin whoever stays far.
+- When Sir Kaelen lowers his lance, get off the line: the **charge** strikes everyone in its path and holds them a moment, without dismounting anyone.
+- Strike Sir Kaelen from where he cannot reach you and he **leaps** to you.
+
+Whoever defeats him sees the Windrunner stay where he fell and may try to tame
+it with **100** Animal Taming; for the first **2 minutes**, only those who
+fought Sir Kaelen. It is the only way to own a Windrunner. The tamer earns the
+**Rider of the Red Claw** achievement and the title **the Windrunner**.
+
+Sir Kaelen leaves a guaranteed **Scroll of Knowledge** and **5** familiar
+fragments to everyone who damaged him. In this event death is real.
+
 ## Nightmare
 
 From time to time, **four crystal skulls** wake at the corners of a stone

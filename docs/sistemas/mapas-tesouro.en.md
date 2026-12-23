@@ -84,6 +84,14 @@ bottles a day, per account and per IP (since 1.3.0; previously **2**), and
 fish never run out. `.fortunetide` shows
 the port and time, and tells whether the Tide is active where you are.
 
+In 3.3.0, an option in the Driftseeker's context menu also lets you keep the
+**Big Fish**, which starts a round in the [taverns](tavernas-big-fish.md).
+
+## Lockpick Set and amulet in 3.3.0
+
+- The **Lockpick Set**, from [Kharag](kharag.md) for **1,000** points, holds **5,000** lockpicks in one blessed item of **1** stone. It works on treasure chests and spends a charge only when a lockpick would break.
+- **Trove** chests dug from maps can hold the rare **Treasure Hunter's Amulet**: **+10** Lockpicking and Remove Trap, with **400** uses.
+
 ## Chests, achievements, and Metal Chest
 
 - **Treasure Hunter** achievements grant XP for the first chest of each tier and for **10**, **50**, and **100** opened chests; at 50, **the Treasure Hunter** title above the name. Trove surfacing: server and Discord announce, with no location or who.

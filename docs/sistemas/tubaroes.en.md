@@ -82,6 +82,22 @@ catchable with a Driftseeker Pole during the tide.
 
 If your pet, familiar, or summon lands the final blow on a shark, it leaves its own loot, including leather, steak, and the dye chance. The head trophy still requires your own final harpoon blow. Existing tanks migrate their water so it stays beneath the edging.
 
+## Achievements in 3.3.0
+
+There are ten achievements, counted from 3.3.0 on. A kill by your pet, familiar
+or summon is yours, and a capture counts for whoever casts the net. A netted
+shark does not count as slain.
+
+| Achievement | Requirement | PvM Mastery XP | AP | Title |
+|---|---|---:|---:|---|
+| Blood in the Water | Slay your first shark, of any species | 1,000 | 10 | the Sharkslayer |
+| Blue shark | Slay / net alive | 2,500 / 5,000 | 15 / 25 | — |
+| Hammerhead shark | Slay / net alive | 5,000 / 10,000 | 25 / 50 | — |
+| Britannian shark | Slay / net alive | 10,000 / 20,000 | 50 / 100 | — |
+| Bane of the Seas | Slay the three species | — | 75 | — |
+| Keeper of the Deep | Net the three species | — | 125 | the Keeper of the Deep |
+| Lord of Sharks | Slay and net the three species | — | 100 | the Lord of Sharks |
+
 ## Keep exploring
 
 - [Houses](casas.md)

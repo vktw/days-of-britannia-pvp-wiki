@@ -193,7 +193,7 @@ dresses your starter kit and takes you for free to the **Refuge of the
 Apprentice**, a cave where no player attacks and nobody dies. There he calls the
 creatures for each of the eight starting achievements, **5** creatures per
 stage, heals you during the fight and brings you back to Britain whenever you
-want. The Refuge is for players in their **7 days** as Young who have not
+want. The Refuge is for players in their **40 played hours** as Young who have not
 finished the path.
 
 After the eight stages, the Young moves on to the **Apprentice's Cave**, with

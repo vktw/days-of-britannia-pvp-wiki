@@ -132,6 +132,11 @@ Master Breeder**.
   de morte nem progresso PvM.
 - O ruleset não utiliza pet bonding.
 
+## Shrunken horse no 3.3.0
+
+O Animal Trainer vende o **shrunken horse** por **2.000** de gold: um cavalo que
+você leva na mochila e solta com dois cliques.
+
 ## Liberar um pet
 
 Ao liberar um pet, o jogo pede confirmação. Summons e pets naturalmente

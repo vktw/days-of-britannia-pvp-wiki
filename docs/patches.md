@@ -6,6 +6,47 @@ description: "Patch notes oficiais do servidor, da versão atual às mudanças p
 
 Esta página resume mudanças percebidas pelos jogadores. Números atuais e instruções completas ficam nas páginas de referência.
 
+## 3.3.0 · A Garra Vermelha
+
+Publicado em 21 de dezembro de 2026. Exige o cliente DoB com **dob-uikit.18**; o launcher atualiza sozinho.
+
+**Eventos e PvM**
+
+- Novo evento raro, a **Garra Vermelha**: numa planície de Felucca, os cavaleiros da ordem chegam em **três** ondas, e depois vem **Sir Kaelen Vasthorne**, montado no seu **Windrunner**. Todo golpe especial avisa um instante antes, com marcas vermelhas no chão. Quem o derrotar pode tentar domar o Windrunner com **100** de Animal Taming, o único jeito de ter um; quem domar ganha a conquista **Cavaleiro da Garra Vermelha** e o título **the Windrunner**. Neste evento a morte é real.
+- **Tavernas e Big Fish:** entregar um Big Fish ao TavernKeeper de **Britain** ou de **Serpent's Hold** inicia uma rodada na cidade: **+peso/10%** de gold no PvM, por **1 minuto por stone**, para quem comer um dos pratos da taverna. Cada cidade descansa **24 horas** depois da rodada. A chance de pescar Big Fish caiu para um quarto, e a Driftseeker ganhou opção para guardá-lo.
+- **Dez conquistas dos tubarões**, contadas a partir deste patch, com três títulos: **the Sharkslayer**, **the Keeper of the Deep** e **the Lord of Sharks**. O abate do seu pet, familiar ou summon vale para você.
+- Os contratos também pagam na entrega: **100** pontos do Kharag e **2.500** de gold no contrato de caça diário, **250** pontos e **10.000** de gold na Bloodmire Bounty.
+- O **Headless One** agora é Humanoid: conta para as armas Repond Slayer, os contratos, as conquistas e o Slayer's Codex desse grupo.
+- **Pergaminhos perdidos:** chegou o capítulo de **Odran**, O Livro das Falsas Confissões, com **4** folhas. Leve-as a **Maren Wren**, no Safe Haven de Nujel'm; o capítulo completo dá o quadro de Odran uma vez por conta e abre a última folha.
+
+**Visual, Kharag e itens**
+
+- **Transmog Potion:** uma roupa ou peça de cabeça ganha o visual e a cor de outra do mesmo tipo e mantém os próprios poderes e a durabilidade. A peça que dá o visual é consumida. Pode cair das criaturas, com chance maior nos chefes, e o Kharag vende por **600** pontos.
+- Três robes novos com visual próprio: **Earthheart Robe** (**+5** de Força), **Wayfarer's Robe** (**+5** de Destreza) e **Runebound Robe** (**+5** de Inteligência). O Kharag vende a receita de cada um por **30.000** pontos; fazer o robe pede **101** de Tailoring efetivo.
+- **Estojo de Gazuas (Lockpick Set)**, no Kharag por **1.000** pontos: **5.000** lockpicks em um item só, blessed e de **1 stone**.
+- Três amuletos que servem a mais de uma skill: o **Thief's Amulet**, no Silvo por **500** Pontos de Ladino, e os raros **Treasure Hunter's Amulet** e **Master Thief's Amulet**, nos baús Trove.
+- Os livros que você carrega não pesam mais nada. O **Rogue's Cloak** e o **Campfire Kindling** pesam **1 stone** em vez de **5**. Vale também para os que já existem.
+- A fogueira de Camping dura **50%** mais: com **110** de Camping, de **15** a **45 minutos**, conforme a madeira.
+- Todo Mage vende o **Recall Scroll** por **1.000** de gold, e o Animal Trainer vende o **shrunken horse** por **2.000**.
+- A chance de um Rogue's Scroll num furto em criatura comum dobrou. Os pergaminhos perdidos agora têm cor de pergaminho envelhecido, e o Rogue's Scroll é cinza-escuro.
+
+**Regras e temporada**
+
+- **Young** agora dura **40 horas** de jogo logado na conta, e não mais 7 dias corridos. Contas com menos de 40 horas voltam a ser Young no próximo login, mantendo uma conta Young por IP.
+- Árvore de Natal: o limite diário de doação sobe de **30.000** para **40.000** pontos por conta e por IP.
+- Os heralds de Lux e Nox não vendem mais as tinturas de roupa e de cabelo na cor secundária. As já compradas continuam valendo.
+- O Bulletin Board da casa respeita o nível de acesso escolhido no menu dele; em **Anyone**, o padrão, quem passar pode ler e deixar mensagem.
+
+**Interface e correções**
+
+- O Óleo de Mãos Leves, o Elixir do Contrabandista e a Cinza da Sombra aparecem na barra de buffs.
+- Em Modelos de Build, as listas rolam e mostram todas as maestrias. Em Meus Pecados, o botão de fechar ficou separado da última linha.
+- Patch com hora marcada é avisado no jogo e no Discord uma hora antes; quando o servidor vai fechar no próximo save, o Discord também avisa. As conquistas lendárias saem no Discord como Conquistas.
+- Dá para sentar no **Erlking's Antler Throne**. O gorget da armadura fica por baixo da gola dos robes. O cabelo e a barba de NPCs humanos não aparecem mais entre os itens do corpo.
+- Personagem novo: a barra de vida pequena abre no primeiro login, e os primeiros passos indicam o lugar certo do botão de Pluvia Ignea, embaixo, no centro da tela.
+
+Consulte [Garra Vermelha](sistemas/spawns-raros.md), [Tavernas e Big Fish](sistemas/tavernas-big-fish.md), [Tubarões de Britannia](sistemas/tubaroes.md), [Kharag](sistemas/kharag.md), [Recompensas PvM](itens/recompensas-pvm.md) e [Newcomer](primeiros-passos/newcomer.md).
+
 ## 3.2.0 · Familiares de todas as escolas
 
 Publicado em 15 de dezembro de 2026. Exige o cliente DoB com **dob-uikit.14**.

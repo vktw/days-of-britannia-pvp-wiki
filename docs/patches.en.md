@@ -6,6 +6,47 @@ description: "Official server patch notes, from the current version back through
 
 This page summarizes changes players can notice. Current numbers and full instructions belong on the reference pages.
 
+## 3.3.0 · The Red Claw
+
+Published on December 21, 2026. Requires the DoB client with **dob-uikit.18**; the launcher updates by itself.
+
+**Events and PvM**
+
+- New rare event, the **Red Claw**: on a plain of Felucca, the order's knights ride in **three** waves, and then comes **Sir Kaelen Vasthorne** on his **Windrunner**. Every special blow warns a moment before, with red marks on the ground. Whoever defeats him may try to tame the Windrunner with **100** Animal Taming, the only way to own one; the tamer earns the **Rider of the Red Claw** achievement and the title **the Windrunner**. In this event death is real.
+- **Taverns and Big Fish:** delivering a Big Fish to a TavernKeeper of **Britain** or **Serpent's Hold** starts a round in the city: **+weight/10%** PvM gold, for **1 minute per stone**, for whoever eats one of the tavern's platters. Each city rests **24 hours** after its round. The chance to catch a Big Fish fell to a quarter, and the Driftseeker gained an option to keep it.
+- **Ten shark achievements**, counted from this patch on, with three titles: **the Sharkslayer**, **the Keeper of the Deep** and **the Lord of Sharks**. A kill by your pet, familiar or summon is yours.
+- Contracts also pay on delivery: **100** Kharag points and **2,500** gold for the daily hunter contract, **250** points and **10,000** gold for the Bloodmire Bounty.
+- The **Headless One** is now Humanoid: it counts for Repond Slayer weapons and for that group's contracts, achievements and Slayer's Codex.
+- **Lost scrolls:** **Odran's** chapter has arrived, The Book of False Confessions, with **4** leaves. Take them to **Maren Wren** in the Nujel'm Safe Haven; the full chapter gives Odran's painting once per account and opens the last leaf.
+
+**Looks, Kharag and items**
+
+- **Transmog Potion:** a piece of clothing or a head piece takes the look and colour of another of the same slot and keeps its own powers and durability. The piece that gives the look is consumed. It may drop from creatures, with a better chance from bosses, and Kharag sells it for **600** points.
+- Three new robes with a look of their own: **Earthheart Robe** (**+5** Strength), **Wayfarer's Robe** (**+5** Dexterity) and **Runebound Robe** (**+5** Intelligence). Kharag sells the recipe for each at **30,000** points; making the robe takes **101** effective Tailoring.
+- **Lockpick Set**, from Kharag for **1,000** points: **5,000** lockpicks in a single blessed item of **1 stone**.
+- Three amulets that serve more than one skill: the **Thief's Amulet**, from Silvo for **500** Rogue's Points, and the rare **Treasure Hunter's Amulet** and **Master Thief's Amulet**, in Trove chests.
+- The books you carry no longer weigh anything. The **Rogue's Cloak** and **Campfire Kindling** weigh **1 stone** instead of **5**. This includes the ones that already exist.
+- The Camping fire lasts **50%** longer: at **110** Camping, from **15** to **45 minutes**, depending on the wood.
+- Every Mage sells the **Recall Scroll** for **1,000** gold, and the Animal Trainer sells the **shrunken horse** for **2,000**.
+- The chance of a Rogue's Scroll from a theft on a common creature has doubled. Lost scrolls are now the colour of aged parchment, and the Rogue's Scroll is dark grey.
+
+**Rules and season**
+
+- **Young** now lasts **40 hours** of logged-in time on the account, no longer 7 calendar days. Accounts with less than 40 hours become Young again at their next login, still one Young account per IP.
+- Christmas tree: the daily donation limit rises from **30,000** to **40,000** points per account and per IP.
+- The Lux and Nox heralds no longer sell clothing and hair dyes in the secondary color. Those already bought still work.
+- The house Bulletin Board follows the access level chosen in its menu; on **Anyone**, the default, whoever passes by can read it and leave a message.
+
+**Interface and fixes**
+
+- Light-Fingers Oil, Smuggler's Elixir and Shadow Ash show in the buff bar.
+- In Build Loadouts, the lists scroll and show every mastery. In My Sins, the close button stands apart from the last line.
+- A patch with a set time is announced in game and on Discord one hour before; when the server is about to close at the next save, Discord tells you too. Legendary achievements come on Discord as Achievements.
+- You can sit on the **Erlking's Antler Throne**. An armor gorget is drawn under a robe's collar. Human creatures' hair and beard no longer show among their corpse's items.
+- New characters: the small health bar opens at the first login, and the first steps point to the right place of the Pluvia Ignea button, at the bottom center of the screen.
+
+See [the Red Claw](sistemas/spawns-raros.md), [Taverns and Big Fish](sistemas/tavernas-big-fish.md), [Sharks of Britannia](sistemas/tubaroes.md), [Kharag](sistemas/kharag.md), [PvM rewards](itens/recompensas-pvm.md) and [Newcomer](primeiros-passos/newcomer.md).
+
 ## 3.2.0 · Familiars of Every School
 
 Published on December 15, 2026. Requires the DoB client with **dob-uikit.14**.

@@ -32,44 +32,44 @@ hide:
 
 <section class="dob-landing-strip" aria-label="Server status">
   <a class="dob-landing-stat" href="https://uoservers.com/server/dob-shard-days-of-britannia" target="_blank" rel="noopener noreferrer" data-dob-player-count data-dob-player-source="https://dobshard.com/api/player-status.php" data-dob-player-state="loading"><strong><i aria-hidden="true"></i><span data-dob-player-value>— online</span></strong><small>Players right now</small></a>
-  <span class="dob-landing-stat"><strong>3.2.0</strong><small>Current version</small></span>
-  <a class="dob-landing-stat" href="patches/"><strong>School familiars</strong><small>Latest update</small></a>
+  <span class="dob-landing-stat"><strong>3.3.0</strong><small>Current version</small></span>
+  <a class="dob-landing-stat" href="patches/"><strong>The Red Claw</strong><small>Latest update</small></a>
 </section>
 
 <section class="dob-landing-section dob-patch-highlight" aria-labelledby="dob-landing-patch">
-  <span class="dob-landing-kicker">New in patch 3.1</span>
-  <h2 id="dob-landing-patch" class="dob-landing-section__title">A Protected Account is here</h2>
-  <p class="dob-patch-highlight__lede">Recover your password by e-mail, steal the key of the Sealed Vault chests, put a bounty on a murderer's head and let the Map Book dig for you.</p>
+  <span class="dob-landing-kicker">New in patch 3.3</span>
+  <h2 id="dob-landing-patch" class="dob-landing-section__title">The Red Claw is here</h2>
+  <p class="dob-patch-highlight__lede">Face the knights of the Red Claw, start Big Fish rounds in the taverns, change the look of your clothes and hunt the sharks for new titles.</p>
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
-      <a href="sistemas/cofre-selado/">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-31-cofre-selado.webp?v=20261212" alt="A hidden player behind a Sealed Vault keeper, with its vision cone on the ground and the vigilance bar on screen" width="960" height="540" loading="lazy">
-        <strong>Sealed Vault chests</strong>
-        <p>An ownerless chest rises every two hours. Wait for the keeper to turn its back and steal the key with Stealing, no crime.</p>
+      <a href="sistemas/spawns-raros/#the-red-claw-in-330">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 21V4"/><path d="M6 5h12l-3 4 3 4H6"/><path d="M4 21h4"/></svg>
+        <strong>The Red Claw</strong>
+        <p>Three waves of knights and Sir Kaelen, the last of the order. Defeat him and try to tame his Windrunner.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="comandos/">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-31-conta.webp?v=20261212" alt="The in-game account e-mail window, with new e-mail, password and code fields and the password recovery tip" width="960" height="540" loading="lazy">
-        <strong>A protected account</strong>
-        <p>Link an e-mail in .options to recover a forgotten password, and change your password in the game.</p>
+      <a href="sistemas/tavernas-big-fish/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12c3-5 9-6 13-2l4-3v10l-4-3c-4 4-10 3-13-2Z"/><circle cx="7.5" cy="11.2" r="0.9"/><path d="M11 9.5c1 1.6 1 3.4 0 5"/></svg>
+        <strong>Big Fish in the taverns</strong>
+        <p>Deliver a Big Fish in Britain or Serpent's Hold and give a PvM gold bonus to whoever eats at the tavern.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="combate/#murderer-bounty-in-310">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-31-assassinos.webp?v=20261212" alt="Mounted players in a Felucca graveyard, with chests on the ground, fighting a murderer" width="960" height="540" loading="lazy">
-        <strong>Murderer Bounty</strong>
-        <p>Put bank gold on the head of a Felucca murderer and climb the new hunter rankings.</p>
+      <a href="itens/recompensas-pvm/#transmog-potion-in-330">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4M11 3v5l-5 9a2.5 2.5 0 0 0 2.2 4h7.6A2.5 2.5 0 0 0 18 17l-5-9V3"/><path d="M8.3 14h7.4"/></svg>
+        <strong>Transmog Potion</strong>
+        <p>Give your clothes or helmet the look of another piece and keep their powers. It drops from creatures or comes from Kharag.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/mapas-tesouro/">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-31-livro-mapas.webp?v=20261212" alt="The Treasure Map Book open at its index, with maps by level, by deadline and undecoded" width="960" height="540" loading="lazy">
-        <strong>Map Book</strong>
-        <p>Holds maps not yet decoded, loses no map at the 30-day reset and digs your nearest map with one button.</p>
+      <a href="sistemas/tubaroes/#achievements-in-330">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 18c2 0 2-1.5 4-1.5S8 18 10 18s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M7 14c1-6 5-9.5 10-10-1.5 3.5-1 7 1 10"/></svg>
+        <strong>Shark achievements</strong>
+        <p>Ten achievements for slaying and netting the three species, with three titles to show above your name.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>

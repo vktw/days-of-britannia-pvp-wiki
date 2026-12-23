@@ -133,6 +133,11 @@ Master Breeder**.
   or PvM progress.
 - This ruleset does not use pet bonding.
 
+## Shrunken horse in 3.3.0
+
+The Animal Trainer sells the **shrunken horse** for **2,000** gold: a horse you
+carry in your backpack and release with a double-click.
+
 ## Releasing a pet
 
 The game requests confirmation before releasing a pet. Summons and naturally

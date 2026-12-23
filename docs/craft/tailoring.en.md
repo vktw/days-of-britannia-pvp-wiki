@@ -4,6 +4,22 @@ description: "Tailoring on Live: Leather Armor Kit, DoB Cloth, garments, and suc
 
 # Tailoring
 
+## Kharag's robes in 3.3.0
+
+[Kharag](../sistemas/kharag.md) sells, for **30,000** points each, the recipe of
+three robes with a look of their own. Learning the recipe takes **100**
+Tailoring; making the robe takes **101** effective, with a Magic Amulet or a
+Tome of Expertise. They are made in **DoB Cloth**, with the same resources as
+the matching robe:
+
+| Robe | Bonus | Same resources as |
+|---|---|---|
+| Earthheart Robe | +5 Strength | Mantle of the Titan |
+| Wayfarer's Robe | +5 Dexterity | Windrunner Robe |
+| Runebound Robe | +5 Intelligence | Sage's Robe |
+
+They take Reinforced Cloth and dye, and are not blessed.
+
 ## Leather Armor Kit in 2.2.0
 
 The **Leather Armor Kit** lives under DoB Armor Kits: with the Royal Armorer's

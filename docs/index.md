@@ -32,44 +32,44 @@ hide:
 
 <section class="dob-landing-strip" aria-label="Status do servidor">
   <a class="dob-landing-stat" href="https://uoservers.com/server/dob-shard-days-of-britannia" target="_blank" rel="noopener noreferrer" data-dob-player-count data-dob-player-source="https://dobshard.com/api/player-status.php" data-dob-player-state="loading"><strong><i aria-hidden="true"></i><span data-dob-player-value>— online</span></strong><small>Jogadores agora</small></a>
-  <span class="dob-landing-stat"><strong>3.2.0</strong><small>Versão atual</small></span>
-  <a class="dob-landing-stat" href="patches/"><strong>Familiares de escolas</strong><small>Última atualização</small></a>
+  <span class="dob-landing-stat"><strong>3.3.0</strong><small>Versão atual</small></span>
+  <a class="dob-landing-stat" href="patches/"><strong>A Garra Vermelha</strong><small>Última atualização</small></a>
 </section>
 
 <section class="dob-landing-section dob-patch-highlight" aria-labelledby="dob-landing-patch">
-  <span class="dob-landing-kicker">Novo no patch 3.1</span>
-  <h2 id="dob-landing-patch" class="dob-landing-section__title">Conta Protegida chegou</h2>
-  <p class="dob-patch-highlight__lede">Recupere a senha pelo e-mail, roube a chave dos Baús do Cofre Selado, ponha a cabeça de um assassino a prêmio e deixe o Livro de Mapas cavar por você.</p>
+  <span class="dob-landing-kicker">Novo no patch 3.3</span>
+  <h2 id="dob-landing-patch" class="dob-landing-section__title">A Garra Vermelha chegou</h2>
+  <p class="dob-patch-highlight__lede">Enfrente os cavaleiros da Garra Vermelha, abra rodadas de Big Fish nas tavernas, mude o visual das suas roupas e cace os tubarões por títulos novos.</p>
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
-      <a href="sistemas/cofre-selado/">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-31-cofre-selado.webp?v=20261212" alt="Jogador escondido atrás de um guardião do Cofre Selado, com o cone de visão no chão e a barra de vigilância na tela" width="960" height="540" loading="lazy">
-        <strong>Baús do Cofre Selado</strong>
-        <p>Um baú sem dono surge a cada duas horas. Espere o guardião dar as costas e roube a chave com Stealing, sem crime.</p>
+      <a href="sistemas/spawns-raros/#garra-vermelha-no-330">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 21V4"/><path d="M6 5h12l-3 4 3 4H6"/><path d="M4 21h4"/></svg>
+        <strong>A Garra Vermelha</strong>
+        <p>Três ondas de cavaleiros e Sir Kaelen, o último da ordem. Derrote-o e tente domar o Windrunner dele.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="comandos/">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-31-conta.webp?v=20261212" alt="Janela E-mail da conta no jogo, com os campos de novo e-mail, senha e código e a dica de recuperar a senha" width="960" height="540" loading="lazy">
-        <strong>Conta protegida</strong>
-        <p>Vincule um e-mail em .options para recuperar a senha esquecida e troque a senha dentro do jogo.</p>
+      <a href="sistemas/tavernas-big-fish/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12c3-5 9-6 13-2l4-3v10l-4-3c-4 4-10 3-13-2Z"/><circle cx="7.5" cy="11.2" r="0.9"/><path d="M11 9.5c1 1.6 1 3.4 0 5"/></svg>
+        <strong>Big Fish nas tavernas</strong>
+        <p>Entregue um Big Fish em Britain ou Serpent's Hold e dê bônus de gold no PvM a quem comer na taverna.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="combate/#caca-aos-assassinos-no-310">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-31-assassinos.webp?v=20261212" alt="Jogadores montados num cemitério de Felucca, com baús no chão, lutando contra um assassino" width="960" height="540" loading="lazy">
-        <strong>Caça aos Assassinos</strong>
-        <p>Ponha gold do banco a prêmio pela cabeça de um assassino de Felucca e suba nos novos rankings de caçadores.</p>
+      <a href="itens/recompensas-pvm/#transmog-potion-no-330">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4M11 3v5l-5 9a2.5 2.5 0 0 0 2.2 4h7.6A2.5 2.5 0 0 0 18 17l-5-9V3"/><path d="M8.3 14h7.4"/></svg>
+        <strong>Transmog Potion</strong>
+        <p>Dê à sua roupa ou ao seu elmo o visual de outra peça, sem perder os poderes. Cai das criaturas ou sai no Kharag.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/mapas-tesouro/">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-31-livro-mapas.webp?v=20261212" alt="Livro de Mapas do Tesouro aberto no índice, com mapas por nível, por prazo e não decodificados" width="960" height="540" loading="lazy">
-        <strong>Livro de Mapas</strong>
-        <p>Guarda mapas ainda não decodificados, não perde mapa no reset de 30 dias e cava o mapa mais próximo com um botão.</p>
+      <a href="sistemas/tubaroes/#conquistas-no-330">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 18c2 0 2-1.5 4-1.5S8 18 10 18s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M7 14c1-6 5-9.5 10-10-1.5 3.5-1 7 1 10"/></svg>
+        <strong>Conquistas dos tubarões</strong>
+        <p>Dez conquistas por matar e capturar as três espécies, com três títulos para mostrar acima do nome.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>

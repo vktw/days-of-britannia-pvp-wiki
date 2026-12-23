@@ -172,6 +172,11 @@ Veja [Lux e Nox](lux-e-nox.md) e [Kharag](kharag.md).
 - **Chamado da Podridão:** **Chamado Atendido**, **Ceifador de Vermes** e **Flagelo dos Vermes** (50, 500 e 2.500 abates no Chamado), **Despertador** (ser um dos três nomes do nascimento), **Selador de Túmulos** (5 Rasgatúmulos), **Libertador** (25 tentáculos), **Fome do Rei** (100 coágulos), **Regicida da Podridão** e **Fim do Reinado** (10 e 25 quedas de Grummoth) e o conjunto **Senhor da Podridão**. Três dão título acima do nome: **the Wormbane**, **the Rotbane** e **the Lord of the Rot**. As contagens começam no 3.1.0. Veja [O Chamado da Podridão](chamado-da-podridao.md).
 - **Caça aos Assassinos:** **6** títulos permanentes de conquista para quem cobra recompensas por assassinos. Veja [Caça aos Assassinos](../combate/index.md).
 
+## Conquistas do 3.3.0
+
+- **Tubarões:** dez conquistas por matar e capturar vivas as três espécies, com os títulos **the Sharkslayer**, **the Keeper of the Deep** e **the Lord of Sharks**. Contam a partir do 3.3.0. Veja [Tubarões de Britannia](tubaroes.md).
+- **Cavaleiro da Garra Vermelha:** dome o Windrunner que fica quando Sir Kaelen cai (**5.000** de XP de Maestria PvM e o título **the Windrunner**). Veja [Spawns raros](spawns-raros.md).
+
 ## Limites
 
 Achievements não adicionam pontos, rankings, títulos ou recompensas cosméticas.

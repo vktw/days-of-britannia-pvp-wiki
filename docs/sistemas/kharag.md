@@ -132,6 +132,21 @@ o custo total já somado.
 As conquistas feitas a partir do 3.0.0 também dão **40** pontos do Kharag por
 AP. Veja [Achievements](achievements.md).
 
+### Novidades no 3.3.0
+
+A aba **Tintas e Marcas** agora se chama **Aparência**.
+
+| Recompensa | Pontos | Efeito |
+|---|---|---|
+| Transmog Potion | 600 | Dá a uma roupa ou peça de cabeça o visual de outra do mesmo tipo; veja [Recompensas PvM](../itens/recompensas-pvm.md) |
+| Estojo de Gazuas (Lockpick Set) | 1.000 | **5.000** lockpicks em um item blessed de **1** stone; gasta uma carga só quando um lockpick quebraria |
+| Receita do Earthheart Robe | 30.000 | Robe de **+5** de Força, com visual próprio |
+| Receita do Wayfarer's Robe | 30.000 | Robe de **+5** de Destreza, com visual próprio |
+| Receita do Runebound Robe | 30.000 | Robe de **+5** de Inteligência, com visual próprio |
+
+O Lockpick Set abre tudo que o lockpick comum abre, inclusive baús do tesouro.
+Os robes são feitos em [Tailoring](../craft/tailoring.md).
+
 ### Títulos de fidelidade
 
 Kharag conta os pontos que você ganha a partir do 3.0.0, por doações,

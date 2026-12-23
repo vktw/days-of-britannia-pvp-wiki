@@ -17,7 +17,7 @@ theme:
   palette:
     scheme: dob
 extra:
-  dob_version: "3.2.0"
+  dob_version: "3.3.0"
   # Temporadas mensais da home (selo do topo, cartão da temporada e linha do
   # tempo). Ordem cronológica. Datas no fuso de Brasília; a página escolhe a
   # temporada ativa pela data do visitante, então a troca de mês não exige
@@ -144,6 +144,7 @@ plugins:
             Ladino de PvM: PvM Rogue
             Baús do Cofre Selado: Sealed Vault chests
             Tubarões de Britannia: Sharks of Britannia
+            Tavernas e Big Fish: Taverns and Big Fish
             Acampamento de Camping: Camping fire
             Season of the Frozen Tide: Season of the Frozen Tide
             Lux e Nox: Lux and Nox
@@ -249,6 +250,7 @@ nav:
           - Bonsais: sistemas/bonsais.md
           - Whispers of Britannia: sistemas/whispers-britannia.md
           - Tubarões de Britannia: sistemas/tubaroes.md
+          - Tavernas e Big Fish: sistemas/tavernas-big-fish.md
           - Acampamento de Camping: sistemas/camping.md
           - Nujelm Safe Haven: mundo/nujelm.md
           - Threat Rating: mundo/threat-rating.md
