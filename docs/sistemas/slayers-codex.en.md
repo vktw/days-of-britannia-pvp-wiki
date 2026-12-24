@@ -5,7 +5,7 @@ description: "Slayer's Codex: Slayer groups, Attack and Defense points, and equi
 # Slayer's Codex
 
 On delivering the first **Bloodmire Bounty**, the character receives the
-**Slayer's Codex**: a blessed book bound to its owner (1 stone,
+**Slayer's Codex**: a blessed book bound to its owner (weightless,
 double-click opens it). If it cannot be granted at that moment, a later
 Bounty grants it. Every defeated creature teaches its Slayer Group, and each
 tier bought with gold becomes a permanent point of damage dealt or taken
