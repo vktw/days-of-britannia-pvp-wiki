@@ -152,7 +152,7 @@ The potion may drop from creatures, with a better chance from bosses, and
 ## Newcomer
 
 Characters with the eligible Young benefit receive **100% additional PvM Mastery
-experience** and **25% additional creature gold**. Normal participation, range,
+experience** and **50% additional creature gold**. Normal participation, range,
 and looting-right rules still apply.
 
 See also [PvM Mastery](../sistemas/pvm-mastery.md) and [Threat Rating](../mundo/threat-rating.md).

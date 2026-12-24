@@ -5,7 +5,7 @@ description: "Slayer's Codex: grupos Slayer, pontos de Attack e Defense e Sacrif
 # Slayer's Codex
 
 Na primeira **Bloodmire Bounty** entregue, o personagem recebe o
-**Slayer's Codex**: um livro abençoado e vinculado ao dono (1 stone, duplo
+**Slayer's Codex**: um livro abençoado e vinculado ao dono (sem peso, duplo
 clique abre). Se não puder ser entregue na hora, uma Bounty posterior
 entrega. Cada criatura derrotada ensina o grupo Slayer dela, e cada nível
 comprado com ouro vira ponto permanente de dano causado ou recebido contra o

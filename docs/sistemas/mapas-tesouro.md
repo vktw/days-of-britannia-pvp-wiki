@@ -102,12 +102,12 @@ No 3.3.0, uma opção no menu de contexto da Driftseeker deixa guardar também o
 ## Treasure Map Book no 2.4.0
 
 O **Treasure Map Book**, vendido pelo Mapmaker por **250.000** Gold, é um livro
-blessed de **1** stone para até **50** mapas decodificados. Solte um mapa
+blessed, sem peso desde o 3.3.0, para até **100** mapas. Solte um mapa
 decodificado sobre o livro; com dois cliques, veja o nível, a facet e a posição
 de cada um e tire o que quiser para a mochila.
 
 O livro tem cursor próprio: aponte para um mapa ou para um container seu (a
-mochila também) e todos os mapas que você decodificou vão para ele, até **50**.
+mochila também) e todos os mapas que você decodificou vão para ele, até **100**.
 Só vale o que você carrega ou guarda no banco; o que está no chão, numa casa
 ou com outro personagem é recusado.
 

@@ -151,7 +151,7 @@ A poção pode cair das criaturas, com chance maior nos chefes, e o
 ## Newcomer
 
 Personagens com o benefício Young elegível recebem **100% adicionais de
-experiência de Maestria PvM** e **25% adicionais de gold de criaturas**. As regras
+experiência de Maestria PvM** e **50% adicionais de gold de criaturas**. As regras
 normais de participação, proximidade e direito ao loot continuam valendo.
 
 Veja também [Maestria PvM](../sistemas/pvm-mastery.md) e [Threat Rating](../mundo/threat-rating.md).
