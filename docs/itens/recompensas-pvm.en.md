@@ -122,6 +122,29 @@ skill-related action, and breaking after the final use follow the amulet rules
 above. In PvM, the bonus can combine with the Elven Bow's intrinsic bonus when
 the matching skill is Archery or Tactics.
 
+## Amulets of more than one skill in 3.3.0
+
+Three amulets serve more than one skill, with a fixed bonus. Each check of any
+of the skills spends one use.
+
+| Amulet | Bonus | Uses | Where |
+|---|---|---:|---|
+| Thief's Amulet | +5 Stealing and Snooping | 300 | Silvo, for **500** Rogue's Points |
+| Treasure Hunter's Amulet | +10 Lockpicking and Remove Trap | 400 | Rare, in Trove chests dug from maps |
+| Master Thief's Amulet | +10 Stealing, Snooping, Hiding and Stealth | 500 | Rare, in the Sealed Vault's Troves |
+
+## Transmog Potion in 3.3.0
+
+The **Transmog Potion** gives a piece of clothing or a head piece (helmet, hat or
+mask) the look and colour of another of the same slot: robe with robe, cloak
+with cloak. The piece keeps its own powers and durability, and **the piece that
+gives the look is consumed**. To get an old look back, use another potion with a
+piece of that look.
+
+The potion may drop from creatures, with a better chance from bosses, and
+[Kharag](../sistemas/kharag.md) sells it for **600** points, under
+**Appearance**.
+
 ## Guaranteed boss scroll in 2.11.0
 
 **Grummoth**, the four Fire and Ice Legends, the **Engine of Nightmares**, **Seris**, and **Krampus** leave a guaranteed **Scroll of Knowledge**. The scroll belongs to the boss's Slayer group and reveals that group's Legendary Mastery in **2%** of cases.

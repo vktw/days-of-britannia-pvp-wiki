@@ -20,13 +20,14 @@ either one to review the available contract.
   additional PvM Mastery XP**. This stacks with Young and Daily Dungeon and also
   applies to the kill that completes the objective.
 - After completing the objective, deliver the contract to either Hunter.
-- The reward is a **wooden crate** containing one PvM Loot Pack roll.
+- The reward is a **wooden crate** containing one PvM Loot Pack roll. Since 3.3.0, delivery also pays **100** [Kharag](kharag.md) points and **2,500** gold straight to the bank.
 
 The contract uses eligible PvM Mastery XP progression as its reference and does
 not create a parallel creature-loot table. Wild creature tooltips show the
 Slayer Group, the same one used by Masteries, contracts, and scrolls. In 2.5.0,
 Corpser, Reaper, Whipping Vine, Swamp Tentacle, Bogling, Bog Thing, and
-Quagmire joined the Fey group.
+Quagmire joined the Fey group. In 3.3.0, the Headless One joined the Humanoid
+group.
 
 ## Magical creatures
 

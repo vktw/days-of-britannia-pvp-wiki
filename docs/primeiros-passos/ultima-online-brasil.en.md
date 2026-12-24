@@ -49,7 +49,7 @@ In short: it is a Brazilian shard with its own systems, documented and updated w
 
 - **Structured PvP:** duels and training through `.arena`, a seasonal ranking, and the Free-for-All at fixed times. The [Arena](../arena.md) page explains the flow without revealing the PvP Trainer's internal logic.
 - **Progressive PvM:** [PvM Mastery](../sistemas/pvm-mastery.md), [Slayer's Codex](../sistemas/slayers-codex.md), [Arcana](../sistemas/arcana.md), [Daily Dungeon](../sistemas/daily-dungeon.md), and seasonal events such as [Wild Hunt](../sistemas/wild-hunt.md) and [Hall of Echoes](../sistemas/hall-of-echoes.md).
-- **Clear progression:** new characters start with starting skills at **100.0**, the **Newcomer** status lasts **7 days**, and protected training follows the skill curve.
+- **Clear progression:** new characters start with starting skills at **100.0**, the **Newcomer** status lasts **40 played hours**, and protected training follows the skill curve.
 - **Craft with official reference:** [recipes by category](../craft/index.md), materials, skill ranges, and simulators.
 - **Launcher access:** installation and account creation through the DoB Launcher, with no manual client setup.
 - **Bilingual manual:** the same rules in Portuguese and English.
@@ -59,7 +59,7 @@ In short: it is a Brazilian shard with its own systems, documented and updated w
 1. **Download the official launcher** from the [Getting started](index.md) page: packages are available for Windows, Linux, and macOS preview.
 2. **Create your account** in the launcher itself. The account is created automatically, with a limit of up to **5** accounts per IP.
 3. **Log in with your first character:** it starts near the Britain bank, in Felucca, with **100 STR, 100 DEX, and 100 INT** and the starting skills at **100.0**.
-4. **Follow the introductory path:** open `.achievements` and complete the **8** stages. **Newcomer** status lasts **7 days** and grants gold and XP bonuses.
+4. **Follow the introductory path:** open `.achievements` and complete the **8** stages. **Newcomer** status lasts **40 played hours** and grants gold and XP bonuses.
 5. **Choose a path:** PvP in the Arena, PvM with Masteries, or crafting. Each section of the manual covers one of them.
 
 ## Rules of this shard

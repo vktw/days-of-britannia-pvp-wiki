@@ -49,7 +49,7 @@ Em resumo: é um shard brasileiro com sistemas próprios, documentados e atualiz
 
 - **PvP com estrutura:** duelos e treino pela `.arena`, ranking por temporada e o Free-for-All em horários fixos. A [Arena](../arena.md) explica o fluxo sem revelar a lógica interna do PvP Trainer.
 - **PvM progressivo:** [Maestria PvM](../sistemas/pvm-mastery.md), [Slayer's Codex](../sistemas/slayers-codex.md), [Arcanos](../sistemas/arcana.md), [Daily Dungeon](../sistemas/daily-dungeon.md) e eventos sazonais como [Wild Hunt](../sistemas/wild-hunt.md) e [Hall of Echoes](../sistemas/hall-of-echoes.md).
-- **Progressão clara:** personagens novos começam com as skills iniciais em **100.0**, o status **Newcomer** dura **7 dias** e o treino protegido acompanha a curva da skill.
+- **Progressão clara:** personagens novos começam com as skills iniciais em **100.0**, o status **Newcomer** dura **40 horas** de jogo e o treino protegido acompanha a curva da skill.
 - **Craft com referência oficial:** [receitas por categoria](../craft/index.md), materiais, faixas de skill e simuladores.
 - **Acesso pelo launcher:** instalação e criação de conta pelo DoB Launcher, sem configurar cliente manualmente.
 - **Manual bilíngue:** as mesmas regras em português e inglês.
@@ -59,7 +59,7 @@ Em resumo: é um shard brasileiro com sistemas próprios, documentados e atualiz
 1. **Baixe o launcher oficial** na página de [Primeiros passos](index.md): há pacotes para Windows, Linux e macOS em preview.
 2. **Crie sua conta** no próprio launcher. A conta é criada automaticamente, com limite de até **5** contas por IP.
 3. **Entre com seu primeiro personagem:** ele começa perto do banco de Britain, em Felucca, com **100 STR, 100 DEX e 100 INT** e as skills iniciais em **100.0**.
-4. **Siga a trilha inicial:** abra `.achievements` e cumpra as **8** etapas. O status **Newcomer** dura **7 dias** e concede bônus de ouro e XP.
+4. **Siga a trilha inicial:** abra `.achievements` e cumpra as **8** etapas. O status **Newcomer** dura **40 horas** de jogo e concede bônus de ouro e XP.
 5. **Escolha um caminho:** PvP na Arena, PvM com Maestrias ou craft. Cada seção do manual explica um deles.
 
 ## Regras que valem neste shard

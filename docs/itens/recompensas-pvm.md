@@ -122,6 +122,28 @@ relacionado à skill e a quebra após o último uso seguem as regras dos amuleto
 já descritas. No PvM, o bônus pode se combinar com o bônus próprio do Elven Bow
 quando a skill correspondente for Archery ou Tactics.
 
+## Amuletos de mais de uma skill no 3.3.0
+
+Três amuletos servem a mais de uma skill, com bônus fixo. Cada teste de
+qualquer uma das skills gasta um uso.
+
+| Amuleto | Bônus | Usos | Onde |
+|---|---|---:|---|
+| Thief's Amulet | +5 em Stealing e Snooping | 300 | Silvo, por **500** Pontos de Ladino |
+| Treasure Hunter's Amulet | +10 em Lockpicking e Remove Trap | 400 | Raro, nos baús Trove de mapa |
+| Master Thief's Amulet | +10 em Stealing, Snooping, Hiding e Stealth | 500 | Raro, nos Trove do Cofre Selado |
+
+## Transmog Potion no 3.3.0
+
+A **Transmog Potion** dá a uma roupa ou peça de cabeça (elmo, chapéu ou máscara)
+o visual e a cor de outra do mesmo tipo: robe com robe, capa com capa. A peça
+mantém os próprios poderes e a durabilidade, e **a peça que dá o visual é
+consumida**. Para voltar ao visual antigo, use outra poção com uma peça daquele
+visual.
+
+A poção pode cair das criaturas, com chance maior nos chefes, e o
+[Kharag](../sistemas/kharag.md) vende por **600** pontos, em **Aparência**.
+
 ## Scroll garantido de bosses no 2.11.0
 
 **Grummoth**, as quatro Lendas de Fire e Ice, o **Engine of Nightmares**, **Seris** e **Krampus** deixam um **Scroll of Knowledge** garantido. O scroll pertence ao grupo de Slayer do boss e revela a Maestria Lendária do grupo em **2%** dos casos.

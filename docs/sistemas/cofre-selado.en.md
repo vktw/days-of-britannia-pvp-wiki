@@ -54,6 +54,8 @@ The chests can contain five items that never appear in map chests:
 
 Galewrap and Vault Coffer appear in **Hoard** and **Trove**. Vault Chest appears only in **Trove**.
 
+In 3.3.0, **Trove** chests can also hold the **Master Thief's Amulet**: **+10** Stealing, Snooping, Hiding and Stealth, with **500** uses.
+
 ## Rogue
 
 The [PvM Rogue](ladino.md) also steals the key from the keepers, with a compact

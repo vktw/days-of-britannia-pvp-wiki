@@ -55,6 +55,10 @@ selo.
 Cada arauto vende o **Courser** do seu lado por **25.000** Insígnias de Guerra,
 um por conta, numa estatueta que solta o cavalo já domado.
 
+Desde o 3.3.0, os arautos vendem as tinturas de roupa e de cabelo só na cor
+principal do lado. As da cor secundária (branco de Lux, negro de Nox) já
+compradas continuam valendo.
+
 ## Conquistas
 
 São **24** conquistas de facção, em oito trilhas de três: lutar até o fim,

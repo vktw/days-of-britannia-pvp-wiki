@@ -131,6 +131,21 @@ with the total cost already added up.
 Achievements earned from 3.0.0 on also give **40** Kharag points per AP. See
 [Achievements](achievements.md).
 
+### New in 3.3.0
+
+The **Dyes and Marks** tab is now called **Appearance**.
+
+| Reward | Points | Effect |
+|---|---|---|
+| Transmog Potion | 600 | Gives a piece of clothing or a head piece the look of another of the same slot; see [PvM rewards](../itens/recompensas-pvm.md) |
+| Lockpick Set | 1,000 | **5,000** lockpicks in one blessed item of **1** stone; spends a charge only when a lockpick would break |
+| Earthheart Robe recipe | 30,000 | A **+5** Strength robe with a look of its own |
+| Wayfarer's Robe recipe | 30,000 | A **+5** Dexterity robe with a look of its own |
+| Runebound Robe recipe | 30,000 | A **+5** Intelligence robe with a look of its own |
+
+The Lockpick Set opens whatever a common lockpick opens, treasure chests
+included. The robes are made in [Tailoring](../craft/tailoring.md).
+
 ### Fidelity titles
 
 Kharag counts the points you earn from 3.0.0 on, through donations, Aldric's

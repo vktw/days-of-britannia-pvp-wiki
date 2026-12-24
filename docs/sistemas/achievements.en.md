@@ -170,6 +170,11 @@ See [Lux and Nox](lux-e-nox.md) and [Kharag](kharag.md).
 - **Rot's Call:** **Heeding the Call**, **Wormreaper** and **Wormbane** (50, 500 and 2,500 kills in the call), **Wormcaller** (one of the three names a call is born with), **Tombsealer** (5 Tombrenders), **Liberator** (25 tentacles), **Starve the King** (100 clotspawns), **Rot Regicide** and **End of the Reign** (10 and 25 falls of Grummoth) and the set **Lord of the Rot**. Three give a title above the name: **the Wormbane**, **the Rotbane** and **the Lord of the Rot**. The counts start with 3.1.0. See [The Rot's Call](chamado-da-podridao.md).
 - **Murderer Bounty:** **6** permanent achievement titles for hunters who claim bounties on murderers. See [Murderer Bounty](../combate/index.md).
 
+## Achievements in 3.3.0
+
+- **Sharks:** ten achievements for slaying and netting alive the three species, with the titles **the Sharkslayer**, **the Keeper of the Deep** and **the Lord of Sharks**. They count from 3.3.0 on. See [Sharks of Britannia](tubaroes.md).
+- **Rider of the Red Claw:** tame the Windrunner that stays when Sir Kaelen falls (**5,000** PvM Mastery XP and the title **the Windrunner**). See [Rare spawns](spawns-raros.md).
+
 ## Limits
 
 Achievements do not add points, rankings, titles, or cosmetic rewards. First

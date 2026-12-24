@@ -1,10 +1,10 @@
 ---
-description: "Newcomer: sete dias de proteção, marca (Young), bônus de gold e XP e limites."
+description: "Newcomer: 40 horas de jogo com proteção, marca (Young), bônus de gold e XP e limites."
 ---
 
 # Newcomer e proteção
 
-Newcomer ajuda a começar com segurança. Ele dura **168 horas** (sete dias) e identifica o personagem com a marca `(Young)`.
+Newcomer ajuda a começar com segurança. Desde o 3.3.0, ele dura **40 horas** de jogo logado na conta, e não mais 7 dias corridos, e identifica o personagem com a marca `(Young)`. Contas com menos de 40 horas voltam a ser Young no próximo login, com uma conta Young por IP.
 
 ## Durante o benefício
 

@@ -54,6 +54,8 @@ Os baús podem trazer cinco itens que não aparecem em baús de mapas:
 
 O Galewrap e o Vault Coffer aparecem nos níveis **Hoard** e **Trove**. O Vault Chest aparece somente em **Trove**.
 
+No 3.3.0, os baús **Trove** também podem trazer o **Master Thief's Amulet**: **+10** em Stealing, Snooping, Hiding e Stealth, com **500** usos.
+
 ## Ladino
 
 O [Ladino de PvM](ladino.md) também rouba a chave dos guardiões, com um alerta

@@ -65,6 +65,7 @@ but remain usable normally in PvM.
 
 ## Systems added in 3.1.0
 
+- [Taverns and Big Fish](tavernas-big-fish.md): deliver a Big Fish and give the city a PvM gold bonus.
 - [Sealed Vault chests](cofre-selado.md): ownerless chests watched by a keeper; steal the key with Stealing and Snooping.
 
 !!! success "Status: 0.45.0"

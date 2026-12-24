@@ -20,13 +20,14 @@ Fale com um deles para consultar o contrato disponível.
   **75% de XP adicional de Maestria PvM**. O bônus acumula com Young e Daily
   Dungeon e também vale para a kill que completa o objetivo.
 - Ao concluir o objetivo, entregue o contrato a um dos Hunters.
-- A recompensa é uma **caixa de madeira** com uma rolagem de Loot Pack PvM.
+- A recompensa é uma **caixa de madeira** com uma rolagem de Loot Pack PvM. Desde o 3.3.0, a entrega também paga **100** pontos do [Kharag](kharag.md) e **2.500** de gold direto no banco.
 
 O contrato usa a progressão de XP de Maestria PvM elegível como referência e não
 cria uma tabela de loot paralela para as criaturas. O tooltip das criaturas
 selvagens mostra o grupo de Slayer, o mesmo de maestrias, contratos e scrolls.
 No 2.5.0, Corpser, Reaper, Whipping Vine, Swamp Tentacle, Bogling, Bog Thing e
-Quagmire passaram ao grupo Fey.
+Quagmire passaram ao grupo Fey. No 3.3.0, o Headless One passou ao grupo
+Humanoid.
 
 ## Criaturas mágicas
 

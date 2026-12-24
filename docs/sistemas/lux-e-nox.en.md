@@ -54,6 +54,10 @@ dial, a beacon or lantern, a statue, an arch and the seal in miniature.
 Each herald sells its side's **Courser** for **25,000** War Insignias, one per
 account, as a statuette that releases the tamed horse.
 
+Since 3.3.0, the heralds sell clothing and hair dyes only in the side's primary
+color. Those in the secondary color (Lux's white, Nox's black) already bought
+still work.
+
 ## Achievements
 
 There are **24** faction achievements, in eight ladders of three: fight to the

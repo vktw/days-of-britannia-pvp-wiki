@@ -53,6 +53,9 @@ que vier acima do piso continua como saiu. Duas conquistas marcam o caminho:
 **Into the Bloodmire** (**3.000** XP, a primeira morte no Bloodmire) e
 **First Bloodmire Bounty** (**5.000** XP, o primeiro Bounty entregue).
 
+No 3.3.0, entregar a Bounty também paga **250** pontos do [Kharag](kharag.md) e
+**10.000** de gold direto no banco.
+
 ## Acesso às Lost Lands
 
 O acesso comum de jogadores às Lost Lands e às suas dungeons está fechado no ruleset Live. A Daily Dungeon deve ser identificada pelo comando e pela sinalização disponível no jogo; não presuma que uma dungeon fora da rotação ofereça os mesmos bônus.

@@ -101,6 +101,13 @@ words too.
 
 The Armory accepts **reagent commodity deeds**. Storing a filled deed adds its reagents to storage and spends the deed, as redeeming it in the bank does. Deeds for other resources and empty deeds remain refused.
 
+## Bulletin Board in 3.3.0
+
+The house **Bulletin Board** follows the access level chosen in its menu. On
+**Anyone**, the default, whoever passes by can read it and leave a message, even
+in a private house and with the board on the outer wall. Players banned from the
+house never post.
+
 ## Krampus on Dagger Isle in 2.8.0
 
 The area south of **Dagger Isle**'s mountain no longer takes houses or breeding

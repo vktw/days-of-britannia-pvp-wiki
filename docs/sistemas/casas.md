@@ -102,6 +102,13 @@ a busca também acha esses textos.
 
 O Armory aceita **reagent commodity deeds**. Ao guardar uma deed preenchida, os reagentes são adicionados ao estoque e a deed é consumida, como no resgate pelo banco. Deeds de outros recursos e deeds vazias continuam fora.
 
+## Bulletin Board no 3.3.0
+
+O **Bulletin Board** da casa respeita o nível de acesso escolhido no menu dele.
+Em **Anyone**, o padrão, qualquer pessoa que passe pode ler e deixar mensagem,
+mesmo em casa privada e com o quadro na parede de fora. Banidos da casa nunca
+postam.
+
 ## Krampus em Dagger Isle no 2.8.0
 
 A área ao sul da montanha de **Dagger Isle** não aceita mais casas nem cercados

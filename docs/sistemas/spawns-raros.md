@@ -215,6 +215,27 @@ Death Rider**. Neste evento a morte é de verdade. Dentro da cripta, flechas e
 magias não são mais bloqueadas pelo teto; as paredes de fora continuam
 bloqueando.
 
+## Garra Vermelha no 3.3.0
+
+De tempos em tempos, numa planície de Felucca, os cavaleiros da **Ordem da
+Garra Vermelha** chegam em **três** ondas. Depois vem **Sir Kaelen Vasthorne**,
+o último da ordem, montado no seu **Windrunner**. Todo golpe especial da ordem
+avisa um instante antes, com marcas vermelhas no que vai acertar.
+
+- **Escudeiros** lado a lado aguentam metade do dano pela frente: ataque por trás ou separe a dupla.
+- O **estandarte** fincado cura e fortalece quem está perto dele até ser derrubado.
+- Os **besteiros** prendem quem fica longe.
+- Quando Sir Kaelen baixar a lança, saia da linha: a **investida** acerta todos no caminho e prende por um instante, sem derrubar ninguém do cavalo.
+- Atacar Sir Kaelen de onde ele não alcança faz ele **saltar** até você.
+
+Quem o derrotar vê o Windrunner ficar onde ele caiu e pode tentar domá-lo com
+**100** de Animal Taming; nos primeiros **2 minutos**, só quem lutou contra
+Sir Kaelen. É o único jeito de ter um Windrunner. Quem domar ganha a conquista
+**Cavaleiro da Garra Vermelha** e o título **the Windrunner**.
+
+Sir Kaelen deixa um **Scroll of Knowledge** garantido e **5** fragmentos de
+familiar para cada um que o feriu. Neste evento a morte é real.
+
 ## Pesadelo
 
 De tempos em tempos, **quatro crânios de cristal** despertam nos cantos de

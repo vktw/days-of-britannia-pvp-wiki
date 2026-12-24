@@ -54,6 +54,9 @@ anything above a floor stays as rolled. Two achievements mark the path:
 **Into the Bloodmire** (**3,000** XP, your first Bloodmire kill) and **First
 Bloodmire Bounty** (**5,000** XP, your first delivered Bounty).
 
+In 3.3.0, delivering the Bounty also pays **250** [Kharag](kharag.md) points and
+**10,000** gold straight to the bank.
+
 ## Lost Lands access
 
 Common player access to Lost Lands and its dungeons is closed under the Live ruleset. Identify the Daily Dungeon through the command and the in-game signs; do not assume that a dungeon outside the rotation offers the same bonuses.

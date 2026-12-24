@@ -65,6 +65,7 @@ Silvo troca Pontos de Ladino pelos itens do ladino:
 | **Óleo de Mãos Leves** | Consumível do ladino |
 | **Cinza da Sombra** | Consumível do ladino |
 | **Elixir do Contrabandista** | -75% no peso do gold; a mochila também aplica esse alívio ao gold |
+| **Amuleto do Ladrão (Thief's Amulet)** | +5 de Stealing e de Snooping, com 300 usos, por 500 Pontos de Ladino (3.3.0) |
 
 O robe e o conjunto podem ser usados com chainmail ou platemail.
 
@@ -78,6 +79,12 @@ informa isso sobre sua cabeça.
 Quando o Elixir do Contrabandista termina, o jogo avisa sobre sua cabeça; se ele
 terminar enquanto você estiver fora, o aviso aparece no login seguinte. O elixir
 usa o frasco dos elixires, não o vidro de tinta.
+
+## Ajustes no 3.3.0
+
+- O óleo, o elixir e a cinza aparecem na barra de buffs: o óleo e o elixir com o tempo que falta, a cinza até um furto falhar.
+- A Capa do Ladino pesa **1 stone** em vez de **5**, inclusive as que já existem.
+- A chance de um Pergaminho do Ladino num furto em criatura comum dobrou, e ele agora é cinza-escuro.
 
 ## Continue explorando
 

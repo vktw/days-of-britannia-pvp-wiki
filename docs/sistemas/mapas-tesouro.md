@@ -85,6 +85,14 @@ e os peixes não se esgotam.
 `.fortunetide` mostra o porto e o horário, e diz se a Tide está ativa onde
 você está.
 
+No 3.3.0, uma opção no menu de contexto da Driftseeker deixa guardar também o
+**Big Fish**, que inicia uma rodada nas [tavernas](tavernas-big-fish.md).
+
+## Lockpick Set e amuleto no 3.3.0
+
+- O **Lockpick Set**, no [Kharag](kharag.md) por **1.000** pontos, reúne **5.000** lockpicks em um item blessed de **1** stone. Funciona nos baús do tesouro e gasta uma carga só quando um lockpick quebraria.
+- Os baús **Trove** de mapa podem trazer o raro **Treasure Hunter's Amulet**: **+10** em Lockpicking e Remove Trap, com **400** usos.
+
 ## Baús, conquistas e Metal Chest
 
 - Conquistas **Treasure Hunter** dão XP pelo primeiro baú de cada tier e por **10**, **50** e **100** baús abertos; aos 50, o título **the Treasure Hunter** acima do nome. Trove na superfície: servidor e Discord avisam, sem local nem quem.

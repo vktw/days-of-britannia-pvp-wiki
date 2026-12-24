@@ -65,6 +65,7 @@ jogadores, mas continuam utilizáveis normalmente em PvM.
 
 ## Sistemas adicionados no 3.1.0
 
+- [Tavernas e Big Fish](tavernas-big-fish.md): entregue um Big Fish e dê bônus de gold no PvM para a cidade.
 - [Baús do Cofre Selado](cofre-selado.md): baús sem dono vigiados por um guardião; roube a chave com Stealing e Snooping.
 
 !!! success "Status: 0.45.0"
