@@ -43,7 +43,7 @@ hide:
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
       <a href="sistemas/spawns-raros/#the-red-claw-in-330">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 21V4"/><path d="M6 5h12l-3 4 3 4H6"/><path d="M4 21h4"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-33-garra-vermelha.webp?v=20261224" alt="Sir Kaelen in red armor on his Windrunner among the knights of the Red Claw, with the order's standard beside them" width="640" height="360" loading="lazy">
         <strong>The Red Claw</strong>
         <p>Three waves of knights and Sir Kaelen, the last of the order. Defeat him and try to tame his Windrunner.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
@@ -51,7 +51,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/tavernas-big-fish/">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12c3-5 9-6 13-2l4-3v10l-4-3c-4 4-10 3-13-2Z"/><circle cx="7.5" cy="11.2" r="0.9"/><path d="M11 9.5c1 1.6 1 3.4 0 5"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-33-taverna.webp?v=20261224" alt="The Britain tavern from above, with the Big Fish platters on its tables" width="960" height="540" loading="lazy">
         <strong>Big Fish in the taverns</strong>
         <p>Deliver a Big Fish in Britain or Serpent's Hold and give a PvM gold bonus to whoever eats at the tavern.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
@@ -59,7 +59,7 @@ hide:
     </li>
     <li>
       <a href="itens/recompensas-pvm/#transmog-potion-in-330">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4M11 3v5l-5 9a2.5 2.5 0 0 0 2.2 4h7.6A2.5 2.5 0 0 0 18 17l-5-9V3"/><path d="M8.3 14h7.4"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-33-transmog.webp?v=20261224" alt="The blue Transmog Potion flask on a tavern table, beside a character in a red cloak" width="640" height="360" loading="lazy">
         <strong>Transmog Potion</strong>
         <p>Give your clothes or helmet the look of another piece and keep their powers. It drops from creatures or comes from Kharag.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
@@ -67,7 +67,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/tubaroes/#achievements-in-330">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 18c2 0 2-1.5 4-1.5S8 18 10 18s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M7 14c1-6 5-9.5 10-10-1.5 3.5-1 7 1 10"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-33-tubarao.webp?v=20261224" alt="A boat with a crew of four and a blue shark swimming by its hull" width="640" height="360" loading="lazy">
         <strong>Shark achievements</strong>
         <p>Ten achievements for slaying and netting the three species, with three titles to show above your name.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>

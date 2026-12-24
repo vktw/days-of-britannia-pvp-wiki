@@ -43,7 +43,7 @@ hide:
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
       <a href="sistemas/spawns-raros/#garra-vermelha-no-330">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 21V4"/><path d="M6 5h12l-3 4 3 4H6"/><path d="M4 21h4"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/patch-33-garra-vermelha.webp?v=20261224" alt="Sir Kaelen, de armadura vermelha, montado no Windrunner entre os cavaleiros da Garra Vermelha, com o estandarte da ordem ao lado" width="640" height="360" loading="lazy">
         <strong>A Garra Vermelha</strong>
         <p>Três ondas de cavaleiros e Sir Kaelen, o último da ordem. Derrote-o e tente domar o Windrunner dele.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
@@ -51,7 +51,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/tavernas-big-fish/">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12c3-5 9-6 13-2l4-3v10l-4-3c-4 4-10 3-13-2Z"/><circle cx="7.5" cy="11.2" r="0.9"/><path d="M11 9.5c1 1.6 1 3.4 0 5"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/patch-33-taverna.webp?v=20261224" alt="Taverna de Britain vista de cima, com os pratos de Big Fish nas mesas" width="960" height="540" loading="lazy">
         <strong>Big Fish nas tavernas</strong>
         <p>Entregue um Big Fish em Britain ou Serpent's Hold e dê bônus de gold no PvM a quem comer na taverna.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
@@ -59,7 +59,7 @@ hide:
     </li>
     <li>
       <a href="itens/recompensas-pvm/#transmog-potion-no-330">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4M11 3v5l-5 9a2.5 2.5 0 0 0 2.2 4h7.6A2.5 2.5 0 0 0 18 17l-5-9V3"/><path d="M8.3 14h7.4"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/patch-33-transmog.webp?v=20261224" alt="Frasco azul da Transmog Potion sobre uma mesa da taverna, ao lado de um personagem de capa vermelha" width="640" height="360" loading="lazy">
         <strong>Transmog Potion</strong>
         <p>Dê à sua roupa ou ao seu elmo o visual de outra peça, sem perder os poderes. Cai das criaturas ou sai no Kharag.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
@@ -67,7 +67,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/tubaroes/#conquistas-no-330">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 18c2 0 2-1.5 4-1.5S8 18 10 18s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M7 14c1-6 5-9.5 10-10-1.5 3.5-1 7 1 10"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/patch-33-tubarao.webp?v=20261224" alt="Barco com quatro tripulantes e um tubarão-azul nadando junto ao casco" width="640" height="360" loading="lazy">
         <strong>Conquistas dos tubarões</strong>
         <p>Dez conquistas por matar e capturar as três espécies, com três títulos para mostrar acima do nome.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
