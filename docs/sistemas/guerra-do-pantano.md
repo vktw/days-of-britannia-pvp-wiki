@@ -27,7 +27,7 @@ Se ela sobreviver, ele fica tomado.
 4. Derrube uma barricada, mate os comandantes e chegue à ilha do centro.
 5. Mate a hidra antes de o tempo acabar.
 
-<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/pantano/mapa.webp?v=20261227.3" alt="World Map com o marcador laranja da Batalha do Pântano, o círculo da área e o cartão com a hora do fim e os comandantes mortos" width="494" height="308" loading="lazy"><figcaption>O marcador da batalha no World Map. Passe o mouse nele para ver a área e o cartão.</figcaption></figure>
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/pantano/mapa.webp?v=20261227.3" alt="World Map com o marcador laranja da Batalha do Pântano, o círculo da área e o cartão com a hora do fim e os comandantes mortos" width="494" height="300" loading="lazy"><figcaption>O marcador da batalha no World Map. Passe o mouse nele para ver a área e o cartão.</figcaption></figure>
 
 ## A batalha
 
