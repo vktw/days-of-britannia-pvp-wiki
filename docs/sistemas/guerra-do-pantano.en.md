@@ -23,11 +23,11 @@ survives, it stays taken.
 
 1. Use `.events` to see the hour of the next battle. The game and Discord call it at the draw, a day before, and 60, 15 and 5 minutes before.
 2. Donate iron and wood to the [outpost](#the-outpost) before the battle.
-3. During the battle, follow the mark on the World Map. It shows the area and how many of the 6 commanders have fallen.
+3. During the battle, follow the orange marker on the World Map. Hover over it and it shows the area and how many of the 6 commanders have fallen.
 4. Break a barricade, slay the commanders and reach the centre island.
 5. Slay the hydra before time runs out.
 
-<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/pantano/mapa.webp?v=20261227.2" alt="World Map with the Swamp Battle area marked in orange and the count of slain commanders" width="372" height="340" loading="lazy"><figcaption>The battle marked on the World Map.</figcaption></figure>
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/pantano/mapa.webp?v=20261227.3" alt="World Map with the orange Swamp Battle marker, the circle of its area and the card with its end time and slain commanders" width="494" height="308" loading="lazy"><figcaption>The battle marker on the World Map. Hover over it to see the area and the card.</figcaption></figure>
 
 ## The battle
 

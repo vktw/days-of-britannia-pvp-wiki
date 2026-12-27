@@ -23,11 +23,11 @@ Se ela sobreviver, ele fica tomado.
 
 1. Use `.events` para ver a hora da próxima batalha. O jogo e o Discord avisam no sorteio, um dia antes e 60, 15 e 5 minutos antes.
 2. Doe ferro e madeira ao [posto avançado](#o-posto-avancado) antes da batalha.
-3. Durante a batalha, siga a marca no World Map. Ela mostra a área e quantos dos 6 comandantes já caíram.
+3. Durante a batalha, siga o marcador laranja no World Map. Com o mouse em cima, ele mostra a área e quantos dos 6 comandantes já caíram.
 4. Derrube uma barricada, mate os comandantes e chegue à ilha do centro.
 5. Mate a hidra antes de o tempo acabar.
 
-<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/pantano/mapa.webp?v=20261227.2" alt="World Map com a área da Batalha do Pântano marcada em laranja e o contador de comandantes mortos" width="372" height="340" loading="lazy"><figcaption>A batalha marcada no World Map.</figcaption></figure>
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/pantano/mapa.webp?v=20261227.3" alt="World Map com o marcador laranja da Batalha do Pântano, o círculo da área e o cartão com a hora do fim e os comandantes mortos" width="494" height="308" loading="lazy"><figcaption>O marcador da batalha no World Map. Passe o mouse nele para ver a área e o cartão.</figcaption></figure>
 
 ## A batalha
 
