@@ -27,7 +27,7 @@ survives, it stays taken.
 4. Break a barricade, slay the commanders and reach the centre island.
 5. Slay the hydra before time runs out.
 
-<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/pantano/mapa.webp?v=20261227" alt="World Map with the Swamp Battle area marked in orange and the count of slain commanders" width="372" height="340" loading="lazy"><figcaption>The battle marked on the World Map.</figcaption></figure>
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/pantano/mapa.webp?v=20261227.2" alt="World Map with the Swamp Battle area marked in orange and the count of slain commanders" width="372" height="340" loading="lazy"><figcaption>The battle marked on the World Map.</figcaption></figure>
 
 ## The battle
 
