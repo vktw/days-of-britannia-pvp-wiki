@@ -108,6 +108,8 @@ Vanquishing Cutlasses appear as **Pestilent Edge**. The collectible book has a
 
 ## Seraphel
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/seraphel.webp?v=20261227" alt="Seraphel, blue and long-winged, before three adventurers" width="640" height="360" loading="lazy"><figcaption>Seraphel.</figcaption></figure>
+
 Seraphel appears at a fixed Felucca location every **24–48 hours**. This red-named
 Elite mage is listed in `[rareevents`. Its hits
 have a 25% chance to summon a 1-HP hollow fairy that only casts Paralyze, grants
@@ -145,6 +147,8 @@ Modry (**the Plaguebreaker**), Seraphel (**the Lightfallen**), Odran (**the
 Unsentenced**), Vhorrak (**the Hornbreaker**), and Hedge (**the Hedgebane**).
 
 ## Medusa in 1.0.0
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/medusa.webp?v=20261227" alt="Medusa and her sisters Stheno and Euryale before three adventurers on the beach" width="640" height="360" loading="lazy"><figcaption>Medusa and her sisters, Stheno and Euryale.</figcaption></figure>
 
 Somewhere in Felucca, an altar accepts 1 heart from each of the **6** rare
 bosses. Whoever offers opens the way to the isle of **Medusa** and her two
@@ -194,6 +198,8 @@ defeats all **12**, **the Hartbane**. See [Achievements](achievements.md).
 
 ## The Man in the Hedge
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/hedge.webp?v=20261227" alt="The Man in the Hedge, all in green, surrounded by three adventurers" width="640" height="360" loading="lazy"><figcaption>The Man in the Hedge.</figcaption></figure>
+
 In the Hedge Maze, ten scattered shadows guard the encounter. Defeat them to
 reveal the true man mounted at the center. The shadows resist weapons; pets and
 summons do not work against them, and **Dispel** exposes their weakness briefly.
@@ -210,6 +216,8 @@ mount he leaves: its tame or death is announced to the whole server and on
 Discord, with the winner's name, **5** minutes later.
 
 ## Death Rider in 2.6.0
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/death-rider.webp?v=20261227" alt="Seris on her steed, the dead around her, before three adventurers inside the crypt" width="640" height="360" loading="lazy"><figcaption>Seris and the dead, in the crypt.</figcaption></figure>
 
 Now and then, in Felucca, the dead rise in **three** waves and the necromancer
 **Seris** leads them, Odran's scythe in her hands (the event returns every
@@ -229,6 +237,8 @@ then comes **Sir Kaelen Vasthorne**, on his **Windrunner**. How to fight, how to
 tame the Windrunner and the rewards are in [The Red Claw](garra-vermelha.md).
 
 ## Nightmare
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/pesadelo.webp?v=20261227" alt="The Engine of Nightmares over the blazing square, a skull at each corner" width="640" height="360" loading="lazy"><figcaption>The Engine of Nightmares over the blazing square.</figcaption></figure>
 
 From time to time, **four crystal skulls** wake at the corners of a stone
 square cut by rivers of fire, its center ablaze: stepping on the nightmare

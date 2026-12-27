@@ -109,6 +109,8 @@ colecionável tem 10% de chance e usa o idioma selecionado em `.options`.
 
 ## Seraphel
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/seraphel.webp?v=20261227" alt="Seraphel, azul e de asas longas, diante de três aventureiros" width="640" height="360" loading="lazy"><figcaption>Seraphel.</figcaption></figure>
+
 Seraphel aparece em um ponto fixo de Felucca a cada **24 a 48 horas**. É um mage
 Elite de nome vermelho, anunciado em `[rareevents`. Seus golpes têm 25% de chance de invocar uma hollow fairy de 1 HP, que
 só conjura Paralyze, não concede XP nem loot e desaparece junto com Seraphel.
@@ -146,6 +148,8 @@ Lightfallen**), Odran (**the Unsentenced**), Vhorrak (**the Hornbreaker**) e
 Hedge (**the Hedgebane**).
 
 ## Medusa no 1.0.0
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/medusa.webp?v=20261227" alt="Medusa e as irmãs Stheno e Euryale diante de três aventureiros na praia" width="640" height="360" loading="lazy"><figcaption>Medusa e as irmãs, Stheno e Euryale.</figcaption></figure>
 
 Em algum lugar de Felucca, um altar aceita 1 coração de cada um dos **6**
 chefes raros. Quem oferece abre a passagem para a ilha da **Medusa** e suas
@@ -194,6 +198,8 @@ os **12**, **the Hartbane**. Consulte [Achievements](achievements.md).
 
 ## The Man in the Hedge
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/hedge.webp?v=20261227" alt="The Man in the Hedge, todo verde, cercado por três aventureiros" width="640" height="360" loading="lazy"><figcaption>The Man in the Hedge.</figcaption></figure>
+
 No Hedge Maze, dez sombras espalhadas guardam o encontro. Derrote-as para
 revelar o homem verdadeiro montado no centro. As sombras resistem a armas;
 pets e summons não funcionam contra elas, e **Dispel** expõe sua fraqueza por
@@ -210,6 +216,8 @@ a montaria que ele deixa: a doma ou a morte dela é anunciada para todo o
 servidor e no Discord, com o nome do vencedor, **5** minutos depois.
 
 ## Death Rider no 2.6.0
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/death-rider.webp?v=20261227" alt="Seris montada, com os mortos em volta, diante de três aventureiros dentro da cripta" width="640" height="360" loading="lazy"><figcaption>Seris e os mortos, na cripta.</figcaption></figure>
 
 De tempos em tempos, em Felucca, os mortos se erguem em **três** ondas e a
 necromante **Seris** os lidera, com a foice de Odran nas mãos (o evento volta
@@ -230,6 +238,8 @@ depois vem **Sir Kaelen Vasthorne**, montado no seu **Windrunner**. Como lutar,
 como domar o Windrunner e as recompensas estão em [A Garra Vermelha](garra-vermelha.md).
 
 ## Pesadelo
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/pesadelo.webp?v=20261227" alt="O Engine of Nightmares sobre a praça em chamas, com um crânio em cada canto" width="640" height="360" loading="lazy"><figcaption>O Engine of Nightmares sobre a praça em chamas.</figcaption></figure>
 
 De tempos em tempos, **quatro crânios de cristal** despertam nos cantos de
 uma praça de pedra cortada por rios de fogo, com o centro em chamas: pisar na

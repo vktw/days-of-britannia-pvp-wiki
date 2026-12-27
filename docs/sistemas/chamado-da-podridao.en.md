@@ -9,7 +9,7 @@ the players' kills. Every hour, the most hunted place becomes the Call; anyone
 who enters the area faces open PvP, richer creatures, and, at the highest level,
 the **Rot King**.
 
-<figure class="dob-figure"><img src="/assets/wiki/podridao/grummoth.webp?v=20261227" alt="Grummoth, a pale giant with a worm body, closes on a rider among the remains of worms" width="960" height="600"><figcaption>Grummoth, the Rot King.</figcaption></figure>
+<figure class="dob-figure"><img src="/assets/wiki/podridao/grummoth.webp?v=20261227.2" alt="Grummoth, a pale, wounded giant ringed by worms, before three adventurers" width="960" height="600"><figcaption>Grummoth, the Rot King.</figcaption></figure>
 
 <dl class="dob-facts">
 <div><dt>When</dt><dd>Every hour, where hunting is heaviest</dd></div>
@@ -114,8 +114,10 @@ that patch. See [Achievements](achievements.md).
 ## Interface and terrain
 
 With the updated DoB client, the world map shows the Call as soon as it is told
-to all: its dashed area, the flame at its centre, and a label with its level,
-state, and progress. Inside the area, a buff bar icon shows the bonus.
+to all: a pin with a skull. Hover over it and a card shows its level, state, and
+progress. Inside the area, a buff bar icon shows the bonus.
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/podridao/mapa-en.webp?v=20261227" alt="World Map with the green pin of the Rot's Call and the card with its level, state and progress" width="688" height="380" loading="lazy"><figcaption>The Call on the World Map, with the mouse over its pin.</figcaption></figure>
 
 The Call's edge also shows on the ground: bile pools, mushrooms, and bones you
 can walk over. All of it goes when the Call ends.

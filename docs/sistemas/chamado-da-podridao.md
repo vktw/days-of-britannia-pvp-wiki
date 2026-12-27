@@ -9,7 +9,7 @@ cresce com os abates dos jogadores. A cada hora, o lugar mais caçado vira o
 Chamado; quem se aventura na área enfrenta PvP aberto, criaturas mais
 recompensadoras e, no nível máximo, o **Rei da Podridão**.
 
-<figure class="dob-figure"><img src="/assets/wiki/podridao/grummoth.webp?v=20261227" alt="Grummoth, um gigante pálido com corpo de verme, avança sobre um cavaleiro entre restos de vermes" width="960" height="600"><figcaption>Grummoth, o Rei da Podridão.</figcaption></figure>
+<figure class="dob-figure"><img src="/assets/wiki/podridao/grummoth.webp?v=20261227.2" alt="Grummoth, um gigante pálido e ferido, cercado de vermes, diante de três aventureiros" width="960" height="600"><figcaption>Grummoth, o Rei da Podridão.</figcaption></figure>
 
 <dl class="dob-facts">
 <div><dt>Quando</dt><dd>A cada hora, onde mais se caça</dd></div>
@@ -114,9 +114,11 @@ nesse patch. Veja [Achievements](achievements.md).
 ## Interface e terreno
 
 Com o cliente DoB atualizado, o mapa-múndi mostra o Chamado assim que ele é
-anunciado a todos: a área tracejada, a chama no centro e uma etiqueta com o
-nível, o estado e o progresso. Dentro da área, um ícone na barra de buffs mostra
-o bônus.
+anunciado a todos: um alfinete com uma caveira. Com o mouse em cima, um cartão
+mostra o nível, o estado e o progresso. Dentro da área, um ícone na barra de
+buffs mostra o bônus.
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/podridao/mapa.webp?v=20261227" alt="World Map com o alfinete verde do Chamado da Podridão e o cartão com o nível, o estado e o progresso" width="688" height="380" loading="lazy"><figcaption>O Chamado no World Map, com o mouse em cima do alfinete.</figcaption></figure>
 
 A borda do Chamado também aparece no chão: poças de bile, cogumelos e ossos,
 por onde dá para andar. Tudo some quando o Chamado termina.

@@ -93,6 +93,8 @@ Resistência a Dano Mágico, como "+N% Armadura".
 
 ## Capturar vivo e tanque
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/tubaroes/tanque.webp?v=20261227" alt="Tubarão-martelo nadando no tanque de pedra de uma casa" width="640" height="360" loading="lazy"><figcaption>Um tubarão-martelo no tanque.</figcaption></figure>
+
 - A **rede de tubarão** é vendida pelo Fisherman por **5.000** gc. Com **101.0** de Fishing efetivo e o tubarão com até um quarto da vida, a até **6 tiles**, lance a rede: **50%** (azul), **40%** (martelo) ou **30%** (Britannia) de capturá-lo vivo. A rede se gasta a cada tentativa, e se falhar o tubarão volta com metade da vida.
 - No tubarão do mapa, só quem usou o mapa e a party dele tentam, uma vez; no do evento, cada um tenta uma vez.
 - O tubarão capturado vira uma estatueta na cor da espécie. Ela pode ser negociada, nunca vira pet e só serve para o tanque.

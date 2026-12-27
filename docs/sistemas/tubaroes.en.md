@@ -93,6 +93,8 @@ under Magic Damage Resistance, as "+N% Armor".
 
 ## Capturing alive and the tank
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/tubaroes/tanque.webp?v=20261227" alt="Hammerhead shark swimming in the stone tank of a house" width="640" height="360" loading="lazy"><figcaption>A hammerhead in the tank.</figcaption></figure>
+
 - The **shark net** is sold by the Fisherman for **5,000** gold. With **101.0** effective Fishing and the shark at a quarter of its health or less, within **6 tiles**, cast the net: **50%** (blue), **40%** (hammerhead) or **30%** (Britannian) to take it alive. Each try spends the net, and a failure puts the shark back at half health.
 - A map's shark can be netted only by the map's user and their party, once; the event shark once by each person.
 - A captured shark becomes a statuette in its species' hue. It can be traded, never becomes a pet and only goes in a tank.
