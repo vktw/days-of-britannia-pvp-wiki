@@ -1,0 +1,21 @@
+Title: [Brazil] Days of Britannia (DoB) - Free classic Felucca shard with PvM Arcana, tactical AI and monthly seasons | Patch 3.0 Vinculum
+
+Days of Britannia (DoB) is a free Brazilian Ultima Online shard, bilingual in Portuguese and English. Classic Felucca, with modern ARPG-style combat and progression on the PvM side.
+
+What makes DoB different
+- Arcana and Masteries: 8 schools of Arcana (Fire, Frost, Life, Shadow, Blood, Void, Tempestas and Mors), each with three abilities and an ultimate. Arcana are PvM only; classic PvP stays the way you know it.
+- Enemies with tactical AI: advanced creatures break Wall of Stone, chase ranged attackers, find hidden players and go after healers.
+- Mounts and dyes: breed rare mount bloodlines and earn exclusive season and event dyes.
+- Living economy: trade Commodity Deeds with Kharag for elixirs, dyes and statuettes, plus a global auction.
+- A new season every month, arena duels and a weekly Free-for-All.
+- Quality of life: house Armory with 5 loadouts, Treasure Map Book, Runic Atlas, repair kit and more.
+
+New in patch 3.0 "Vinculum"
+Familiars (Comes Ignis and Comes Vacui), the Lux and Nox war of the cities, the PvM Rogue and Sharks of Britannia, plus achievements with points and a guided start for newcomers.
+
+Free, with no shop and no donations.
+
+How to play
+Download the official DoB Launcher (Windows, with Linux and macOS previews): https://dobshard.com/en/
+Patch notes: https://dobshard.com/en/patches/
+Discord: https://discord.gg/e2VDbg2NYw

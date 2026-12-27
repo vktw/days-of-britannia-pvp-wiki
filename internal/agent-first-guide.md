@@ -2,13 +2,15 @@
 
 This guide is the operational model of the DoB Atlas repository. It is written
 for an agent that needs to orient itself, make a safe change, and prove the
-result without reverse-engineering the project on every task.
+result without reverse-engineering the project on every task. For owner decisions,
+work that runs outside GitHub, and open items, read [`handoff.md`](handoff.md).
 
 ## System summary
 
 DoB Atlas is a static, public gameplay manual built with MkDocs Material. There
-is no application backend, database, package manager, or runtime API in this
-repository.
+is no application backend or database. The one server-side file is
+`docs/api/player-status.php`, which feeds the player counter and reads its
+configuration from a private folder that exists only on the hosting account.
 
 ```text
 Markdown + assets ─┐
@@ -33,7 +35,10 @@ to `main` starts the production workflow.
 | `docs/stylesheets/extra.css` | Complete visual system and responsive layout | Requires rendered desktop/mobile QA |
 | `mkdocs.yml` | Site metadata, version, plugins, extensions, and ordered navigation | Strict build treats warnings as failures |
 | `overrides/` | Jinja templates replacing Material theme partials | Coupled to the pinned Material version |
+| `hooks/seo.py` | Titles, canonical/hreflang, social tags, JSON-LD, breadcrumbs, sitemap, and `.htaccess` | Runs on every build; see "SEO and link previews" |
+| `scripts/seo_config.json` | Compatibility page to canonical page map | Update when a page becomes a stub |
 | `scripts/audit_wiki.py` | Baseline paths/headings and local Markdown-link validation | A compatibility gate, not a full test suite |
+| `scripts/reconciliacao_agendada.ps1` | Daily patch reconciliation, run by a scheduled task outside GitHub | Keep UTF-8 with BOM; policy in `AGENTS.md` |
 | `scripts/build_hostinger.ps1` | Windows emergency ZIP package | Writes ignored output to `site/` and `dist/` |
 | `.github/workflows/deploy.yml` | Linux build, archive, SSH publication, retention, and verification | Production-affecting and secret-dependent |
 | `internal/` | Non-public repository records and agent guidance | May be committed, but must contain no secrets |
@@ -89,7 +94,7 @@ it. `primeiros-passos/conexao.md` remains only as a compatibility URL.
 
 `python scripts/audit_wiki.py` currently checks:
 
-- the presence of 16 baseline files/assets;
+- the presence of the baseline files/assets listed in the script;
 - required headings in selected canonical pages;
 - destinations of local Markdown links;
 - fragments of links to Markdown headings.
@@ -153,6 +158,28 @@ The principal responsive boundaries are:
 - tablet/mobile: `max-width: 76.234375em`;
 - compact layout: `max-width: 59.984375em` (about 960 px);
 - narrow mobile: `max-width: 44.984375em` (about 720 px).
+
+## SEO and link previews
+
+`hooks/seo.py` rewrites the rendered HTML, so do not add these tags by hand in
+Markdown or templates.
+
+- **Titles:** wiki pages end in `- Ultima Online | DoB Shard`; the home title is
+  `HOME_TITLE`. The site name is set in both `mkdocs.yml` and `SITE_NAME`; the
+  hook strips the MkDocs suffix by matching it, so change the two together.
+- **Descriptions:** come from each page's `description` front matter.
+- **Compatibility pages:** `scripts/seo_config.json` maps each stub to its
+  canonical page. Mapped stubs also leave the sitemap.
+- **Preview images:** one 1200x630 JPEG per section in `docs/assets/og/`, chosen
+  by `OG_SECTIONS`. Bump `OG_VERSION` when an image changes.
+- **Official profiles:** `SAME_AS` lists the social and listing pages.
+- **Sitemap dates:** `lastmod` is the last commit date of the page and needs full
+  git history. A shallow clone omits it, which is expected locally.
+- **Redirects:** the build writes `.htaccess`, which sends the old broken
+  `/en<path>` URLs to `/en/<path>`. Never edit it on the server.
+
+`scripts/audit_rendered_site.py` checks the result after a build. Run it for any
+change to the hook, templates, or site name.
 
 ## Task playbooks
 
@@ -228,8 +255,31 @@ report can become a CI gate in a later phase.
 2. Add/update the release entry in `docs/patches.md`.
 3. Move any shipped claims out of `docs/proximo-patch.md`.
 4. Update the home-page status strip (version and latest update) in `docs/index.md` and `docs/index.en.md`.
-5. Search for the old version and review every remaining occurrence.
-6. Run all documentation checks and inspect header/home rendering.
+5. Replace the home patch highlight band when the owner wants the patch featured
+   (next playbook).
+6. Update the version heading expected by `scripts/audit_wiki.py`.
+7. Search for the old version and review every remaining occurrence.
+8. Run all documentation checks and inspect header/home rendering.
+
+### Replace the patch highlight band on the home page
+
+The band is the `dob-patch-highlight` section in `docs/index.md` and
+`docs/index.en.md`: kicker, title, one-sentence lede, four linked cards, and a
+link to the patch notes.
+
+1. Replace the previous patch's content instead of adding a second band. Keep
+   the section structure and class names.
+2. Pick four player-facing highlights and link each one to its wiki page.
+3. Get game captures from the owner. Export them as WebP to
+   `docs/assets/home/patch-<version>-<topic>.webp`, with real `width` and
+   `height`, a descriptive `alt` in each language, and a `?v=` date. SVG icons
+   can hold the place until the photos arrive.
+4. In the English page, asset paths start with `../assets/`.
+5. Check the band on desktop and mobile, in PT and EN.
+
+The scheduled reconciliation never touches this band: `audit_home_layout.py`
+rejects structural home changes in `codex/reconciliacao-*` pull requests. In
+other pull requests the same check only warns.
 
 ### Change the monthly season on the home page
 
@@ -238,7 +288,8 @@ report can become a CI gate in a later phase.
 2. Seasons with `mechanics` get the large card; every season appears in the
    timeline. The badge and card switch by the visitor's date in `dob.js`, so
    the month change does not need a deploy, but a new season does.
-3. Optional media: `image`, `clip_webm`, `clip_mp4`, as paths from `docs/`.
+3. Optional media: `image`, `image_position` (crop focus, such as `66% 50%`),
+   `clip_webm`, `clip_mp4`. Media paths start from `docs/`.
 4. Build and inspect the home in PT and EN.
 
 ### Change navigation or theme

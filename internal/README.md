@@ -10,7 +10,9 @@ production logs, private server implementation, or unapproved gameplay claims.
 2. Read [`lean-methodology.md`](lean-methodology.md) to route the change.
 3. Read [`agent-first-guide.md`](agent-first-guide.md) when a playbook is
    needed.
-4. Consult [`agent-first-roadmap.md`](agent-first-roadmap.md) when improving the
+4. Read [`handoff.md`](handoff.md) when taking over the site: fact sources, the
+   daily routine, owner decisions, and open items.
+5. Consult [`agent-first-roadmap.md`](agent-first-roadmap.md) when improving the
    documentation operation itself.
 
 ## Current documents
@@ -19,6 +21,8 @@ production logs, private server implementation, or unapproved gameplay claims.
 |---|---|---|
 | [`../AGENTS.md`](../AGENTS.md) | Mandatory scope, safety, workflow, and definition of done | Normative |
 | [`agent-first-guide.md`](agent-first-guide.md) | Repository map, contracts, playbooks, risks, and verification | Normative operational guide |
+| [`handoff.md`](handoff.md) | Takeover guide: access needed, patch sources, daily routine, owner decisions, open items | Operational; keep current |
+| [`divulgacao/README.md`](divulgacao/README.md) | Ready-to-use announcement texts and where each was published | Operational |
 | [`lean-methodology.md`](lean-methodology.md) | Lean 1.1 routing rules and control tiers | Normative operating method |
 | [`agent-first-roadmap.md`](agent-first-roadmap.md) | Phased evolution toward a first-class wiki operation | Planning |
 | [`editorial-style-guide.md`](editorial-style-guide.md) | Player-facing voice, page types, patterns, and editorial checklist | Normative editorial guide |
@@ -48,6 +52,8 @@ AGENTS.md                         mandatory agent contract
 internal/
 |-- README.md                    index and authority map
 |-- agent-first-guide.md         repository operations and playbooks
+|-- handoff.md                   takeover guide and open items
+|-- divulgacao/                  announcement texts for third-party sites
 |-- lean-methodology.md          Lean 1.1 routing rules and control tiers
 |-- agent-first-roadmap.md       maturity plan and acceptance criteria
 |-- editorial-style-guide.md     player-facing voice, patterns, and page types
