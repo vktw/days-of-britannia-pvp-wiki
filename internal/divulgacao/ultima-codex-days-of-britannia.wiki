@@ -1,0 +1,27 @@
+'''Days of Britannia''' (often shortened to '''DoB''') is a free Brazilian [[freeshard]] of [[Ultima Online]], bilingual in Portuguese and English. It keeps a classic [[Felucca]] ruleset and adds its own PvM combat and progression systems. The shard has no item shop and accepts no donations.
+
+== Features ==
+
+* '''Arcana and Masteries''': the Magnum Opus gathers 8 schools of Arcana (Fire, Frost, Life, Shadow, Blood, Void, Tempestas and Mors), each with three abilities and an ultimate. Arcana are PvM abilities; classic PvP is unchanged. PvM Mastery grows with every kill.
+* '''Enemies with tactical AI''': advanced creatures, such as the Orc Warlord, can break Wall of Stone, chase ranged attackers, find hidden players and target healers. Early progression keeps classic PvM.
+* '''Mounts and dyes''': rare mount bloodlines can be bred, and exclusive dyes come from seasons and events.
+* '''Economy''': resources can be traded as Commodity Deeds with the NPC Kharag for elixirs, dyes and statuettes, and there is a global auction.
+* '''Monthly seasons''': the shard runs a new season every month.
+* '''Arena and events''': arena duels and recurring PvP events such as a weekly Free-for-All.
+
+== Patch 3.0 "Vinculum" ==
+
+Patch 3.0.0, "Vinculum", went live in December 2026. It added Familiars (Comes Ignis and Comes Vacui, PvM companions that level up without a cap), the Lux and Nox faction war for control of Felucca cities, the PvM Rogue, and Sharks of Britannia, along with achievements with points and a guided start for new players.
+
+== Connecting ==
+
+Players connect through the official DoB Launcher for Windows, with Linux and macOS previews available. Instructions are on the shard's website.
+
+== External Links ==
+
+* [https://dobshard.com/en/ Days of Britannia homepage]
+* [https://dobshard.com/en/patches/ Patch notes]
+* [https://discord.gg/e2VDbg2NYw Discord]
+
+[[Category: Ultima Online]]
+[[Category: Freeshards]]

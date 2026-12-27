@@ -14,6 +14,10 @@ The internal documentation index and maturity roadmap are in
 [`internal/README.md`](internal/README.md). Consult them when changing the
 agent-first operating model rather than ordinary player content.
 
+Taking over the site, or missing context that the code does not show? Read
+[`internal/handoff.md`](internal/handoff.md): fact sources, the daily routine,
+owner decisions, and open items. Update it when any of those change.
+
 The current operating method is **Método Atlas Lean — Lean 1.1**, documented in
 [`internal/lean-methodology.md`](internal/lean-methodology.md). It separates
 mandatory core controls from checks that apply only to specific change types.
