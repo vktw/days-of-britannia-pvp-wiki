@@ -29,6 +29,10 @@ Corpser, Reaper, Whipping Vine, Swamp Tentacle, Bogling, Bog Thing, and
 Quagmire joined the Fey group. In 3.3.0, the Headless One joined the Humanoid
 group.
 
+Since 3.4.0, common creatures of the wild and the dungeons give more gold and
+loot the longer they live: **+5%** an hour, up to **+250%**. The bonus shows under
+the Threat, and the oldest ones glimmer.
+
 ## Magical creatures
 
 In the Erlking's Wild Hunt, he and his spectral hounds belong to the **Fey**

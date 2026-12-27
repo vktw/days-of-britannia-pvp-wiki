@@ -43,6 +43,10 @@ abates por IP distinto online, pela média das últimas **24** horas, com no
 mínimo **3** IPs. Abates extras contam para o nível seguinte, e quem está
 dentro é avisado quando a meta da hora é batida.
 
+Desde o 3.4.0, os vermes surgem em bandos de **5**, e cada hora com menos de
+**10** mortes na área soma **10** pontos ao bônus de XP, ouro e Loot Pack, sem
+limite, até o Rei cair.
+
 ## O clímax
 
 No nível **5**, o **Rei da Podridão** desperta na virada da hora seguinte, com

@@ -236,6 +236,10 @@ Sir Kaelen. É o único jeito de ter um Windrunner. Quem domar ganha a conquista
 Sir Kaelen deixa um **Scroll of Knowledge** garantido e **5** fragmentos de
 familiar para cada um que o feriu. Neste evento a morte é real.
 
+Desde o 3.4.0, o estandarte pode ser atacado pela barra de vida, pelas macros e
+com duplo clique. O Windrunner surge protegido: por **15 segundos** nada o fere, e
+por **1 minuto** as criaturas selvagens não o ferem.
+
 ## Pesadelo
 
 De tempos em tempos, **quatro crânios de cristal** despertam nos cantos de

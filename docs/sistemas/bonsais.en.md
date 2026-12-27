@@ -45,6 +45,9 @@ whole server. Each bonsai weighs **5 stones**.
 
 <img src="/assets/bonsais-dob.png" alt="The 16 bonsais by rarity" loading="lazy" width="640">
 
+Since 3.4.0, the swamp sapling grows into one of **6** bonsais of its own. See
+[The Swamp War](guerra-do-pantano.md).
+
 ## Keep exploring
 
 See [Houses](casas.md) for lockdowns and permissions, and [Rare

@@ -6,6 +6,42 @@ description: "Patch notes oficiais do servidor, da versão atual às mudanças p
 
 Esta página resume mudanças percebidas pelos jogadores. Números atuais e instruções completas ficam nas páginas de referência.
 
+## 3.4.0 · A Guerra do Pântano
+
+Publicado em 27 de dezembro de 2026. Exige o cliente DoB com **dob.21**; o launcher atualiza sozinho.
+
+**A Guerra do Pântano**
+
+- Toda **segunda** e **quinta**, com início sorteado das **18:00** às **23:00** (Brasília), um exército ocupa o pântano ao norte de Trinsic por **90 minutos**. Sem inscrição, em área de PvP; `.events` mostra a hora.
+- São **seis** postos com comandante, barricadas e a hidra na ilha do centro. Durante a batalha, o exército dá **+210%** de XP de Mastery, **+210%** de Loot Pack e **+60%** de gold. A vitória paga **100.000** de gold a quem fez a sua parte, uma vez por IP.
+- O **posto avançado** cresce em **quatro** níveis com doações de ferro e madeira comuns. No último, um curandeiro traz de volta quem morre na batalha.
+- **Pântano livre:** mercadora com três receitas de roupa, muda de bonsai, Lanterna de Enguia, swamp dragon manso e jacaré velho.
+- **Pântano tomado:** exército nos postos, emboscadas nas estradas, comandantes famosos e o **Swamp War Chest**.
+- Decorações novas para a casa e o loot garantido da hidra. Tudo em [A Guerra do Pântano](sistemas/guerra-do-pantano.md).
+
+**PvM e eventos**
+
+- Criaturas comuns dos campos e das dungeons dão mais ouro e loot quanto mais tempo passam vivas: **+5%** por hora, até **+250%**. O bônus aparece abaixo do Threat, e as mais antigas brilham.
+- **Stheno, Euryale, Vharaxis, Skjoldra, the Engine of Nightmares, Seris, Sir Kaelen, Grummoth** e a hidra do pântano também deixam seus corações.
+- **Chamado da Podridão:** os vermes surgem em bandos de **cinco**, e há mais deles vivos. Cada hora com menos de **10** mortes na área soma **10** pontos ao bônus de XP, ouro e Loot Pack, sem limite, até o Rei cair.
+- O **estandarte** da Garra Vermelha pode ser atacado pela barra de vida, pelas macros e com duplo clique fora do modo de guerra.
+- Montarias que surgem na morte de Odran, do Man in the Hedge, de Seris e de Sir Kaelen têm proteção: por **15 segundos** nada as fere, e por **1 minuto** as criaturas selvagens não as ferem. Enquanto ninguém as doma, magias de área, campos, Blade Spirits e Energy Vortex não as atingem.
+- O **Threat** de toda criatura segue a força real dela, inclusive o do Krampus.
+
+**Natal**
+
+- No dia **31 de dezembro**, a doação à árvore não tem limite, e ela também aceita toras e tábuas: **1** ponto a comum, **2** a de Oak e **3** a de Ash.
+- O presente da estrela chega ao banco de **24** a **31 de dezembro** e ficou maior: um pinheiro de Natal, **100** Christmas Candy, um Arcana Scroll, um Scroll of Knowledge, **30** fragmentos de uma escola e um cheque de **100.000**. A conta precisa de **1.000** pontos doados, **20** minions do Krampus ou a recompensa de uma raid. Um por conta e por IP.
+
+**Itens, viagem e interface**
+
+- O **Treasure Map Book** pode crescer por um botão no índice: de **100** para **250** mapas por **350.000** de gold, e de **250** para **500** por mais **650.000**.
+- **Transmog Potion:** a janela deixa escolher se a peça também ganha a cor da outra, e as poções empilhadas podem ser separadas.
+- Recall, Sacred Journey, Gate Travel e Mark também não funcionam nas margens do pântano. Ali, Teleport, Shadow Jump e Passus Umbrae não atravessam a água nem uma barricada.
+- O túnel entre **Destard** e a ilha da Garra Vermelha é uma dungeon: Recall, Gate Travel e Mark não funcionam lá, nem runas já marcadas. Teleport continua valendo.
+- O **Vault Keeper** esquece o ladrão a partir de **2** tiles (antes, **3**), o nome do baú mostra o nível (Cache, Hoard ou Trove), e a janela dele não fica mais atrás do menu do topo.
+- A janela de morte aparece no seu idioma, em português ou inglês.
+
 ## 3.3.0 · A Garra Vermelha
 
 Publicado em 21 de dezembro de 2026. Exige o cliente DoB com **dob-uikit.18**; o launcher atualiza sozinho.

@@ -235,6 +235,10 @@ fought Sir Kaelen. It is the only way to own a Windrunner. The tamer earns the
 Sir Kaelen leaves a guaranteed **Scroll of Knowledge** and **5** familiar
 fragments to everyone who damaged him. In this event death is real.
 
+Since 3.4.0, the standard can be attacked from its health bar, with the macros and
+with a double click. The Windrunner appears protected: for **15 seconds** nothing hurts it, and
+for **1 minute** wild creatures do not.
+
 ## Nightmare
 
 From time to time, **four crystal skulls** wake at the corners of a stone

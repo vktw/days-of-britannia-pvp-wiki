@@ -145,6 +145,9 @@ The potion may drop from creatures, with a better chance from bosses, and
 [Kharag](../sistemas/kharag.md) sells it for **600** points, under
 **Appearance**.
 
+Since 3.4.0, the window lets you choose whether the piece also takes the other's
+color or keeps its own, and stacked potions can be split.
+
 ## Guaranteed boss scroll in 2.11.0
 
 **Grummoth**, the four Fire and Ice Legends, the **Engine of Nightmares**, **Seris**, and **Krampus** leave a guaranteed **Scroll of Knowledge**. The scroll belongs to the boss's Slayer group and reveals that group's Legendary Mastery in **2%** of cases.

@@ -20,7 +20,7 @@ crime**.
 
 ## Ruído e alerta
 
-Ficar colado, espiar, pegar uma isca e errar fazem ruído. Afaste-se **3** tiles
+Ficar colado, espiar, pegar uma isca e errar fazem ruído. Afaste-se **2** tiles
 para ele esquecer.
 
 O guardião detecta jogadores visíveis no alcance dele: mais rápido pela frente

@@ -144,6 +144,9 @@ visual.
 A poção pode cair das criaturas, com chance maior nos chefes, e o
 [Kharag](../sistemas/kharag.md) vende por **600** pontos, em **Aparência**.
 
+Desde o 3.4.0, a janela deixa escolher se a peça também ganha a cor da outra ou
+mantém a própria, e as poções empilhadas podem ser separadas.
+
 ## Scroll garantido de bosses no 2.11.0
 
 **Grummoth**, as quatro Lendas de Fire e Ice, o **Engine of Nightmares**, **Seris** e **Krampus** deixam um **Scroll of Knowledge** garantido. O scroll pertence ao grupo de Slayer do boss e revela a Maestria Lendária do grupo em **2%** dos casos.

@@ -20,6 +20,12 @@ the matching robe:
 
 They take Reinforced Cloth and dye, and are not blessed.
 
+## Swamp clothes in 3.4.0
+
+The recipes for the **Swamp Belt**, **Reed Mantle** and **Hydra Hide** are in the
+**DoB Cloth** menu and take **101** effective Tailoring and **swamp scales**. See how to get them in
+[The Swamp War](../sistemas/guerra-do-pantano.md).
+
 ## Leather Armor Kit in 2.2.0
 
 The **Leather Armor Kit** lives under DoB Armor Kits: with the Royal Armorer's
