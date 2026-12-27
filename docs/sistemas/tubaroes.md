@@ -8,11 +8,31 @@ O 3.0.0 trouxe três tubarões: o **tubarão-azul**, o **tubarão-martelo** e o
 **tubarão de Britannia**. Eles só nadam e não existem soltos no mundo:
 chega-se a eles de barco.
 
+<figure class="dob-figure"><img src="/assets/wiki/tubaroes/pesca.webp?v=20261227" alt="Três aventureiros em um barco lutam contra um tubarão-azul ao lado do casco" width="960" height="540"><figcaption>Um tubarão-azul ao lado do barco.</figcaption></figure>
+
+<dl class="dob-facts">
+<div><dt>Onde</dt><dd>Só no mar, de barco</dd></div>
+<div><dt>Azul e martelo</dt><dd>Com um mapa de tubarão</dd></div>
+<div><dt>Britannia</dt><dd>Evento semanal, em alto-mar de Felucca</dd></div>
+<div><dt>Melhor arma</dt><dd>Arpão de tubarão, com 25% a mais de dano</dd></div>
+<div><dt>Prêmios</dt><dd>Couro, bife, tinta, troféu e o tubarão vivo</dd></div>
+<div><dt>Para capturar</dt><dd>101.0 de Fishing efetivo e a rede</dd></div>
+</dl>
+
 | Tubarão | Como encontrar | Threat | Couro |
 |---|---|---|---|
 | Tubarão-azul | Mapa de tubarão | Deadly | 3 |
 | Tubarão-martelo | Mapa de tubarão | Deadly | 3 |
 | Tubarão de Britannia | Evento semanal | Legendary | 6 |
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/tubaroes/especies.webp?v=20261227" alt="Os três tubarões ao lado de um barco, cada um com o nome em cima: azul, martelo e de Britannia" width="640" height="510" loading="lazy"><figcaption>As três espécies: azul, martelo e de Britannia.</figcaption></figure>
+
+## Passo a passo
+
+1. Pesque um **mapa de tubarão** com a Driftseeker Pole, de um barco, em água funda.
+2. Leve o barco até o ponto do mapa e lance a Driftseeker na água.
+3. Lute de perto: ele salta em quem o fere de longe.
+4. Dê o golpe final com o **arpão** para ter chance do troféu, ou use a **rede** quando ele estiver com até um quarto da vida.
 
 ## Mapa de tubarão
 
@@ -47,6 +67,14 @@ uma Spear comum contra o resto.
 - Cada tubarão deixa o seu couro e um bife cru, e pode deixar uma tinta de roupa na cor da espécie: **5%** (azul), **10%** (martelo) ou **25%** (Britannia).
 - Quando o golpe final é do arpão, o corpo pode trazer a escritura do **troféu de cabeça**: **20%** no azul, **30%** no martelo e sempre no de Britannia. O troféu vai na parede da casa, virado para o sul ou para o leste, com o nome de quem matou e a data.
 
+<ul class="dob-items">
+<li><img src="/assets/wiki/tubaroes/item-azul.webp" alt="" width="78" height="84" loading="lazy"><strong>Troféu do tubarão-azul</strong><span>20% com o arpão</span></li>
+<li><img src="/assets/wiki/tubaroes/item-martelo.webp" alt="" width="92" height="84" loading="lazy"><strong>Troféu do tubarão-martelo</strong><span>30% com o arpão</span></li>
+<li><img src="/assets/wiki/tubaroes/item-britannia.webp" alt="" width="78" height="84" loading="lazy"><strong>Troféu do tubarão de Britannia</strong><span>Sempre, com o arpão</span></li>
+</ul>
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/tubaroes/trofeus.webp?v=20261227" alt="Paredes de uma casa com os seis troféus de cabeça de tubarão, virados para o sul e para o leste" width="530" height="282" loading="lazy"><figcaption>Os troféus nas paredes sul e leste.</figcaption></figure>
+
 ## Armadura de couro de tubarão
 
 Com **101.0** de Tailoring, o couro de tubarão faz as seis peças da armadura de
@@ -64,6 +92,8 @@ A redução vale só no PvM e aparece na peça e no Hunter's Compendium, em
 Resistência a Dano Mágico, como "+N% Armadura".
 
 ## Capturar vivo e tanque
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/tubaroes/tanque.webp?v=20261227" alt="Tubarão-martelo nadando no tanque de pedra de uma casa" width="640" height="360" loading="lazy"><figcaption>Um tubarão-martelo no tanque.</figcaption></figure>
 
 - A **rede de tubarão** é vendida pelo Fisherman por **5.000** gc. Com **101.0** de Fishing efetivo e o tubarão com até um quarto da vida, a até **6 tiles**, lance a rede: **50%** (azul), **40%** (martelo) ou **30%** (Britannia) de capturá-lo vivo. A rede se gasta a cada tentativa, e se falhar o tubarão volta com metade da vida.
 - No tubarão do mapa, só quem usou o mapa e a party dele tentam, uma vez; no do evento, cada um tenta uma vez.

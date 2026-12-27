@@ -66,6 +66,8 @@ sumir não é anunciada.
 
 ## Nochyer, the Darkness Beneath
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/nochyer.webp?v=20261227" alt="Nochyer, um dragão negro, diante de três jogadores montados" width="640" height="360" loading="lazy"><figcaption>Nochyer.</figcaption></figure>
+
 Nochyer pode surgir a nordeste de Yew após longos intervalos. A Black Moon
 marca uma área antes de atingir, e o encontro guarda uma interação que pode ser
 descoberta pelos jogadores. Nochyer é sempre ao menos Legendary.
@@ -75,6 +77,8 @@ of Expertise, um Scroll of Knowledge, um roll adicional do Loot Pack e um livro
 colecionável de lore com 10% de chance.
 
 ## Odran, o Veredito Rubro
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/odran.webp?v=20261227" alt="Odran, de manto vermelho, sobre um círculo de runas roxas com três jogadores em volta" width="640" height="360" loading="lazy"><figcaption>Odran.</figcaption></figure>
 
 Odran pode surgir nos corredores profundos de Wrong com Seris e quatro
 testemunhas demoníacas. O chão fica marcado por um segundo antes de Sentence of
@@ -86,6 +90,8 @@ selvagens por 60 segundos, e pode conceder The Condemned Heart, recompensas PvM
 extras, seu livro de lore e a foice The Ruby Judgment.
 
 ## Modry, the Plaguebearer
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/modry.webp?v=20261227" alt="Modry, um dragão verde e negro, cercado por três jogadores montados" width="640" height="360" loading="lazy"><figcaption>Modry.</figcaption></figure>
 
 Modry surge em um ponto fixo de Felucca, em intervalos de **24 a 48 horas**. Sua
 Pestilence pode contaminar jogadores, pets e summons; somente uma **Cure Potion**
@@ -103,6 +109,8 @@ colecionável tem 10% de chance e usa o idioma selecionado em `.options`.
 
 ## Seraphel
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/seraphel.webp?v=20261227" alt="Seraphel, azul e de asas longas, diante de três aventureiros" width="640" height="360" loading="lazy"><figcaption>Seraphel.</figcaption></figure>
+
 Seraphel aparece em um ponto fixo de Felucca a cada **24 a 48 horas**. É um mage
 Elite de nome vermelho, anunciado em `[rareevents`. Seus golpes têm 25% de chance de invocar uma hollow fairy de 1 HP, que
 só conjura Paralyze, não concede XP nem loot e desaparece junto com Seraphel.
@@ -115,6 +123,8 @@ Invulnerability aparecem como **Dawnward of the Hollow Choir**. O livro
 colecionável começa sem conteúdo de lore até ser descoberto.
 
 ## Vhorrak, the Bloodhorn
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/vhorrak.webp?v=20261227" alt="Vhorrak, um minotauro vermelho, diante de três jogadores em um pátio manchado de sangue" width="640" height="360" loading="lazy"><figcaption>Vhorrak.</figcaption></figure>
 
 **Vhorrak, the Bloodhorn**, um senhor de guerra minotauro, surge numa ilha de
 fogo além de Hythloth após longos intervalos. Ele bebe o sangue que derrama
@@ -138,6 +148,8 @@ Lightfallen**), Odran (**the Unsentenced**), Vhorrak (**the Hornbreaker**) e
 Hedge (**the Hedgebane**).
 
 ## Medusa no 1.0.0
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/medusa.webp?v=20261227" alt="Medusa e as irmãs Stheno e Euryale diante de três aventureiros na praia" width="640" height="360" loading="lazy"><figcaption>Medusa e as irmãs, Stheno e Euryale.</figcaption></figure>
 
 Em algum lugar de Felucca, um altar aceita 1 coração de cada um dos **6**
 chefes raros. Quem oferece abre a passagem para a ilha da **Medusa** e suas
@@ -186,6 +198,8 @@ os **12**, **the Hartbane**. Consulte [Achievements](achievements.md).
 
 ## The Man in the Hedge
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/hedge.webp?v=20261227" alt="The Man in the Hedge, todo verde, cercado por três aventureiros" width="640" height="360" loading="lazy"><figcaption>The Man in the Hedge.</figcaption></figure>
+
 No Hedge Maze, dez sombras espalhadas guardam o encontro. Derrote-as para
 revelar o homem verdadeiro montado no centro. As sombras resistem a armas;
 pets e summons não funcionam contra elas, e **Dispel** expõe sua fraqueza por
@@ -203,6 +217,8 @@ servidor e no Discord, com o nome do vencedor, **5** minutos depois.
 
 ## Death Rider no 2.6.0
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/death-rider.webp?v=20261227" alt="Seris montada, com os mortos em volta, diante de três aventureiros dentro da cripta" width="640" height="360" loading="lazy"><figcaption>Seris e os mortos, na cripta.</figcaption></figure>
+
 De tempos em tempos, em Felucca, os mortos se erguem em **três** ondas e a
 necromante **Seris** os lidera, com a foice de Odran nas mãos (o evento volta
 a cada **72** a **120** horas). Cuidado quando ela apontar para você como
@@ -217,30 +233,13 @@ bloqueando.
 
 ## Garra Vermelha no 3.3.0
 
-De tempos em tempos, numa planície de Felucca, os cavaleiros da **Ordem da
-Garra Vermelha** chegam em **três** ondas. Depois vem **Sir Kaelen Vasthorne**,
-o último da ordem, montado no seu **Windrunner**. Todo golpe especial da ordem
-avisa um instante antes, com marcas vermelhas no que vai acertar.
-
-- **Escudeiros** lado a lado aguentam metade do dano pela frente: ataque por trás ou separe a dupla.
-- O **estandarte** fincado cura e fortalece quem está perto dele até ser derrubado.
-- Os **besteiros** prendem quem fica longe.
-- Quando Sir Kaelen baixar a lança, saia da linha: a **investida** acerta todos no caminho e prende por um instante, sem derrubar ninguém do cavalo.
-- Atacar Sir Kaelen de onde ele não alcança faz ele **saltar** até você.
-
-Quem o derrotar vê o Windrunner ficar onde ele caiu e pode tentar domá-lo com
-**100** de Animal Taming; nos primeiros **2 minutos**, só quem lutou contra
-Sir Kaelen. É o único jeito de ter um Windrunner. Quem domar ganha a conquista
-**Cavaleiro da Garra Vermelha** e o título **the Windrunner**.
-
-Sir Kaelen deixa um **Scroll of Knowledge** garantido e **5** fragmentos de
-familiar para cada um que o feriu. Neste evento a morte é real.
-
-Desde o 3.4.0, o estandarte pode ser atacado pela barra de vida, pelas macros e
-com duplo clique. O Windrunner surge protegido: por **15 segundos** nada o fere, e
-por **1 minuto** as criaturas selvagens não o ferem.
+Numa planície de Felucca, a Ordem da Garra Vermelha chega em **três** ondas, e
+depois vem **Sir Kaelen Vasthorne**, montado no seu **Windrunner**. Como lutar,
+como domar o Windrunner e as recompensas estão em [A Garra Vermelha](garra-vermelha.md).
 
 ## Pesadelo
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/pesadelo.webp?v=20261227" alt="O Engine of Nightmares sobre a praça em chamas, com um crânio em cada canto" width="640" height="360" loading="lazy"><figcaption>O Engine of Nightmares sobre a praça em chamas.</figcaption></figure>
 
 De tempos em tempos, **quatro crânios de cristal** despertam nos cantos de
 uma praça de pedra cortada por rios de fogo, com o centro em chamas: pisar na

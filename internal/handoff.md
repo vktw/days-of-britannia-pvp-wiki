@@ -133,6 +133,9 @@ descrições dos vídeos.
 - [ ] **Rotina diária:** conferir a primeira publicação automática depois do 3.4.0.
 - [ ] **Páginas com fotos:** levar o modelo de `docs/sistemas/guerra-do-pantano.md`
   (foto, ficha rápida, passos e grade de itens) às outras páginas, com aval do dono.
+  Feitas: Garra Vermelha, Chamado da Podridão, Tubarões e Spawns raros (todos os
+  chefes com foto). Foto de versão antiga não serve: confira se a arte ou a tela
+  mudou desde que ela foi tirada.
 - [ ] **ServUO:** atualizar o texto para a versão atual e publicar, com aval.
 
 Ao concluir ou descobrir algo que o próximo agente precisaria perguntar,

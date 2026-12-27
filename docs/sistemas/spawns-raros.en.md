@@ -66,6 +66,8 @@ Discord; a mount about to vanish is not announced.
 
 ## Nochyer, the Darkness Beneath
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/nochyer.webp?v=20261227" alt="Nochyer, a black dragon, facing three mounted players" width="640" height="360" loading="lazy"><figcaption>Nochyer.</figcaption></figure>
+
 Nochyer may emerge northeast of Yew after long intervals. Black Moon marks an
 area before striking, and the encounter holds an interaction for players to
 discover. Nochyer is always at least Legendary.
@@ -75,6 +77,8 @@ of Expertise, one Scroll of Knowledge, an additional Loot Pack roll, and a lore
 book with a 10% drop chance.
 
 ## Odran, the Red Verdict
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/odran.webp?v=20261227" alt="Odran, in a red robe, over a circle of purple runes with three players around" width="640" height="360" loading="lazy"><figcaption>Odran.</figcaption></figure>
 
 Odran may emerge in Wrong's deepest corridors with Seris and four daemonic
 witnesses. The ground is marked for one second before Sentence of Silence;
@@ -86,6 +90,8 @@ Defeating him releases a tamable Ruby Mustang protected from wild creatures for
 and The Ruby Judgment scythe.
 
 ## Modry, the Plaguebearer
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/modry.webp?v=20261227" alt="Modry, a green and black dragon, surrounded by three mounted players" width="640" height="360" loading="lazy"><figcaption>Modry.</figcaption></figure>
 
 Modry appears at a fixed Felucca location every **24–48 hours**. Pestilence can
 contaminate players, pets, and summons; only a **Cure Potion** removes the
@@ -102,6 +108,8 @@ Vanquishing Cutlasses appear as **Pestilent Edge**. The collectible book has a
 
 ## Seraphel
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/seraphel.webp?v=20261227" alt="Seraphel, blue and long-winged, before three adventurers" width="640" height="360" loading="lazy"><figcaption>Seraphel.</figcaption></figure>
+
 Seraphel appears at a fixed Felucca location every **24–48 hours**. This red-named
 Elite mage is listed in `[rareevents`. Its hits
 have a 25% chance to summon a 1-HP hollow fairy that only casts Paralyze, grants
@@ -115,6 +123,8 @@ appear as **Dawnward of the Hollow Choir**. The collectible book starts without
 lore text until discovered.
 
 ## Vhorrak, the Bloodhorn
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/vhorrak.webp?v=20261227" alt="Vhorrak, a red minotaur, facing three players in a bloodstained yard" width="640" height="360" loading="lazy"><figcaption>Vhorrak.</figcaption></figure>
 
 **Vhorrak, the Bloodhorn**, a minotaur warlord, appears on a fire isle beyond
 Hythloth after long intervals. He drinks spilled blood to heal, marks the
@@ -137,6 +147,8 @@ Modry (**the Plaguebreaker**), Seraphel (**the Lightfallen**), Odran (**the
 Unsentenced**), Vhorrak (**the Hornbreaker**), and Hedge (**the Hedgebane**).
 
 ## Medusa in 1.0.0
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/medusa.webp?v=20261227" alt="Medusa and her sisters Stheno and Euryale before three adventurers on the beach" width="640" height="360" loading="lazy"><figcaption>Medusa and her sisters, Stheno and Euryale.</figcaption></figure>
 
 Somewhere in Felucca, an altar accepts 1 heart from each of the **6** rare
 bosses. Whoever offers opens the way to the isle of **Medusa** and her two
@@ -186,6 +198,8 @@ defeats all **12**, **the Hartbane**. See [Achievements](achievements.md).
 
 ## The Man in the Hedge
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/hedge.webp?v=20261227" alt="The Man in the Hedge, all in green, surrounded by three adventurers" width="640" height="360" loading="lazy"><figcaption>The Man in the Hedge.</figcaption></figure>
+
 In the Hedge Maze, ten scattered shadows guard the encounter. Defeat them to
 reveal the true man mounted at the center. The shadows resist weapons; pets and
 summons do not work against them, and **Dispel** exposes their weakness briefly.
@@ -203,6 +217,8 @@ Discord, with the winner's name, **5** minutes later.
 
 ## Death Rider in 2.6.0
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/death-rider.webp?v=20261227" alt="Seris on her steed, the dead around her, before three adventurers inside the crypt" width="640" height="360" loading="lazy"><figcaption>Seris and the dead, in the crypt.</figcaption></figure>
+
 Now and then, in Felucca, the dead rise in **three** waves and the necromancer
 **Seris** leads them, Odran's scythe in her hands (the event returns every
 **72** to **120** hours). Beware when she names you a false witness: for a few
@@ -216,30 +232,13 @@ outer walls still block.
 
 ## The Red Claw in 3.3.0
 
-Now and then, on a plain of Felucca, the knights of the **Order of the Red
-Claw** ride in **three** waves. Then comes **Sir Kaelen Vasthorne**, the last of
-the order, on his **Windrunner**. Every special blow of the order warns a moment
-before, with red marks on what it will strike.
-
-- **Squires** side by side take half the damage from the front: strike from behind or split the pair.
-- A planted **standard** heals and strengthens those near it until it is struck down.
-- The **crossbowmen** pin whoever stays far.
-- When Sir Kaelen lowers his lance, get off the line: the **charge** strikes everyone in its path and holds them a moment, without dismounting anyone.
-- Strike Sir Kaelen from where he cannot reach you and he **leaps** to you.
-
-Whoever defeats him sees the Windrunner stay where he fell and may try to tame
-it with **100** Animal Taming; for the first **2 minutes**, only those who
-fought Sir Kaelen. It is the only way to own a Windrunner. The tamer earns the
-**Rider of the Red Claw** achievement and the title **the Windrunner**.
-
-Sir Kaelen leaves a guaranteed **Scroll of Knowledge** and **5** familiar
-fragments to everyone who damaged him. In this event death is real.
-
-Since 3.4.0, the standard can be attacked from its health bar, with the macros and
-with a double click. The Windrunner appears protected: for **15 seconds** nothing hurts it, and
-for **1 minute** wild creatures do not.
+On a plain of Felucca, the Order of the Red Claw rides in **three** waves, and
+then comes **Sir Kaelen Vasthorne**, on his **Windrunner**. How to fight, how to
+tame the Windrunner and the rewards are in [The Red Claw](garra-vermelha.md).
 
 ## Nightmare
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/pesadelo.webp?v=20261227" alt="The Engine of Nightmares over the blazing square, a skull at each corner" width="640" height="360" loading="lazy"><figcaption>The Engine of Nightmares over the blazing square.</figcaption></figure>
 
 From time to time, **four crystal skulls** wake at the corners of a stone
 square cut by rivers of fire, its center ablaze: stepping on the nightmare

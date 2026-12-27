@@ -8,11 +8,31 @@ Patch 3.0.0 brought three sharks: the **blue shark**, the **hammerhead** and
 the **Britannian shark**. They only swim and never roam the world: you reach
 them by boat.
 
+<figure class="dob-figure"><img src="/assets/wiki/tubaroes/pesca.webp?v=20261227" alt="Three adventurers on a boat fight a blue shark beside the hull" width="960" height="540"><figcaption>A blue shark beside the boat.</figcaption></figure>
+
+<dl class="dob-facts">
+<div><dt>Where</dt><dd>Only at sea, by boat</dd></div>
+<div><dt>Blue and hammerhead</dt><dd>With a shark map</dd></div>
+<div><dt>Britannian</dt><dd>Weekly event, on the open sea of Felucca</dd></div>
+<div><dt>Best weapon</dt><dd>Shark harpoon, with 25% more damage</dd></div>
+<div><dt>Prizes</dt><dd>Leather, steak, dye, trophy and the live shark</dd></div>
+<div><dt>To capture</dt><dd>101.0 effective Fishing and the net</dd></div>
+</dl>
+
 | Shark | How to find it | Threat | Leather |
 |---|---|---|---|
 | Blue shark | Shark map | Deadly | 3 |
 | Hammerhead | Shark map | Deadly | 3 |
 | Britannian shark | Weekly event | Legendary | 6 |
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/tubaroes/especies.webp?v=20261227" alt="The three sharks beside a boat, each with its name above: blue, hammerhead and Britannian" width="640" height="510" loading="lazy"><figcaption>The three species: blue, hammerhead and Britannian.</figcaption></figure>
+
+## Step by step
+
+1. Fish up a **shark map** with the Driftseeker Pole, from a boat, over deep water.
+2. Sail to the map's spot and cast the Driftseeker into the water.
+3. Fight up close: it leaps at whoever hurts it from afar.
+4. Land the last blow with the **harpoon** for a chance at the trophy, or use the **net** once it is at a quarter of its health or less.
 
 ## Shark map
 
@@ -47,6 +67,14 @@ an ordinary Spear against anything else.
 - Every shark leaves its leather and a raw steak, and may leave a clothing dye in its species' hue: **5%** (blue), **10%** (hammerhead) or **25%** (Britannian).
 - When the harpoon lands the last blow, the corpse may hold the **head trophy** deed: **20%** blue, **30%** hammerhead and always the Britannian. It hangs on a house wall, facing south or east, with the hunter's name and the date.
 
+<ul class="dob-items">
+<li><img src="/assets/wiki/tubaroes/item-azul.webp" alt="" width="78" height="84" loading="lazy"><strong>Blue shark trophy</strong><span>20% with the harpoon</span></li>
+<li><img src="/assets/wiki/tubaroes/item-martelo.webp" alt="" width="92" height="84" loading="lazy"><strong>Hammerhead trophy</strong><span>30% with the harpoon</span></li>
+<li><img src="/assets/wiki/tubaroes/item-britannia.webp" alt="" width="78" height="84" loading="lazy"><strong>Britannian shark trophy</strong><span>Always, with the harpoon</span></li>
+</ul>
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/tubaroes/trofeus.webp?v=20261227" alt="House walls with the six shark head trophies, facing south and east" width="530" height="282" loading="lazy"><figcaption>The trophies on the south and east walls.</figcaption></figure>
+
 ## Shark leather armor
 
 At **101.0** Tailoring, shark leather makes the six leather armor pieces with
@@ -64,6 +92,8 @@ The reduction works in PvM only and shows on the piece and in the Hunter's Compe
 under Magic Damage Resistance, as "+N% Armor".
 
 ## Capturing alive and the tank
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/tubaroes/tanque.webp?v=20261227" alt="Hammerhead shark swimming in the stone tank of a house" width="640" height="360" loading="lazy"><figcaption>A hammerhead in the tank.</figcaption></figure>
 
 - The **shark net** is sold by the Fisherman for **5,000** gold. With **101.0** effective Fishing and the shark at a quarter of its health or less, within **6 tiles**, cast the net: **50%** (blue), **40%** (hammerhead) or **30%** (Britannian) to take it alive. Each try spends the net, and a failure puts the shark back at half health.
 - A map's shark can be netted only by the map's user and their party, once; the event shark once by each person.
