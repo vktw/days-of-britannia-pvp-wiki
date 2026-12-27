@@ -140,6 +140,7 @@ plugins:
             Nujelm Safe Haven: Nujelm Safe Haven
             Spawns raros: Rare spawns
             Guerra do Pântano: The Swamp War
+            Garra Vermelha: The Red Claw
             Chamado da Podridão: "The Rot's Call"
             Familiares: Familiars
             Ladino de PvM: PvM Rogue
@@ -247,6 +248,7 @@ nav:
           - Pets e montarias: sistemas/pets-montarias.md
           - Spawns raros: sistemas/spawns-raros.md
           - Guerra do Pântano: sistemas/guerra-do-pantano.md
+          - Garra Vermelha: sistemas/garra-vermelha.md
           - Chamado da Podridão: sistemas/chamado-da-podridao.md
           - Baús do Cofre Selado: sistemas/cofre-selado.md
           - Bonsais: sistemas/bonsais.md

@@ -81,7 +81,7 @@ Publicado em 21 de dezembro de 2026. Exige o cliente DoB com **dob-uikit.18**; o
 - Dá para sentar no **Erlking's Antler Throne**. O gorget da armadura fica por baixo da gola dos robes. O cabelo e a barba de NPCs humanos não aparecem mais entre os itens do corpo.
 - Personagem novo: a barra de vida pequena abre no primeiro login, e os primeiros passos indicam o lugar certo do botão de Pluvia Ignea, embaixo, no centro da tela.
 
-Consulte [Garra Vermelha](sistemas/spawns-raros.md), [Tavernas e Big Fish](sistemas/tavernas-big-fish.md), [Tubarões de Britannia](sistemas/tubaroes.md), [Kharag](sistemas/kharag.md), [Recompensas PvM](itens/recompensas-pvm.md) e [Newcomer](primeiros-passos/newcomer.md).
+Consulte [Garra Vermelha](sistemas/garra-vermelha.md), [Tavernas e Big Fish](sistemas/tavernas-big-fish.md), [Tubarões de Britannia](sistemas/tubaroes.md), [Kharag](sistemas/kharag.md), [Recompensas PvM](itens/recompensas-pvm.md) e [Newcomer](primeiros-passos/newcomer.md).
 
 ## 3.2.0 · Familiares de todas as escolas
 

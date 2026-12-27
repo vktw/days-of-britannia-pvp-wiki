@@ -81,7 +81,7 @@ Published on December 21, 2026. Requires the DoB client with **dob-uikit.18**; t
 - You can sit on the **Erlking's Antler Throne**. An armor gorget is drawn under a robe's collar. Human creatures' hair and beard no longer show among their corpse's items.
 - New characters: the small health bar opens at the first login, and the first steps point to the right place of the Pluvia Ignea button, at the bottom center of the screen.
 
-See [the Red Claw](sistemas/spawns-raros.md), [Taverns and Big Fish](sistemas/tavernas-big-fish.md), [Sharks of Britannia](sistemas/tubaroes.md), [Kharag](sistemas/kharag.md), [PvM rewards](itens/recompensas-pvm.md) and [Newcomer](primeiros-passos/newcomer.md).
+See [the Red Claw](sistemas/garra-vermelha.md), [Taverns and Big Fish](sistemas/tavernas-big-fish.md), [Sharks of Britannia](sistemas/tubaroes.md), [Kharag](sistemas/kharag.md), [PvM rewards](itens/recompensas-pvm.md) and [Newcomer](primeiros-passos/newcomer.md).
 
 ## 3.2.0 · Familiars of Every School
 

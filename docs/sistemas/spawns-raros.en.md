@@ -66,6 +66,8 @@ Discord; a mount about to vanish is not announced.
 
 ## Nochyer, the Darkness Beneath
 
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/nochyer.webp?v=20261227" alt="Nochyer, a black dragon, facing three mounted players" width="640" height="360" loading="lazy"><figcaption>Nochyer.</figcaption></figure>
+
 Nochyer may emerge northeast of Yew after long intervals. Black Moon marks an
 area before striking, and the encounter holds an interaction for players to
 discover. Nochyer is always at least Legendary.
@@ -75,6 +77,8 @@ of Expertise, one Scroll of Knowledge, an additional Loot Pack roll, and a lore
 book with a 10% drop chance.
 
 ## Odran, the Red Verdict
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/odran.webp?v=20261227" alt="Odran, in a red robe, over a circle of purple runes with three players around" width="640" height="360" loading="lazy"><figcaption>Odran.</figcaption></figure>
 
 Odran may emerge in Wrong's deepest corridors with Seris and four daemonic
 witnesses. The ground is marked for one second before Sentence of Silence;
@@ -86,6 +90,8 @@ Defeating him releases a tamable Ruby Mustang protected from wild creatures for
 and The Ruby Judgment scythe.
 
 ## Modry, the Plaguebearer
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/modry.webp?v=20261227" alt="Modry, a green and black dragon, surrounded by three mounted players" width="640" height="360" loading="lazy"><figcaption>Modry.</figcaption></figure>
 
 Modry appears at a fixed Felucca location every **24–48 hours**. Pestilence can
 contaminate players, pets, and summons; only a **Cure Potion** removes the
@@ -115,6 +121,8 @@ appear as **Dawnward of the Hollow Choir**. The collectible book starts without
 lore text until discovered.
 
 ## Vhorrak, the Bloodhorn
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/vhorrak.webp?v=20261227" alt="Vhorrak, a red minotaur, facing three players in a bloodstained yard" width="640" height="360" loading="lazy"><figcaption>Vhorrak.</figcaption></figure>
 
 **Vhorrak, the Bloodhorn**, a minotaur warlord, appears on a fire isle beyond
 Hythloth after long intervals. He drinks spilled blood to heal, marks the
@@ -216,28 +224,9 @@ outer walls still block.
 
 ## The Red Claw in 3.3.0
 
-Now and then, on a plain of Felucca, the knights of the **Order of the Red
-Claw** ride in **three** waves. Then comes **Sir Kaelen Vasthorne**, the last of
-the order, on his **Windrunner**. Every special blow of the order warns a moment
-before, with red marks on what it will strike.
-
-- **Squires** side by side take half the damage from the front: strike from behind or split the pair.
-- A planted **standard** heals and strengthens those near it until it is struck down.
-- The **crossbowmen** pin whoever stays far.
-- When Sir Kaelen lowers his lance, get off the line: the **charge** strikes everyone in its path and holds them a moment, without dismounting anyone.
-- Strike Sir Kaelen from where he cannot reach you and he **leaps** to you.
-
-Whoever defeats him sees the Windrunner stay where he fell and may try to tame
-it with **100** Animal Taming; for the first **2 minutes**, only those who
-fought Sir Kaelen. It is the only way to own a Windrunner. The tamer earns the
-**Rider of the Red Claw** achievement and the title **the Windrunner**.
-
-Sir Kaelen leaves a guaranteed **Scroll of Knowledge** and **5** familiar
-fragments to everyone who damaged him. In this event death is real.
-
-Since 3.4.0, the standard can be attacked from its health bar, with the macros and
-with a double click. The Windrunner appears protected: for **15 seconds** nothing hurts it, and
-for **1 minute** wild creatures do not.
+On a plain of Felucca, the Order of the Red Claw rides in **three** waves, and
+then comes **Sir Kaelen Vasthorne**, on his **Windrunner**. How to fight, how to
+tame the Windrunner and the rewards are in [The Red Claw](garra-vermelha.md).
 
 ## Nightmare
 
