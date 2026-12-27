@@ -32,44 +32,44 @@ hide:
 
 <section class="dob-landing-strip" aria-label="Server status">
   <a class="dob-landing-stat" href="https://uoservers.com/server/dob-shard-days-of-britannia" target="_blank" rel="noopener noreferrer" data-dob-player-count data-dob-player-source="https://dobshard.com/api/player-status.php" data-dob-player-state="loading"><strong><i aria-hidden="true"></i><span data-dob-player-value>— online</span></strong><small>Players right now</small></a>
-  <span class="dob-landing-stat"><strong>3.3.0</strong><small>Current version</small></span>
-  <a class="dob-landing-stat" href="patches/"><strong>The Red Claw</strong><small>Latest update</small></a>
+  <span class="dob-landing-stat"><strong>3.4.0</strong><small>Current version</small></span>
+  <a class="dob-landing-stat" href="patches/"><strong>The Swamp War</strong><small>Latest update</small></a>
 </section>
 
 <section class="dob-landing-section dob-patch-highlight" aria-labelledby="dob-landing-patch">
-  <span class="dob-landing-kicker">New in patch 3.3</span>
-  <h2 id="dob-landing-patch" class="dob-landing-section__title">The Red Claw is here</h2>
-  <p class="dob-patch-highlight__lede">Face the knights of the Red Claw, start Big Fish rounds in the taverns, change the look of your clothes and hunt the sharks for new titles.</p>
+  <span class="dob-landing-kicker">New in patch 3.4</span>
+  <h2 id="dob-landing-patch" class="dob-landing-section__title">The Swamp War has begun</h2>
+  <p class="dob-patch-highlight__lede">Every Monday and Thursday, an army holds the swamp north of Trinsic. Join the battle, slay the hydra and change what happens there until the next one.</p>
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
-      <a href="sistemas/spawns-raros/#the-red-claw-in-330">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-33-garra-vermelha.webp?v=20261224" alt="Sir Kaelen in red armor on his Windrunner among the knights of the Red Claw, with the order's standard beside them" width="640" height="360" loading="lazy">
-        <strong>The Red Claw</strong>
-        <p>Three waves of knights and Sir Kaelen, the last of the order. Defeat him and try to tame his Windrunner.</p>
+      <a href="sistemas/guerra-do-pantano/">
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-34-hidra.webp?v=20261227" alt="A knight calls the Ignis rain of fire on the swamp hydra" width="960" height="540" loading="lazy">
+        <strong>The hydra battle</strong>
+        <p>Six commanders, barricades and 90 minutes on the clock. A victory pays 100,000 gold to your bank.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/tavernas-big-fish/">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-33-taverna.webp?v=20261224" alt="The Britain tavern from above, with the Big Fish platters on its tables" width="960" height="540" loading="lazy">
-        <strong>Big Fish in the taverns</strong>
-        <p>Deliver a Big Fish in Britain or Serpent's Hold and give a PvM gold bonus to whoever eats at the tavern.</p>
+      <a href="sistemas/guerra-do-pantano/#the-outpost">
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-34-posto.webp?v=20261227" alt="The outpost from above, with tents around the fire" width="960" height="540" loading="lazy">
+        <strong>The outpost</strong>
+        <p>Donate iron and wood to raise tents, a stable, a bank and the healer who brings you back to the fight.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="itens/recompensas-pvm/#transmog-potion-in-330">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-33-transmog.webp?v=20261224" alt="The blue Transmog Potion flask on a tavern table, beside a character in a red cloak" width="640" height="360" loading="lazy">
-        <strong>Transmog Potion</strong>
-        <p>Give your clothes or helmet the look of another piece and keep their powers. It drops from creatures or comes from Kharag.</p>
+      <a href="sistemas/guerra-do-pantano/#swamp-clothes">
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-34-roupas.webp?v=20261227" alt="Two characters in the scaled swamp clothes" width="960" height="540" loading="lazy">
+        <strong>Swamp clothes</strong>
+        <p>Three Tailoring pieces with a look of their own and stat bonuses. The recipes come with a free swamp.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/tubaroes/#achievements-in-330">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-33-tubarao.webp?v=20261224" alt="A boat with a crew of four and a blue shark swimming by its hull" width="640" height="360" loading="lazy">
-        <strong>Shark achievements</strong>
-        <p>Ten achievements for slaying and netting the three species, with three titles to show above your name.</p>
+      <a href="sistemas/guerra-do-pantano/#swamp-bonsais">
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-34-bonsais.webp?v=20261227" alt="Three swamp bonsais in glass tanks, one with autumn leaves" width="960" height="540" loading="lazy">
+        <strong>Six new bonsais</strong>
+        <p>A sapling blooms each day at the foot of a cypress. The first to cut it takes it.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>

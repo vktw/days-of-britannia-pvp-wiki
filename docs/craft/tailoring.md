@@ -19,6 +19,12 @@ saem em **DoB Cloth**, com os mesmos materiais do robe equivalente:
 
 Aceitam Reinforced Cloth e tinta, e não são blessed.
 
+## Roupas do pântano no 3.4.0
+
+As receitas de **Swamp Belt**, **Reed Mantle** e **Hydra Hide** ficam no menu
+**DoB Cloth** e pedem **101** de Tailoring efetivo e **swamp scale**. Veja como conseguir em
+[A Guerra do Pântano](../sistemas/guerra-do-pantano.md).
+
 ## Leather Armor Kit no 2.2.0
 
 O **Leather Armor Kit** fica em DoB Armor Kits: com Royal Armorer's Charter e

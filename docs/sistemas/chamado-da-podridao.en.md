@@ -43,6 +43,10 @@ unique IP online, by the mean of the last **24** hours, with at least **3** IPs.
 Extra kills count toward the next level, and those inside are told when the
 hour's goal is reached.
 
+Since 3.4.0, the worms rise in packs of **5**, and each hour with fewer than
+**10** kills in the area adds **10** points to the XP, gold and Loot Pack bonus,
+without a limit, until the King falls.
+
 ## The climax
 
 At level **5**, the **Rot King** wakes at the next hour's turn, with a warning to

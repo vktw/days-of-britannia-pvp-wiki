@@ -6,6 +6,42 @@ description: "Official server patch notes, from the current version back through
 
 This page summarizes changes players can notice. Current numbers and full instructions belong on the reference pages.
 
+## 3.4.0 · The Swamp War
+
+Published on December 27, 2026. Requires the DoB client with **dob.21**; the launcher updates on its own.
+
+**The Swamp War**
+
+- Every **Monday** and **Thursday**, starting at an hour drawn from **18:00** to **23:00** (Brasilia time), an army holds the swamp north of Trinsic for **90 minutes**. No sign-up, in a PvP area; `.events` shows the hour.
+- There are **six** posts with a commander, barricades and the hydra on the centre island. During the battle, the army gives **+210%** Mastery XP, **+210%** Loot Pack and **+60%** gold. A victory pays **100,000** gold to whoever did their part, once per IP.
+- The **outpost** grows through **four** levels with donations of plain iron and wood. At the last, a healer brings back those who die in the battle.
+- **Free swamp:** a merchant with three clothing recipes, a bonsai sapling, the Eel Lantern, a tame swamp dragon and an old alligator.
+- **Taken swamp:** the army at the posts, ambushes on the roads, famed commanders and the **Swamp War Chest**.
+- New house decorations and the hydra's guaranteed loot. All of it in [The Swamp War](sistemas/guerra-do-pantano.md).
+
+**PvM and events**
+
+- Common creatures of the wild and the dungeons give more gold and loot the longer they live: **+5%** an hour, up to **+250%**. The bonus shows under the Threat, and the oldest ones glimmer.
+- **Stheno, Euryale, Vharaxis, Skjoldra, the Engine of Nightmares, Seris, Sir Kaelen, Grummoth** and the swamp hydra leave their hearts too.
+- **The Rot's Call:** the worms rise in packs of **five**, and more of them live at once. Each hour with fewer than **10** kills in the area adds **10** points to the XP, gold and Loot Pack bonus, without a limit, until the King falls.
+- The Red Claw's **standard** can be attacked from its health bar, with the macros and with a double click outside war mode.
+- Mounts that appear when Odran, the Man in the Hedge, Seris and Sir Kaelen die are protected: for **15 seconds** nothing hurts them, and for **1 minute** wild creatures do not. Until someone tames them, area spells, fields, Blade Spirits and Energy Vortex do not touch them.
+- Every creature's **Threat** follows its real strength, the Krampus's included.
+
+**Christmas**
+
+- On **December 31**, donations to the tree have no limit, and it also takes logs and boards: **1** point for ordinary wood, **2** for Oak and **3** for Ash.
+- The star's gift reaches your bank from **December 24** to **31** and is bigger: a Christmas pine, **100** Christmas Candy, an Arcana Scroll, a Scroll of Knowledge, **30** fragments of one school and a **100,000** check. The account needs **1,000** points donated, **20** Krampus minions or a raid's reward. One per account and per IP.
+
+**Items, travel and interface**
+
+- The **Treasure Map Book** can grow by a button on its index: from **100** to **250** maps for **350,000** gold, and from **250** to **500** for **650,000** more.
+- **Transmog Potion:** its window lets you choose whether the piece also takes the other's color, and stacked potions can be split.
+- Recall, Sacred Journey, Gate Travel and Mark do not work on the swamp's banks either. There, Teleport, Shadow Jump and Passus Umbrae do not cross the water or a barricade.
+- The tunnel between **Destard** and the Red Claw's isle is a dungeon: Recall, Gate Travel and Mark do not work there, nor do runes already marked. Teleport still does.
+- The **Vault Keeper** forgets a thief from **2** tiles away (**3** before), the chest's name tells its level (Cache, Hoard or Trove), and its window no longer sits behind the top menu.
+- The death window comes in your language, Portuguese or English.
+
 ## 3.3.0 · The Red Claw
 
 Published on December 21, 2026. Requires the DoB client with **dob-uikit.18**; the launcher updates by itself.

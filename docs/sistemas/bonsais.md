@@ -44,6 +44,9 @@ para todo o servidor. Cada bonsai pesa **5 stones**.
 
 <img src="/assets/bonsais-dob.png" alt="Os 16 bonsais por raridade" loading="lazy" width="640">
 
+Desde o 3.4.0, a muda do pântano vira um de **6** bonsais próprios. Veja
+[A Guerra do Pântano](guerra-do-pantano.md).
+
 ## Continue explorando
 
 Consulte [Casas](casas.md) para travas e permissões, e [Spawns raros](spawns-raros.md)

@@ -20,7 +20,7 @@ the key is **not a crime**.
 
 ## Noise and alert
 
-Standing close, peeking, taking a decoy and failing make noise. Step **3** tiles
+Standing close, peeking, taking a decoy and failing make noise. Step **2** tiles
 away and it forgets.
 
 The keeper detects visible players within sight: faster in front and on the

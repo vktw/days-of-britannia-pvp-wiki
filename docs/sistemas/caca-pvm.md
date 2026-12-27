@@ -29,6 +29,10 @@ No 2.5.0, Corpser, Reaper, Whipping Vine, Swamp Tentacle, Bogling, Bog Thing e
 Quagmire passaram ao grupo Fey. No 3.3.0, o Headless One passou ao grupo
 Humanoid.
 
+Desde o 3.4.0, criaturas comuns dos campos e das dungeons dão mais ouro e loot
+quanto mais tempo passam vivas: **+5%** por hora, até **+250%**. O bônus aparece
+abaixo do Threat, e as mais antigas brilham.
+
 ## Criaturas mágicas
 
 Na Caçada Selvagem do Erlking, ele e os cães espectrais pertencem ao grupo de

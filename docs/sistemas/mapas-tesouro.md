@@ -123,6 +123,9 @@ em vermelho nos últimos **3**.
 O livro é de couro marrom, pode ser virado e aceita uma encadernação de livro,
 como o Runebook, o Hunter's Compendium, o Slayer's Codex e a Magnum Opus.
 
+Desde o 3.4.0, um botão no índice aumenta o livro: de **100** para **250** mapas por
+**350.000** de gold, e de **250** para **500** por mais **650.000**.
+
 ## Atualização do livro no 2.11.0
 
 O **Treasure Map Book** conta como **um único item** no container que o guarda, mesmo com até **100** mapas dentro. Ele continua aceitando um mapa com a mochila cheia; o limite de **100** mapas não muda.

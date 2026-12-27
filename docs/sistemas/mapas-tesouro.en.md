@@ -121,6 +121,9 @@ in the last **3**.
 The book is brown leather, can be turned, and takes a book binding, like the
 Runebook, the Hunter's Compendium, the Slayer's Codex and the Magnum Opus.
 
+Since 3.4.0, a button on the index enlarges the book: from **100** to **250** maps for
+**350,000** gold, and from **250** to **500** for **650,000** more.
+
 ## Book update in 2.11.0
 
 The **Treasure Map Book** counts as **one item** in the container that holds it, even with up to **100** maps inside. It still accepts a map when your backpack is full; the **100**-map limit does not change.

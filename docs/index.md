@@ -32,44 +32,44 @@ hide:
 
 <section class="dob-landing-strip" aria-label="Status do servidor">
   <a class="dob-landing-stat" href="https://uoservers.com/server/dob-shard-days-of-britannia" target="_blank" rel="noopener noreferrer" data-dob-player-count data-dob-player-source="https://dobshard.com/api/player-status.php" data-dob-player-state="loading"><strong><i aria-hidden="true"></i><span data-dob-player-value>— online</span></strong><small>Jogadores agora</small></a>
-  <span class="dob-landing-stat"><strong>3.3.0</strong><small>Versão atual</small></span>
-  <a class="dob-landing-stat" href="patches/"><strong>A Garra Vermelha</strong><small>Última atualização</small></a>
+  <span class="dob-landing-stat"><strong>3.4.0</strong><small>Versão atual</small></span>
+  <a class="dob-landing-stat" href="patches/"><strong>A Guerra do Pântano</strong><small>Última atualização</small></a>
 </section>
 
 <section class="dob-landing-section dob-patch-highlight" aria-labelledby="dob-landing-patch">
-  <span class="dob-landing-kicker">Novo no patch 3.3</span>
-  <h2 id="dob-landing-patch" class="dob-landing-section__title">A Garra Vermelha chegou</h2>
-  <p class="dob-patch-highlight__lede">Enfrente os cavaleiros da Garra Vermelha, abra rodadas de Big Fish nas tavernas, mude o visual das suas roupas e cace os tubarões por títulos novos.</p>
+  <span class="dob-landing-kicker">Novo no patch 3.4</span>
+  <h2 id="dob-landing-patch" class="dob-landing-section__title">A Guerra do Pântano começou</h2>
+  <p class="dob-patch-highlight__lede">Toda segunda e quinta, um exército ocupa o pântano ao norte de Trinsic. Junte-se à batalha, derrube a hidra e mude o que acontece ali até a próxima.</p>
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
-      <a href="sistemas/spawns-raros/#garra-vermelha-no-330">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-33-garra-vermelha.webp?v=20261224" alt="Sir Kaelen, de armadura vermelha, montado no Windrunner entre os cavaleiros da Garra Vermelha, com o estandarte da ordem ao lado" width="640" height="360" loading="lazy">
-        <strong>A Garra Vermelha</strong>
-        <p>Três ondas de cavaleiros e Sir Kaelen, o último da ordem. Derrote-o e tente domar o Windrunner dele.</p>
+      <a href="sistemas/guerra-do-pantano/">
+        <img class="dob-patch-highlight__img" src="assets/home/patch-34-hidra.webp?v=20261227" alt="Cavaleiro usa a chuva de fogo de Ignis contra a hidra do pântano" width="960" height="540" loading="lazy">
+        <strong>A batalha da hidra</strong>
+        <p>Seis comandantes, barricadas e 90 minutos no relógio. A vitória paga 100.000 de gold no banco.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/tavernas-big-fish/">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-33-taverna.webp?v=20261224" alt="Taverna de Britain vista de cima, com os pratos de Big Fish nas mesas" width="960" height="540" loading="lazy">
-        <strong>Big Fish nas tavernas</strong>
-        <p>Entregue um Big Fish em Britain ou Serpent's Hold e dê bônus de gold no PvM a quem comer na taverna.</p>
+      <a href="sistemas/guerra-do-pantano/#o-posto-avancado">
+        <img class="dob-patch-highlight__img" src="assets/home/patch-34-posto.webp?v=20261227" alt="Posto avançado visto de cima, com barracas em volta da fogueira" width="960" height="540" loading="lazy">
+        <strong>O posto avançado</strong>
+        <p>Doe ferro e madeira para levantar barracas, estábulo, banco e o curandeiro que traz você de volta à luta.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="itens/recompensas-pvm/#transmog-potion-no-330">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-33-transmog.webp?v=20261224" alt="Frasco azul da Transmog Potion sobre uma mesa da taverna, ao lado de um personagem de capa vermelha" width="640" height="360" loading="lazy">
-        <strong>Transmog Potion</strong>
-        <p>Dê à sua roupa ou ao seu elmo o visual de outra peça, sem perder os poderes. Cai das criaturas ou sai no Kharag.</p>
+      <a href="sistemas/guerra-do-pantano/#roupas-do-pantano">
+        <img class="dob-patch-highlight__img" src="assets/home/patch-34-roupas.webp?v=20261227" alt="Dois personagens com as roupas de escamas do pântano" width="960" height="540" loading="lazy">
+        <strong>Roupas do pântano</strong>
+        <p>Três peças de Tailoring com visual próprio e bônus de atributo. As receitas chegam com o pântano livre.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/tubaroes/#conquistas-no-330">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-33-tubarao.webp?v=20261224" alt="Barco com quatro tripulantes e um tubarão-azul nadando junto ao casco" width="640" height="360" loading="lazy">
-        <strong>Conquistas dos tubarões</strong>
-        <p>Dez conquistas por matar e capturar as três espécies, com três títulos para mostrar acima do nome.</p>
+      <a href="sistemas/guerra-do-pantano/#bonsais-do-pantano">
+        <img class="dob-patch-highlight__img" src="assets/home/patch-34-bonsais.webp?v=20261227" alt="Três dos bonsais do pântano, em aquários de vidro, um deles com folhas de outono" width="960" height="540" loading="lazy">
+        <strong>Seis bonsais novos</strong>
+        <p>Uma muda brota por dia ao pé de um cipreste. Quem cortar primeiro leva.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>

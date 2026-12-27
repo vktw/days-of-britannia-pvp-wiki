@@ -6,7 +6,7 @@ do GitHub, o que o dono já decidiu e o que está pendente.
 
 As regras continuam em [`../AGENTS.md`](../AGENTS.md), e os passos de cada tipo
 de mudança, em [`agent-first-guide.md`](agent-first-guide.md). Atualizado em
-27/12/2026, com o site na versão 3.3.0.
+27/12/2026, com o site na versão 3.4.0.
 
 > Este repositório é público. Não registre aqui acessos, e-mails, endereços de
 > servidor, dados do computador onde o jogo roda nem novidades não anunciadas.
@@ -73,9 +73,11 @@ faz o merge com o CI verde e resume a publicação em uma issue.
 - Se você estiver preparando um patch à mão, publique antes das 00:00 do dia em
   que ele entrar no ar. Depois disso, a rotina pode abrir um PR concorrente.
 - A execução de 22/12/2026 falhou por um arquivo em uso
-  ([issue 70](https://github.com/vktw/days-of-britannia-pvp-wiki/issues/70)). O
-  3.3.0 foi publicado à mão. Antes de fechar a issue, confirme no computador do
-  servidor que a rotina voltou a rodar.
+  ([issue 70](https://github.com/vktw/days-of-britannia-pvp-wiki/issues/70),
+  fechada em 27/12). O 3.3.0 e o 3.4.0 foram publicados à mão. A tarefa voltou a
+  rodar em 27/12, mas sem versão nova: a parte que publica ainda não foi testada.
+- Enquanto houver uma issue "[auto] Reconciliação bloqueada" aberta, a rotina não
+  abre outra. Feche-a depois de resolver.
 
 ## Decisões do dono
 
@@ -115,7 +117,7 @@ A parte técnica está em `hooks/seo.py` e é explicada no guia do repositório.
 |---|---|
 | UO Servers | [Cadastrado](https://uoservers.com/server/dob-shard-days-of-britannia) |
 | Ultima Codex | [Publicado](https://wiki.ultimacodex.com/wiki/Days_of_Britannia) |
-| uo-is-not-dead | Enviado, aguardava o mantenedor na última checagem ([issue 199](https://github.com/felladrin/uo-is-not-dead/issues/199)) |
+| uo-is-not-dead | Na lista ([issue 199](https://github.com/felladrin/uo-is-not-dead/issues/199)) |
 | Fórum ServUO | Texto pronto em [`divulgacao/`](divulgacao/README.md), não publicado |
 | UOGateway | Cadastro não concluído; fale com o dono antes de tentar de novo |
 | Redes | [X](https://x.com/dobshard), [Instagram](https://www.instagram.com/dobshard/), [YouTube](https://www.youtube.com/@DaysOfBritannia) e [Discord](https://discord.gg/e2VDbg2NYw) |
@@ -128,9 +130,10 @@ descrições dos vídeos.
 - [ ] **Temporada de janeiro de 2027:** a última cadastrada termina em
   31/12/2026. Sem uma nova, a home mostra o Natal como encerrado. O dono ainda
   precisa definir nome, datas, mecânicas, chefe e recompensas. Não invente.
-- [ ] **Rotina diária:** confirmar que voltou a rodar e fechar a issue 70.
+- [ ] **Rotina diária:** conferir a primeira publicação automática depois do 3.4.0.
+- [ ] **Páginas com fotos:** levar o modelo de `docs/sistemas/guerra-do-pantano.md`
+  (foto, ficha rápida, passos e grade de itens) às outras páginas, com aval do dono.
 - [ ] **ServUO:** atualizar o texto para a versão atual e publicar, com aval.
-- [ ] **uo-is-not-dead:** acompanhar a issue 199.
 
 Ao concluir ou descobrir algo que o próximo agente precisaria perguntar,
 atualize este guia no mesmo PR.
