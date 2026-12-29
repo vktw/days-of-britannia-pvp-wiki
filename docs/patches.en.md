@@ -31,6 +31,7 @@ Published on December 29, 2026. Requires the DoB client with **dob.22**; the lau
 **Mounts and auctions**
 
 - New mounts in Felucca, unannounced: **Copperwake** every week, **Harborlight** or **Duskspire** every **15** days and **Thunderplum** once a month. They need **90** Animal Taming and do not breed. See [Rare spawns](sistemas/spawns-raros.md).
+- Two secret harts, with no notice and no map mark: **Nightplum Hart** every week and **Stormember Hart** once a month. They need **105** Animal Taming.
 - New weekly auctions in `.auction`: the **Bloodfrost** mount, four **exclusive dyes** in turn, shields of Fortification and Invulnerability and a weapon of Vanquishing. See [Auction](sistemas/leilao.md).
 
 **The Swamp War**

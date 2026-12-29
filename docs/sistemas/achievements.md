@@ -100,6 +100,8 @@ Cada variante de Great Hart raro tem dois achievements próprios de entrega
 | Emberfall Hart | 2.500 XP | 5.000 XP |
 | Crimsonveil Hart | 2.500 XP | 5.000 XP |
 | Starveil Hart | 2.500 XP | 5.000 XP |
+| Nightplum Hart | 2.500 XP | 5.000 XP |
+| Stormember Hart | 2.500 XP | 5.000 XP |
 
 As recompensas são somente XP de Maestria PvM adicional; a caçada não libera
 economia normal de PvM e a doma não concede XP além do achievement.
