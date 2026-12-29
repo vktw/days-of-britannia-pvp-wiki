@@ -6,6 +6,50 @@ description: "Official server patch notes, from the current version back through
 
 This page summarizes changes players can notice. Current numbers and full instructions belong on the reference pages.
 
+## 3.5.0 · The Frozen Tide and the Familiars
+
+Published on December 29, 2026. Requires the DoB client with **dob.22**; the launcher updates on its own.
+
+**Season of the Frozen Tide**
+
+- From **January 1** to **31**, **two** icebergs a day: one between **00:00** and **12:00**, one between **12:00** and **24:00** (Brasília), at a drawn hour told **24 hours** before each window. Use `.iceberg`.
+- The fight has changed: cannons that really fire, geysers in series and a new boss, Captain **Morrow Icetide**. At the end, the ship throws **30** piles of gold on the ice, **1,000** to **5,000** each, and the iceberg sinks **2 minutes** later.
+- The captain's body holds the **Heart of the Frozen Tide**, which stands for any one of the six hearts at the altar of Medusa.
+- The shop has **13** rewards, from **100** to **650** Tidemarks. On **February 1**, the season's podium receives titles, trophies, a colour of its own and, for first place, the **Tidelord's Parrot**. All of it in [Season of the Frozen Tide](sistemas/season-of-frozen-tide.md).
+- Season shops take the currency kept in your bank.
+
+**Monthly rankings**
+
+- From January on, each month is a season in `.rankings`, with a button for the all-time board and trophies for the top three. **Taming**, **Lux and Nox** and **Anti-PKs** are new. See [Monthly rankings](sistemas/rankings.md).
+- **Arena:** the season goes from **15 days** to the month, with both modes together. The first duel of the day against each opponent counts.
+
+**Familiars**
+
+- With active fragments, the familiar casts one of its school's Arcana by itself every **5 minutes**, spending neither your Vis nor your cooldowns. With **10** fragments, the ultimate joins the draw.
+- Each active fragment shows as a crystal around it. See [Familiars](sistemas/familiares.md).
+
+**Mounts and auctions**
+
+- New mounts in Felucca, unannounced: **Copperwake** every week, **Harborlight** or **Duskspire** every **15** days and **Thunderplum** once a month. They need **90** Animal Taming and do not breed. See [Rare spawns](sistemas/spawns-raros.md).
+- New weekly auctions in `.auction`: the **Bloodfrost** mount, four **exclusive dyes** in turn, shields of Fortification and Invulnerability and a weapon of Vanquishing. See [Auction](sistemas/leilao.md).
+
+**The Swamp War**
+
+- A victory has an ending of its own: the army sinks in the mud and the swamp blooms until the next battle.
+- The area's ordinary creatures do not appear during the battle.
+- For the sapling and the glowing fishing spot, the first blow or cast is enough: standing still, you go on by yourself until the **5 minutes** are done. Both have their region marked on the map.
+- The recipes can be learned from **100** Tailoring, and swamp scales drop at a **1%** chance, twice what it was.
+
+**PvM, items and interface**
+
+- **PvM auto attack:** a new choice in the client's Options menu.
+- **Creatures' corpses:** the name shows how many items are still there for you.
+- **Big Fish:** whoever delivers the fish is named in the announcement and earns **1.5** times the bonus, without having to eat.
+- **Armory:** it also stores Arcana Scrolls.
+- The bonus of creatures long unhunted now shows in cyan.
+- **Lost scrolls:** the chapter The Man in the Hedge has arrived, with **6** leaves. Take them to **Maren Wren** in the Nujel'm Safe Haven; the full chapter gives the painting **The Chosen**, once per account, and opens the last leaf.
+- **Fix:** the shark harpoon really takes **500** Bronze ingots and **200** boards, and never fails from **101** Blacksmithy. On the map, the circle of rare beasts covers the whole region.
+
 ## 3.4.0 · The Swamp War
 
 Published on December 27, 2026. Requires the DoB client with **dob.21**; the launcher updates on its own.

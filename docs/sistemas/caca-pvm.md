@@ -31,7 +31,7 @@ Humanoid.
 
 Desde o 3.4.0, criaturas comuns dos campos e das dungeons dão mais ouro e loot
 quanto mais tempo passam vivas: **+5%** por hora, até **+250%**. O bônus aparece
-abaixo do Threat, e as mais antigas brilham.
+abaixo do Threat, em ciano, e as mais antigas brilham.
 
 ## Criaturas mágicas
 
@@ -88,6 +88,23 @@ jogadores, pets ou invocações de jogadores. Se a criatura que você está
 golpeando foge do alcance da sua arma por **3 segundos** e outra está batendo
 em você ao alcance, o personagem passa para essa outra. As magias continuam
 manuais, e fora do war mode nada muda.
+
+## Auto attack no 3.5.0
+
+No menu **Options** do cliente, abaixo dos Health Bar Collectors, há uma opção de
+auto attack em PvM. Com ela ligada e em modo de guerra, você ataca sozinho a
+criatura hostil mais próxima, até **10** tiles. Se o alvo ficar **1 segundo** fora
+do seu alcance, passa para a mais próxima que você alcança. Nunca escolhe um
+jogador nem um pet. Vem ligada para personagem novo no cliente e desligada para
+quem já joga.
+
+## Corpos de criaturas no 3.5.0
+
+O nome do corpo mostra, entre parênteses, quantos itens ainda há ali para você. Um
+monte ou uma bolsa conta como um. A parte de outro jogador não entra enquanto for
+só dele, e **(vazio)** avisa que não sobrou nada.
+
+<figure class="dob-figure"><img src="/assets/wiki/caca/corpos.webp?v=20261229" alt="Três corpos de orc com o número de itens ao lado do nome; depois do saque, um deles mostra vazio" width="1100" height="460" loading="lazy"><figcaption>Antes e depois do saque: o nome diz quantos itens ainda há para você.</figcaption></figure>
 
 ## Dicas
 

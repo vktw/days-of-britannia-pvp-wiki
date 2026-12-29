@@ -6,7 +6,7 @@ do GitHub, o que o dono já decidiu e o que está pendente.
 
 As regras continuam em [`../AGENTS.md`](../AGENTS.md), e os passos de cada tipo
 de mudança, em [`agent-first-guide.md`](agent-first-guide.md). Atualizado em
-27/12/2026, com o site na versão 3.4.0.
+29/12/2026, com o site na versão 3.5.0.
 
 > Este repositório é público. Não registre aqui acessos, e-mails, endereços de
 > servidor, dados do computador onde o jogo roda nem novidades não anunciadas.
@@ -74,7 +74,7 @@ faz o merge com o CI verde e resume a publicação em uma issue.
   que ele entrar no ar. Depois disso, a rotina pode abrir um PR concorrente.
 - A execução de 22/12/2026 falhou por um arquivo em uso
   ([issue 70](https://github.com/vktw/days-of-britannia-pvp-wiki/issues/70),
-  fechada em 27/12). O 3.3.0 e o 3.4.0 foram publicados à mão. A tarefa voltou a
+  fechada em 27/12). O 3.3.0, o 3.4.0 e o 3.5.0 foram publicados à mão. A tarefa voltou a
   rodar em 27/12, mas sem versão nova: a parte que publica ainda não foi testada.
 - Enquanto houver uma issue "[auto] Reconciliação bloqueada" aberta, a rotina não
   abre outra. Feche-a depois de resolver.
@@ -127,14 +127,14 @@ descrições dos vídeos.
 
 ## Pendências
 
-- [ ] **Temporada de janeiro de 2027:** a última cadastrada termina em
-  31/12/2026. Sem uma nova, a home mostra o Natal como encerrado. O dono ainda
-  precisa definir nome, datas, mecânicas, chefe e recompensas. Não invente.
-- [ ] **Rotina diária:** conferir a primeira publicação automática depois do 3.4.0.
+- [ ] **Temporada de fevereiro de 2027:** a última cadastrada (Maré Gelada) termina
+  em 31/01/2027. Sem uma nova, a home a mostra como encerrada. Não invente.
+- [ ] **Rotina diária:** conferir a primeira publicação automática depois do 3.5.0.
 - [ ] **Páginas com fotos:** levar o modelo de `docs/sistemas/guerra-do-pantano.md`
   (foto, ficha rápida, passos e grade de itens) às outras páginas, com aval do dono.
-  Feitas: Garra Vermelha, Chamado da Podridão, Tubarões e Spawns raros (todos os
-  chefes com foto). Foto de versão antiga não serve: confira se a arte ou a tela
+  Feitas: Garra Vermelha, Chamado da Podridão, Tubarões, Season of the Frozen Tide,
+  Rankings e Spawns raros (todos os chefes com foto). Falta uma foto do capitão
+  Morrow Icetide vivo, no iceberg. Foto de versão antiga não serve: confira se a arte ou a tela
   mudou desde que ela foi tirada.
 - [ ] **ServUO:** atualizar o texto para a versão atual e publicar, com aval.
 

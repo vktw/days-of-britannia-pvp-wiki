@@ -82,10 +82,17 @@ Lists all your followers (pets, summons, and hirelings), where each one is and h
 
 ## `.rankings`
 
-Opens a menu with Top 10 tabs for **murder count**, **Gold**, lifetime **PvM
-Mastery** XP, and, since 2.2.0, **PVP** (lifetime arena duel total). Connected characters, including staff, can browse it, but staff
-and excluded accounts do not appear in the results. When eligible, your own
-position is highlighted. Records update after a successful world save.
+Opens the rankings. From January 2027 on, each tab shows the month and has a button
+for the all-time board: Event, PvM XP, Arena, Lux and Nox, Taming, Achievements,
+Gold, Manhunters, Most Wanted, Murders and Anti-PKs. Connected characters,
+including staff, can browse the menu, but staff and excluded accounts do not
+appear in the results. Your own position is highlighted too. See [Monthly
+rankings](sistemas/rankings.md).
+
+## `.iceberg`
+
+During the [Season of the Frozen Tide](sistemas/season-of-frozen-tide.md), in
+January, shows the iceberg standing and the next hours.
 
 ## `.auction`
 

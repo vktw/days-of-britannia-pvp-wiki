@@ -31,7 +31,7 @@ group.
 
 Since 3.4.0, common creatures of the wild and the dungeons give more gold and
 loot the longer they live: **+5%** an hour, up to **+250%**. The bonus shows under
-the Threat, and the oldest ones glimmer.
+the Threat, in cyan, and the oldest ones glimmer.
 
 ## Magical creatures
 
@@ -86,6 +86,23 @@ Only wild creatures that attacked you first: never players, pets or players'
 summons. If the creature you are hitting runs out of your weapon's reach for
 **3 seconds** while another one is hitting you within reach, your character
 turns to that one. Spells stay manual, and outside war mode nothing changes.
+
+## Auto attack in 3.5.0
+
+In the client's **Options** menu, below the Health Bar Collectors, there is a PvM
+auto attack choice. With it on, in war mode, you attack the nearest hostile
+creature by yourself, up to **10** tiles away. If the target stays out of your
+reach for **1 second**, the nearest one you can reach takes its place. It never
+picks a player or a pet. It starts on for a character new to the client and off
+for those who already play.
+
+## Creatures' corpses in 3.5.0
+
+The corpse's name shows, in brackets, how many items are still there for you. A
+stack or a bag counts as one. Another player's share is left out while it is
+theirs alone, and **(empty)** means there is nothing left.
+
+<figure class="dob-figure"><img src="/assets/wiki/caca/corpos.webp?v=20261229" alt="Three orc corpses with the number of items left beside each name; after looting, one shows empty in Portuguese" width="1100" height="460" loading="lazy"><figcaption>Before and after looting: each name tells how many items are left for you.</figcaption></figure>
 
 ## Tips
 

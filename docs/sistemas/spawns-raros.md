@@ -64,6 +64,25 @@ novo anúncio. No 0.53.0, o anúncio diário passa a sair em horário **sorteado
 e toda doma selvagem é anunciada no jogo e no Discord; montaria prestes a
 sumir não é anunciada.
 
+## Copperwake, Harborlight, Duskspire e Thunderplum no 3.5.0
+
+Quatro cores de montaria aparecem **sem aviso** em um ponto selvagem de Felucca,
+num dia sorteado, entre **12:00** e **23:00** (Brasília). Só a doma é anunciada a
+todos.
+
+<figure class="dob-figure"><img src="/assets/wiki/montarias/raras-35.webp?v=20261229" alt="Lhamas e cavalos nas quatro cores: Copperwake e Harborlight em cima, Duskspire e Thunderplum embaixo" width="1288" height="308" loading="lazy"><figcaption>Copperwake e Harborlight em cima; Duskspire e Thunderplum embaixo.</figcaption></figure>
+
+| Montaria | Quando | Cor |
+|---|---|---|
+| Copperwake | Uma vez por semana | Cobre e azinhavre |
+| Harborlight e Duskspire | Uma das duas a cada **15** dias, em rodízio | Do azul do mar ao laranja do farol; do roxo do anoitecer ao azul claro |
+| Thunderplum | Uma vez por mês | Do roxo da tempestade ao pêssego claro |
+
+Pode ser uma lhama, um de quatro cavalos ou um de três ostards. Pede **90** de
+Animal Taming, ocupa **1** slot, não procria e fica com a cor e o nome para
+sempre. Se ninguém a domar, ela continua lá. A primeira doma de cada cor dá uma
+conquista com **2.500** de XP de Maestria. As montarias Rare Britannia não mudam.
+
 ## Nochyer, the Darkness Beneath
 
 <figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/nochyer.webp?v=20261227" alt="Nochyer, um dragão negro, diante de três jogadores montados" width="640" height="360" loading="lazy"><figcaption>Nochyer.</figcaption></figure>
@@ -313,6 +332,9 @@ Britannia](whispers-britannia.md).
 | Great Harts raros | 48–72 horas por variante | Doze ciclos independentes; até 2 exemplares selvagens por vez, sem repetir cor. |
 | The Man in the Hedge | 24–48 horas após a morte | Um intervalo aleatório é escolhido depois da morte do boss final. |
 | Pesadelo | 72–120 horas | Praça de pedra além da caverna; intervalo aleatório entre aparições. |
+| Copperwake | 1 vez por semana | Dia sorteado, sem aviso; se ninguém a domar, continua no mundo. |
+| Harborlight ou Duskspire | 1 a cada 15 dias | As duas se revezam, com as regras da Copperwake. |
+| Thunderplum | 1 vez por mês | Enquanto uma estiver solta, não nasce outra. |
 | Rare Britannia | Sempre uma disponível | O mundo mantém uma montaria selvagem ativa. Ao liberar a vaga, a reposição começa assim que houver um local válido. |
 
 Os ciclos em horas não são contagens reiniciadas a cada abate. Um ciclo pode

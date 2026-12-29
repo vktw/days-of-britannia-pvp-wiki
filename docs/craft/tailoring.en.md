@@ -23,7 +23,8 @@ They take Reinforced Cloth and dye, and are not blessed.
 ## Swamp clothes in 3.4.0
 
 The recipes for the **Swamp Belt**, **Reed Mantle** and **Hydra Hide** are in the
-**DoB Cloth** menu and take **101** effective Tailoring and **swamp scales**. See how to get them in
+**DoB Cloth** menu. Since 3.5.0, they can be learned from **100** Tailoring; making them
+takes **101** effective and **swamp scales**. See how to get them in
 [The Swamp War](../sistemas/guerra-do-pantano.md).
 
 ## Leather Armor Kit in 2.2.0

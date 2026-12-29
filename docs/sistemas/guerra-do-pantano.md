@@ -38,12 +38,21 @@ Se ela sobreviver, ele fica tomado.
 - **A força do exército acompanha** quantos jogadores estão lutando.
 - **Três defesas:** o general usa uma por batalha, e no fim o jogo conta qual foi.
 - **Bandos de ratmen e lizardmen** também atacam.
+- **As criaturas comuns da área** saem quando a batalha começa e voltam 2 minutos depois do fim.
 - **Teleport, Shadow Jump e Passus Umbrae** não atravessam a água nem uma barricada.
 
 <div class="dob-gallery">
 <figure class="dob-figure"><img src="/assets/wiki/pantano/barricada.webp?v=20261227" alt="Jogador ataca uma barricada de estacas na ponte, com a vida dela escrita em cima" width="580" height="420" loading="lazy"><figcaption>Barricada em uma das pontes.</figcaption></figure>
 <figure class="dob-figure"><img src="/assets/wiki/pantano/bandos.webp?v=20261227" alt="Bando de ratmen e lizardmen cerca um jogador na entrada da ponte" width="880" height="500" loading="lazy"><figcaption>Bandos de ratmen e lizardmen.</figcaption></figure>
 </div>
+
+### O fim da batalha
+
+Na vitória, a hidra cai, o exército afunda na lama e o pântano floresce até a
+próxima batalha. Fogos na ilha e no posto trazem o nome de quem deu o golpe final,
+de quem causou mais dano e de quem mais curou.
+
+<figure class="dob-figure"><img src="/assets/wiki/pantano/flores.webp?v=20261229" alt="O pântano florido depois da vitória, com fogos sobre o corpo da hidra" width="868" height="488" loading="lazy"><figcaption>O pântano depois de uma vitória.</figcaption></figure>
 
 ## Recompensas da batalha
 
@@ -97,10 +106,17 @@ O que aparece depois de uma vitória, até a próxima batalha:
 | O quê | Quando | Como conseguir |
 |---|---|---|
 | Mercadora | A cada vitória | No posto. Nas primeiras 24 horas, só compra quem lutou |
-| Muda do pântano | 1 por dia | Golpeie com um machado por 5 minutos, sem parar, antes dos rivais |
-| Lanterna de Enguia | Dia sim, dia não | Pesque com a Driftseeker Pole no ponto que brilha, por 5 minutos, antes dos rivais |
+| Muda do pântano | 1 por dia | 5 minutos de machado, antes dos rivais |
+| Lanterna de Enguia | Dia sim, dia não | 5 minutos com a Driftseeker Pole no ponto que brilha, antes dos rivais |
 | Swamp dragon manso | 1 por vitória | 93,9 de Animal Taming |
 | Jacaré velho | 1 por vitória | Mate-o: sempre deixa a tinta Swamp Aurora e um troféu com o seu nome |
+
+Na muda e na pesca, basta o **primeiro** golpe ou lance. Parado no lugar, você
+continua sozinho até completar os **5 minutos**. Andar, levar dano, lançar magia,
+lutar, se esconder ou trocar de arma interrompe: recomece em até **15 segundos**
+para não perder o trabalho. O World Map marca a região aproximada das duas.
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/pantano/mapa-muda.webp?v=20261229" alt="World Map com um alfinete azul de peixe e um verde de bonsai no pântano" width="692" height="480" loading="lazy"><figcaption>O ponto de pesca e a muda no World Map.</figcaption></figure>
 
 ### Roupas do pântano
 
@@ -115,8 +131,9 @@ A mercadora vende cada receita por **500.000** de gold e a tinta oliva da lama p
 | Reed Mantle | +5 de Inteligência e chance de barrar o veneno das criaturas |
 | Hydra Hide | +5 de Força e +5 de Destreza, sem espaço de Maestria |
 
-Para fazer, use o menu **DoB Cloth** com **101** de Tailoring efetivo. As três levam
-**swamp scale**, que pode cair de qualquer criatura do pântano.
+Dá para aprender com **100** de Tailoring. Para fazer, use o menu **DoB Cloth** com
+**101** efetivo. As três levam **swamp scale**, que tem **1%** de chance de cair de
+qualquer criatura do pântano.
 
 ### Bonsais do pântano
 
@@ -159,5 +176,5 @@ O que muda depois de uma derrota, até a próxima batalha:
 Veja também [Chamado da Podridão](chamado-da-podridao.md), [Spawns raros](spawns-raros.md),
 [Maestria PvM](pvm-mastery.md) e [Tailoring](../craft/tailoring.md).
 
-!!! success "Status: 3.4.0"
+!!! success "Status: 3.5.0"
     Batalha às segundas e quintas, no pântano ao norte de Trinsic.

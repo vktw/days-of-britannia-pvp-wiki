@@ -81,19 +81,13 @@ devolução segue as regras do corpo e da montaria descritas acima.
 
 - Vitória: 3 pontos.
 - Empate: 1 ponto.
-- A primeira luta pontuável contra determinado IP conta na temporada.
-- Lutas entre o mesmo IP não pontuam.
-- A temporada dura 15 dias.
-- System Loot e Personal Loot usam rankings separados.
-- No 2.2.0, o `.rankings` ganhou a aba **PVP**: soma os pontos dos duelos para
-  sempre, System Loot e Personal Loot juntos (**3** por vitória, **1** por
-  empate), com vitórias, empates e derrotas, e não zera com a temporada. A
-  temporada e os troféus continuam iguais, e os pontos atuais já contam.
-- O ranking do PvP Trainer considera o menor tempo de vitória e permanece em sua
-  própria tabela.
-- Ao final da season, campeões únicos do PvP Trainer, System Loot e Personal
-  Loot recebem no banco um **Days of Britannia Arena Trophy**. Empates restantes
-  não geram campeão.
+- A partir de janeiro de 2027, a temporada é o mês. Vale ponto o primeiro duelo do dia contra cada adversário, em qualquer modo.
+- Contas que já usaram o mesmo endereço não pontuam entre si.
+- System Loot e Personal Loot contam juntos em um só ranking.
+- O `.rankings` mostra a Arena do mês e a global, que soma os seus duelos para sempre e não zera.
+- O ranking do PvP Trainer considera o menor tempo de vitória, fica na janela da Arena e recomeça a cada mês.
+- No fim do mês, os três primeiros da Arena recebem um troféu no banco. Veja [Rankings do mês](sistemas/rankings.md).
+- A última temporada de 15 dias termina até 1 de janeiro e ainda entrega os seus troféus.
 
 ## PvP Trainer
 

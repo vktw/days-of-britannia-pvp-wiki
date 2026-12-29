@@ -60,7 +60,8 @@ dives and comes back at full health.
 
 The **shark harpoon** is a Spear made at **101.0** Blacksmithy from **500**
 bronze ingots and **200** boards. It deals **25%** more damage to sharks and is
-an ordinary Spear against anything else.
+an ordinary Spear against anything else. Since 3.5.0 the recipe really takes
+Bronze and, from **101.0**, never fails.
 
 ## Loot
 

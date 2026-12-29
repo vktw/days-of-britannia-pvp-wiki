@@ -38,12 +38,21 @@ survives, it stays taken.
 - **The army's strength follows** how many players are fighting.
 - **Three defences:** the general uses one in each battle, and at the end the game tells which one it was.
 - **Bands of ratmen and lizardmen** attack too.
+- **The area's ordinary creatures** leave as the battle begins and come back 2 minutes after it ends.
 - **Teleport, Shadow Jump and Passus Umbrae** do not cross the water or a barricade.
 
 <div class="dob-gallery">
 <figure class="dob-figure"><img src="/assets/wiki/pantano/barricada.webp?v=20261227" alt="A player strikes a barricade of stakes on the bridge, its hits written above it" width="580" height="420" loading="lazy"><figcaption>A barricade on one of the bridges.</figcaption></figure>
 <figure class="dob-figure"><img src="/assets/wiki/pantano/bandos.webp?v=20261227" alt="A band of ratmen and lizardmen surrounds a player at the bridge" width="880" height="500" loading="lazy"><figcaption>Bands of ratmen and lizardmen.</figcaption></figure>
 </div>
+
+### The end of the battle
+
+On a victory, the hydra falls, her army sinks in the mud and the swamp blooms
+until the next battle. Fireworks on the island and at the outpost carry the names
+of who struck the last blow, did the most damage and healed the most.
+
+<figure class="dob-figure"><img src="/assets/wiki/pantano/flores.webp?v=20261229" alt="The swamp in bloom after the victory, with fireworks over the hydra's body" width="868" height="488" loading="lazy"><figcaption>The swamp after a victory.</figcaption></figure>
 
 ## Battle rewards
 
@@ -97,10 +106,17 @@ What appears after a victory, until the next battle:
 | What | When | How to get it |
 |---|---|---|
 | Merchant | Each victory | At the outpost. For the first 24 hours, only those who fought may buy |
-| Swamp sapling | 1 a day | Strike it with an axe for 5 minutes, without stopping, ahead of your rivals |
-| Eel Lantern | Every other day | Fish with the Driftseeker Pole at the glowing spot for 5 minutes, ahead of your rivals |
+| Swamp sapling | 1 a day | 5 minutes with an axe, ahead of your rivals |
+| Eel Lantern | Every other day | 5 minutes with the Driftseeker Pole at the glowing spot, ahead of your rivals |
 | Tame swamp dragon | 1 per victory | 93.9 Animal Taming |
 | Old alligator | 1 per victory | Slay it: it always leaves the Swamp Aurora dye and a trophy with your name |
+
+For the sapling and the fishing spot, the **first** blow or cast is enough. Standing
+still, you go on by yourself until the **5 minutes** are done. A step, a wound, a
+spell, a fight, hiding or changing weapons stops you: start again within **15
+seconds** to keep your work. The World Map marks the approximate region of both.
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/pantano/mapa-muda.webp?v=20261229" alt="World Map with a blue fish pin and a green bonsai pin in the swamp" width="692" height="480" loading="lazy"><figcaption>The fishing spot and the sapling on the World Map.</figcaption></figure>
 
 ### Swamp clothes
 
@@ -115,8 +131,9 @@ The merchant sells each recipe for **500,000** gold and the mud-olive dye for
 | Reed Mantle | +5 Intelligence and a chance to stop creatures' poison |
 | Hydra Hide | +5 Strength and +5 Dexterity, with no Mastery slot |
 
-To make them, use the **DoB Cloth** menu with **101** effective Tailoring. All three take
-**swamp scales**, which any creature in the swamp may drop.
+You can learn them from **100** Tailoring. To make them, use the **DoB Cloth** menu at
+**101** effective. All three take **swamp scales**, which have a **1%** chance to drop
+from any creature in the swamp.
 
 ### Swamp bonsais
 
@@ -159,5 +176,5 @@ What changes after a defeat, until the next battle:
 See also [the Rot's Call](chamado-da-podridao.md), [Rare spawns](spawns-raros.md),
 [PvM Mastery](pvm-mastery.md) and [Tailoring](../craft/tailoring.md).
 
-!!! success "Status: 3.4.0"
+!!! success "Status: 3.5.0"
     A battle on Mondays and Thursdays, in the swamp north of Trinsic.

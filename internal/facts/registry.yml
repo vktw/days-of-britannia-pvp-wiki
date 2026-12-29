@@ -1111,12 +1111,12 @@ entries:
     owner: world-maintainer
     review_after: null
   - id: rankings-0420
-    claim: ".rankings exposes Top 10 murder count, Gold, and lifetime PvM Mastery XP tabs to connected characters; staff and excluded accounts are omitted from results, own position is shown when eligible, and records update after a successful world save."
+    claim: ".rankings opens each tab on the month, with a button for the all-time board: Event, PvM XP, Arena, Lux and Nox, Taming, Achievements, Gold, Manhunters, Most Wanted, Murders and Anti-PKs; staff and excluded accounts are omitted from results and own position is shown."
     status: live
     source_status: approved
-    live_version: "0.42.0"
-    verification_date: "2026-09-09"
-    approved_source: "live-server/v0.42.0"
+    live_version: "3.5.0"
+    verification_date: "2026-12-29"
+    approved_source: "live-server/v3.5.0"
     public_reference: "docs/comandos.md"
     canonical_pt: "docs/comandos.md"
     english_counterpart: "docs/comandos.en.md"

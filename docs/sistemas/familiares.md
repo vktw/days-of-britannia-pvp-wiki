@@ -57,6 +57,30 @@ trocar de familiar, comprar níveis, renomear e escolher o modo. No modo
 **próprio** ele protege você e entra na sua luta; no modo **comandado** ele
 obedece às ordens de pet. Trocas e chamados só funcionam fora de combate.
 
+## Arcanas do familiar
+
+Desde o 3.5.0, o familiar com **fragmentos ativos** lança sozinho uma Arcana da
+escola dele: **5 minutos** depois de ser chamado e de novo **5 minutos** depois de
+cada lançamento. Mais fragmentos abrem mais Arcanas para o sorteio:
+
+| Fragmentos ativos | Arcanas possíveis |
+|---|---|
+| 1 a 3 | A 1ª da escola |
+| 4 a 6 | A 1ª ou a 2ª |
+| 7 a 9 | Até a 3ª |
+| 10 | Qualquer uma, com a ultimate incluída |
+
+- **Força:** um quinto do nível do familiar somado aos fragmentos ativos, no mínimo **1**, sem teto. O dano conta como o de um pet.
+- **Custo:** não gasta o seu Vis nem a sua recarga.
+- **Fora de combate:** ele guarda a vez, uma só, e lança assim que lutar contra uma criatura.
+- **Vitae** cura e protege em volta de você, **Concha Vacui** protege o familiar, e **Pactum Sanguinis** tira vida do familiar e dá o Vis para você.
+- Um aviso acima do familiar diz qual Arcana ele lançou.
+
+Cada fragmento ativo aparece como um cristal da cor da escola, em espiral em
+volta do familiar. Quem está por perto também vê.
+
+<figure class="dob-figure"><img src="/assets/wiki/familiares/cristais.webp?v=20261229" alt="Dez cópias do mesmo familiar roxo, com um a dez cristais girando em volta" width="1120" height="642" loading="lazy"><figcaption>De 1 a 10 fragmentos ativos em um Comes Vacui.</figcaption></figure>
+
 ## Níveis
 
 O familiar recebe uma cópia do XP de PvM das suas caçadas quando está perto de

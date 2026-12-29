@@ -60,7 +60,8 @@ ele mergulha e volta com a vida cheia.
 
 O **arpão de tubarão** é uma Spear feita em Blacksmithy com **101.0**, **500**
 bronze ingots e **200** boards. Causa **25%** a mais de dano nos tubarões e é
-uma Spear comum contra o resto.
+uma Spear comum contra o resto. Desde o 3.5.0 a receita usa mesmo Bronze e, com
+**101.0**, nunca falha.
 
 ## Loot
 
