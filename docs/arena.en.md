@@ -76,15 +76,13 @@ the body and mount rules above.
 
 - Victory: 3 points.
 - Draw: 1 point.
-- The first scoring fight against a given IP counts in the season.
-- Fights between the same IP do not score points.
-- The season lasts 15 days.
-- System Loot and Personal Loot use separate rankings.
-- In 2.2.0, `.rankings` gained a **PVP** tab: it adds up duel points for good, System Loot and Personal Loot together (**3** per win, **1** per draw), with wins, draws, and losses, and never resets with the season. The season and its trophies are unchanged, and current points already count.
-- PvP Trainer ranking uses the shortest victory time and remains in its own table.
-- At season end, unique PvP Trainer, System Loot, and Personal Loot champions
-  receive a **Days of Britannia Arena Trophy** in their bank. Remaining ties
-  produce no champion.
+- From January 2027 on, the season is the month. The first duel of the day against each opponent is worth points, in either mode.
+- Accounts that have shared an address do not score against each other.
+- System Loot and Personal Loot count together in one ranking.
+- `.rankings` shows the month's Arena and the all-time board, which adds up your duels for good and never resets.
+- PvP Trainer ranking uses the shortest victory time, stays in the Arena window and starts over each month.
+- At the end of the month, the Arena's top three receive a trophy in the bank. See [Monthly rankings](sistemas/rankings.md).
+- The last 15-day season ends by January 1 and still gives its trophies.
 
 ## PvP Trainer
 

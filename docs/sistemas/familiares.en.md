@@ -57,6 +57,30 @@ familiars, buy levels, rename it and choose its mode. In **own** mode it guards
 you and joins your fight; in **commanded** mode it follows pet orders. Swaps and
 calls work out of combat only.
 
+## The familiar's Arcana
+
+Since 3.5.0, a familiar with **active fragments** casts one of its school's Arcana
+by itself: **5 minutes** after its call and again **5 minutes** after each cast.
+More fragments open more Arcana to the draw:
+
+| Active fragments | Possible Arcana |
+|---|---|
+| 1 to 3 | The school's 1st |
+| 4 to 6 | The 1st or the 2nd |
+| 7 to 9 | Up to the 3rd |
+| 10 | Any of them, the ultimate included |
+
+- **Strength:** one fifth of the familiar's level plus its active fragments, at least **1**, with no cap. The damage counts as a pet's.
+- **Cost:** it spends neither your Vis nor your cooldowns.
+- **Out of combat:** it keeps its turn, one only, and casts as soon as it fights a creature.
+- **Vitae** heals and wards around you, **Concha Vacui** shields the familiar, and **Pactum Sanguinis** takes the familiar's life and gives you the Vis.
+- A notice over the familiar tells which Arcana it cast.
+
+Each active fragment shows as a crystal in the school's colour, in a spiral round
+the familiar. Those nearby see it too.
+
+<figure class="dob-figure"><img src="/assets/wiki/familiares/cristais.webp?v=20261229" alt="Ten copies of the same purple familiar, with one to ten crystals circling it" width="1120" height="642" loading="lazy"><figcaption>From 1 to 10 active fragments on a Comes Vacui.</figcaption></figure>
+
 ## Levels
 
 The familiar takes a copy of your hunts' PvM XP while it is near you and levels

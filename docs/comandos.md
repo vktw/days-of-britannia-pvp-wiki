@@ -82,11 +82,17 @@ Mostra todos os seus seguidores (pets, invocações e mercenários), onde cada u
 
 ## `.rankings`
 
-Abre um menu com as abas de Top 10 de **murder count**, **Gold**, XP vitalícia
-de **Maestria PvM** e, desde o 2.2.0, **PVP** (soma dos duelos da arena para sempre). Personagens conectados, inclusive staff, podem consultar
-o menu, mas contas de staff e contas excluídas não aparecem nos resultados.
-Quando elegível, sua própria posição também é destacada. Os registros são
-atualizados depois de um world save bem-sucedido.
+Abre os rankings. A partir de janeiro de 2027, cada aba mostra o mês e tem um
+botão para o global: Evento, XP PvM, Arena, Lux e Nox, Domesticação, Conquistas,
+Gold, Caçadores, Procurados, Assassinatos e APKs. Personagens conectados,
+inclusive staff, podem consultar o menu, mas contas de staff e contas excluídas
+não aparecem nos resultados. A sua posição também é destacada. Veja [Rankings do
+mês](sistemas/rankings.md).
+
+## `.iceberg`
+
+Durante a [Season of the Frozen Tide](sistemas/season-of-frozen-tide.md), em
+janeiro, mostra o iceberg que está de pé e os próximos horários.
 
 ## `.auction`
 

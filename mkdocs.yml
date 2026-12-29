@@ -17,7 +17,7 @@ theme:
   palette:
     scheme: dob
 extra:
-  dob_version: "3.4.0"
+  dob_version: "3.5.0"
   # Temporadas mensais da home (selo do topo, cartão da temporada e linha do
   # tempo). Ordem cronológica. Datas no fuso de Brasília; a página escolhe a
   # temporada ativa pela data do visitante, então a troca de mês não exige
@@ -89,11 +89,11 @@ extra:
         pt:
           - Os jogadores doam lingotes à árvore de Nujel'm e liberam bônus globais juntos.
           - Com 100 ou mais de Stealing, dá para roubar os três baús do acampamento do Krampus durante o raid.
-          - Amigo secreto de volta no 3.0.0: inscreva-se com o Christmas Keeper até 15/12; o Papai Noel entrega no banco no dia 24.
+          - "Amigo secreto de volta no 3.0.0: inscreva-se com o Christmas Keeper até 15/12; o Papai Noel entrega no banco no dia 24."
         en:
           - Players donate ingots to the Nujel'm tree and unlock global bonuses together.
           - With 100 or more Stealing, you can rob the three chests in Krampus's camp during the raid.
-          - Secret santa is back in 3.0.0: sign up with the Christmas Keeper by Dec 15; Santa delivers to your bank on the 24th.
+          - "Secret santa is back in 3.0.0: sign up with the Christmas Keeper by Dec 15; Santa delivers to your bank on the 24th."
       boss:
         name: Krampus
         pt: No castelo em Dagger Isle. Cerca de 250 minions mortos chamam o raid, no máximo um a cada 12 horas. Vença os bodes para abrir os portões; no salão, os presentes explodem.
@@ -107,6 +107,42 @@ extra:
           swatch: "#17171a"
           pt: Montaria preta (hue 1175), prêmio por 620.000 pontos doados à árvore.
           en: Black mount (hue 1175), awarded for 620,000 points donated to the tree.
+    - id: frozen-tide
+      name: Season of the Frozen Tide
+      subtitle: { pt: Temporada da Maré Gelada, en: The Frozen Tide }
+      start: "2027-01-01"
+      end: "2027-01-31"
+      rewards_until: "2027-02-07"
+      rewards_npc: Shipwreck Master
+      month: { pt: Janeiro, en: January }
+      link: sistemas/season-of-frozen-tide/
+      accent: "#6fc3d6"
+      image: "assets/home/season-frozen-tide.webp?v=20261229"
+      image_position: "70% 50%"
+      clip_webm: ""
+      clip_mp4: ""
+      mechanics:
+        pt:
+          - Dois icebergs por dia, em horários sorteados e avisados 24 horas antes. Use .iceberg para ver os próximos.
+          - Navegue até perto do gelo, vença três ondas de piratas e saia da linha dos canhões.
+          - As Tidemarks que você ganha contam no ranking da temporada, mesmo depois de gastas.
+        en:
+          - Two icebergs a day, at drawn hours told 24 hours before. Use .iceberg to see the next ones.
+          - Sail close to the ice, beat three waves of pirates and stay off the cannons' line.
+          - The Tidemarks you earn count in the season's ranking, even after you spend them.
+      boss:
+        name: Morrow Icetide
+        pt: O capitão puxa com o gancho quem está longe e some na névoa enquanto todos os canhões atiram. Quando ele cai, o navio joga 30 montes de gold no gelo, e o iceberg afunda em 2 minutos.
+        en: The captain's hook drags in whoever stands far away, and he vanishes into the mist while every cannon fires. When he falls, the ship throws 30 piles of gold on the ice, and the iceberg sinks in 2 minutes.
+      rewards:
+        - name: Pigment of the Drowned Snow
+          swatch: "#eef4f8"
+          pt: Tinta branco-neve, por 250 Tidemarks. Uma por conta.
+          en: Snow-white dye, for 250 Tidemarks. One per account.
+        - name: Whitewood Steed
+          swatch: "#dfe6ee"
+          pt: Montaria branca, por 500 Tidemarks. Uma por conta.
+          en: White mount, for 500 Tidemarks. One per account.
 extra_css:
   - stylesheets/extra.css?v=20261227.1
 extra_javascript:
@@ -143,6 +179,7 @@ plugins:
             Garra Vermelha: The Red Claw
             Chamado da Podridão: "The Rot's Call"
             Familiares: Familiars
+            Rankings do mês: Monthly rankings
             Ladino de PvM: PvM Rogue
             Baús do Cofre Selado: Sealed Vault chests
             Tubarões de Britannia: Sharks of Britannia
@@ -242,6 +279,7 @@ nav:
           - Arcanos: sistemas/arcana.md
           - Familiares: sistemas/familiares.md
           - Ladino de PvM: sistemas/ladino.md
+          - Rankings do mês: sistemas/rankings.md
           - Recompensas PvM: itens/recompensas-pvm.md
           - Tomes of Expertise: sistemas/tomes-expertise.md
       - Mundo e eventos:

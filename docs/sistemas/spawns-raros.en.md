@@ -64,6 +64,25 @@ vanishing triggers a new announcement. In 0.53.0, the daily announcement goes
 out at a **drawn** time, and every wild taming is announced in game and on
 Discord; a mount about to vanish is not announced.
 
+## Copperwake, Harborlight, Duskspire and Thunderplum in 3.5.0
+
+Four mount colours appear **unannounced** at a wild spot in Felucca, on a drawn
+day, between **12:00** and **23:00** (Brasília). Only the tame is announced to
+everyone.
+
+<figure class="dob-figure"><img src="/assets/wiki/montarias/raras-35.webp?v=20261229" alt="Llamas and horses in the four colours: Copperwake and Harborlight on top, Duskspire and Thunderplum below" width="1288" height="308" loading="lazy"><figcaption>Copperwake and Harborlight on top; Duskspire and Thunderplum below.</figcaption></figure>
+
+| Mount | When | Colour |
+|---|---|---|
+| Copperwake | Once a week | Copper and verdigris |
+| Harborlight and Duskspire | One of the two every **15** days, in turn | From sea blue to lighthouse orange; from the purple of nightfall to pale blue |
+| Thunderplum | Once a month | From storm purple to pale peach |
+
+It may be a llama, one of four horses or one of three ostards. It needs **90**
+Animal Taming, takes **1** slot, does not breed and keeps its colour and name for
+good. If no one tames it, it stays. The first tame of each colour gives an
+achievement with **2,500** Mastery XP. Rare Britannia mounts do not change.
+
 ## Nochyer, the Darkness Beneath
 
 <figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/nochyer.webp?v=20261227" alt="Nochyer, a black dragon, facing three mounted players" width="640" height="360" loading="lazy"><figcaption>Nochyer.</figcaption></figure>
@@ -311,6 +330,9 @@ Britannia](whispers-britannia.md).
 | Rare Great Harts | 48–72 hours per variant | Twelve independent cycles; up to 2 wild specimens at once, no repeated color. |
 | The Man in the Hedge | 24–48 hours after death | A random interval is selected after the final boss dies. |
 | Nightmare | 72–120 hours | Stone square past the cave; random interval between appearances. |
+| Copperwake | 1 time a week | Drawn day, unannounced; if no one tames it, it stays in the world. |
+| Harborlight or Duskspire | 1 every 15 days | The two take turns, under the Copperwake rules. |
+| Thunderplum | 1 time a month | While one is in the wild, no other appears. |
 | Rare Britannia | Always one available | The world maintains one active wild mount. When the slot is freed, replacement begins as soon as a valid location is available. |
 
 Hourly cycles are not countdowns restarted by each kill. A cycle can pass

@@ -102,6 +102,12 @@ a busca também acha esses textos.
 
 O Armory aceita **reagent commodity deeds**. Ao guardar uma deed preenchida, os reagentes são adicionados ao estoque e a deed é consumida, como no resgate pelo banco. Deeds de outros recursos e deeds vazias continuam fora.
 
+## Arcana Scrolls no Arsenal no 3.5.0
+
+O Arsenal também guarda os **Arcana Scrolls**, na categoria Outros. Cada um
+aparece com o nome do Arcano e da escola, e a busca encontra pelos dois. Os
+loadouts não os levam.
+
 ## Bulletin Board no 3.3.0
 
 O **Bulletin Board** da casa respeita o nível de acesso escolhido no menu dele.

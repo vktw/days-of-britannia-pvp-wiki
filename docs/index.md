@@ -32,44 +32,44 @@ hide:
 
 <section class="dob-landing-strip" aria-label="Status do servidor">
   <a class="dob-landing-stat" href="https://uoservers.com/server/dob-shard-days-of-britannia" target="_blank" rel="noopener noreferrer" data-dob-player-count data-dob-player-source="https://dobshard.com/api/player-status.php" data-dob-player-state="loading"><strong><i aria-hidden="true"></i><span data-dob-player-value>— online</span></strong><small>Jogadores agora</small></a>
-  <span class="dob-landing-stat"><strong>3.4.0</strong><small>Versão atual</small></span>
-  <a class="dob-landing-stat" href="patches/"><strong>A Guerra do Pântano</strong><small>Última atualização</small></a>
+  <span class="dob-landing-stat"><strong>3.5.0</strong><small>Versão atual</small></span>
+  <a class="dob-landing-stat" href="patches/"><strong>Maré Gelada e Familiares</strong><small>Última atualização</small></a>
 </section>
 
 <section class="dob-landing-section dob-patch-highlight" aria-labelledby="dob-landing-patch">
-  <span class="dob-landing-kicker">Novo no patch 3.4</span>
-  <h2 id="dob-landing-patch" class="dob-landing-section__title">A Guerra do Pântano começou</h2>
-  <p class="dob-patch-highlight__lede">Toda segunda e quinta, um exército ocupa o pântano ao norte de Trinsic. Junte-se à batalha, derrube a hidra e mude o que acontece ali até a próxima.</p>
+  <span class="dob-landing-kicker">Novo no patch 3.5</span>
+  <h2 id="dob-landing-patch" class="dob-landing-section__title">A Maré Gelada chega em 1º de janeiro</h2>
+  <p class="dob-patch-highlight__lede">Dois icebergs por dia no mar de Felucca, um capitão morto-vivo e um pódio com prêmios só dele. E o seu familiar agora lança Arcanas.</p>
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
-      <a href="sistemas/guerra-do-pantano/">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-34-hidra.webp?v=20261227" alt="Cavaleiro usa a chuva de fogo de Ignis contra a hidra do pântano" width="960" height="540" loading="lazy">
-        <strong>A batalha da hidra</strong>
-        <p>Seis comandantes, barricadas e 90 minutos no relógio. A vitória paga 100.000 de gold no banco.</p>
+      <a href="sistemas/season-of-frozen-tide/">
+        <img class="dob-patch-highlight__img" src="assets/home/patch-35-iceberg.webp?v=20261229" alt="Navio naufragado preso no iceberg, com piratas espectrais em volta" width="960" height="540" loading="lazy">
+        <strong>Dois icebergs por dia</strong>
+        <p>Desvie dos canhões, derrube Morrow Icetide e pegue o tesouro antes de o gelo afundar.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/guerra-do-pantano/#o-posto-avancado">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-34-posto.webp?v=20261227" alt="Posto avançado visto de cima, com barracas em volta da fogueira" width="960" height="540" loading="lazy">
-        <strong>O posto avançado</strong>
-        <p>Doe ferro e madeira para levantar barracas, estábulo, banco e o curandeiro que traz você de volta à luta.</p>
+      <a href="sistemas/familiares/#arcanas-do-familiar">
+        <img class="dob-patch-highlight__img" src="assets/home/patch-35-familiares.webp?v=20261229" alt="Dois familiares do Vazio com cristais girando em volta" width="960" height="540" loading="lazy">
+        <strong>Familiares lançam Arcanas</strong>
+        <p>Com fragmentos ativos, ele lança sozinho uma Arcana da escola dele. Com 10, até a ultimate.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/guerra-do-pantano/#roupas-do-pantano">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-34-roupas.webp?v=20261227" alt="Dois personagens com as roupas de escamas do pântano" width="960" height="540" loading="lazy">
-        <strong>Roupas do pântano</strong>
-        <p>Três peças de Tailoring com visual próprio e bônus de atributo. As receitas chegam com o pântano livre.</p>
+      <a href="sistemas/rankings/">
+        <img class="dob-patch-highlight__img" src="assets/home/patch-35-rankings.webp?v=20261229" alt="Janela de rankings com três medalhas no pódio" width="960" height="540" loading="lazy">
+        <strong>Rankings do mês</strong>
+        <p>Cada mês é uma temporada nova, com troféus de ouro, prata e bronze para os três primeiros.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/guerra-do-pantano/#bonsais-do-pantano">
-        <img class="dob-patch-highlight__img" src="assets/home/patch-34-bonsais.webp?v=20261227" alt="Três dos bonsais do pântano, em aquários de vidro, um deles com folhas de outono" width="960" height="540" loading="lazy">
-        <strong>Seis bonsais novos</strong>
-        <p>Uma muda brota por dia ao pé de um cipreste. Quem cortar primeiro leva.</p>
+      <a href="sistemas/spawns-raros/#copperwake-harborlight-duskspire-e-thunderplum-no-350">
+        <img class="dob-patch-highlight__img" src="assets/home/patch-35-montarias.webp?v=20261229" alt="Cavalos raros nas cores Copperwake, Harborlight, Duskspire e Thunderplum" width="960" height="540" loading="lazy">
+        <strong>Quatro montarias raras</strong>
+        <p>Aparecem sem aviso em Felucca. A cor e o nome ficam para sempre com quem domar.</p>
         <span class="dob-patch-highlight__more">Ver na wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>

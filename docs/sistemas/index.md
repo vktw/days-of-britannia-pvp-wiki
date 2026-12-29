@@ -26,6 +26,8 @@ recebe regras de PvP e PvM customizadas para o objetivo do shard.
 - [Spawns raros](spawns-raros.md): Phoenix, Modry, Seraphel, Rare Events e montarias raras.
 - [Guerra do Pântano](guerra-do-pantano.md): batalha de segunda e quinta ao norte de Trinsic.
 - [Chamado da Podridão](chamado-da-podridao.md): evento por hora em Felucca, níveis e clímax.
+- [Season of the Frozen Tide](season-of-frozen-tide.md): icebergs de janeiro, a loja e o pódio.
+- [Rankings do mês](rankings.md): o que cada ranking conta e os troféus.
 - [Whispers of Britannia](whispers-britannia.md): rumores públicos e pistas de Town Criers.
 
 As páginas explicam apenas o que está disponível para jogadores e como isso afeta a experiência.

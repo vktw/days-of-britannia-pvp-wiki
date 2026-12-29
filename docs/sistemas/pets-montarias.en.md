@@ -68,6 +68,8 @@ the window.
 | Group | Possibilities | Minimum Animal Taming | Behavior |
 |---|---|---:|---|
 | Rare Britannia | Llama, Mustang, or Ostard, with body and color variations | 90.0 | Keeps one wild mount active in an accessible area of pre-T2A Felucca wilderness. Once tamed or killed, it gives way to a new cycle. |
+| Copperwake, Harborlight, Duskspire and Thunderplum | Llama, horse, or Ostard in four colors | 90.0 | Since 3.5.0, they appear unannounced in Felucca. They do not breed. See [Rare spawns](spawns-raros.md). |
+| Bloodfrost | Llama, horse, or Ostard | — | Only in the [Auction](leilao.md), every week. It does not breed. |
 | Fixed events | Rare Rideable Llama | 60.0 | Appears through its own event and may be announced by Town Criers. |
 | Fixed events | Rare Desert, Forest, Frenzied, or Zostrich Ostard | 70.0 | Each family has its own event. A tamed mount frees its slot for the next cycle. |
 | Odran | Ruby Mustang | 95.1 | Released after Odran is defeated and protected from wild creatures for 60 seconds. |

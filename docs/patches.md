@@ -6,6 +6,50 @@ description: "Patch notes oficiais do servidor, da versão atual às mudanças p
 
 Esta página resume mudanças percebidas pelos jogadores. Números atuais e instruções completas ficam nas páginas de referência.
 
+## 3.5.0 · Maré Gelada e Familiares
+
+Publicado em 29 de dezembro de 2026. Exige o cliente DoB com **dob.22**; o launcher atualiza sozinho.
+
+**Temporada da Maré Gelada**
+
+- De **1** a **31 de janeiro**, **dois** icebergs por dia: um entre **00:00** e **12:00**, outro entre **12:00** e **24:00** (Brasília), em horário sorteado e avisado **24 horas** antes de cada janela. Use `.iceberg`.
+- O combate mudou: canhões que atiram de verdade, gêiseres em série e um novo chefe, o capitão **Morrow Icetide**. No fim, o navio joga **30** montes de gold no gelo, de **1.000** a **5.000** cada, e o iceberg afunda **2 minutos** depois.
+- O corpo do capitão traz o **Heart of the Frozen Tide**, que vale por qualquer um dos seis corações no altar da Medusa.
+- A loja tem **13** recompensas, de **100** a **650** Tidemarks. Em **1 de fevereiro**, o pódio da temporada recebe títulos, troféus, uma cor só dele e, no primeiro lugar, o **Tidelord's Parrot**. Tudo em [Season of the Frozen Tide](sistemas/season-of-frozen-tide.md).
+- As lojas de temporada aceitam a moeda guardada no banco.
+
+**Rankings do mês**
+
+- A partir de janeiro, cada mês é uma temporada no `.rankings`, com botão para o global e troféus para os três primeiros. **Domesticação**, **Lux e Nox** e **APKs** são novos. Veja [Rankings do mês](sistemas/rankings.md).
+- **Arena:** a temporada passa de **15 dias** para o mês, com os dois modos juntos. Vale o primeiro duelo do dia contra cada adversário.
+
+**Familiares**
+
+- Com fragmentos ativos, o familiar lança sozinho uma Arcana da escola dele a cada **5 minutos**, sem gastar o seu Vis nem a sua recarga. Com **10** fragmentos, a ultimate também entra no sorteio.
+- Cada fragmento ativo aparece como um cristal em volta dele. Veja [Familiares](sistemas/familiares.md).
+
+**Montarias e leilões**
+
+- Montarias novas em Felucca, sem aviso: **Copperwake** toda semana, **Harborlight** ou **Duskspire** a cada **15** dias e **Thunderplum** uma vez por mês. Pedem **90** de Animal Taming e não procriam. Veja [Spawns raros](sistemas/spawns-raros.md).
+- Leilões semanais novos no `.auction`: a montaria **Bloodfrost**, quatro **tintas exclusivas** em rodízio, escudos de Fortification e Invulnerability e uma arma de Vanquishing. Veja [Leilão](sistemas/leilao.md).
+
+**Guerra do Pântano**
+
+- A vitória tem um final próprio: o exército afunda na lama e o pântano floresce até a próxima batalha.
+- As criaturas comuns da área não aparecem durante a batalha.
+- Na muda e na pesca brilhante, basta o primeiro golpe ou lance: parado, você continua sozinho até os **5 minutos**. As duas têm a região marcada no mapa.
+- As receitas podem ser aprendidas com **100** de Tailoring, e a swamp scale cai com **1%** de chance, o dobro de antes.
+
+**PvM, itens e interface**
+
+- **Auto attack em PvM:** opção nova no menu Options do cliente.
+- **Corpos de criaturas:** o nome mostra quantos itens ainda há para você.
+- **Big Fish:** quem entrega o peixe aparece no anúncio e ganha **1,5** vez o bônus, sem precisar comer.
+- **Arsenal:** guarda também os Arcana Scrolls.
+- O bônus das criaturas há muito tempo sem ser caçadas agora aparece em ciano.
+- **Pergaminhos perdidos:** chegou o capítulo O Homem Entre as Sebes, com **6** folhas. Leve-as a **Maren Wren**, no Safe Haven de Nujel'm; o capítulo completo dá o quadro **The Chosen**, uma vez por conta, e abre a última folha.
+- **Correção:** o arpão de tubarão usa mesmo **500** Bronze ingots e **200** boards, e nunca falha com **101** de Blacksmithy. No mapa, o círculo das feras raras cobre a região inteira.
+
 ## 3.4.0 · A Guerra do Pântano
 
 Publicado em 27 de dezembro de 2026. Exige o cliente DoB com **dob.21**; o launcher atualiza sozinho.

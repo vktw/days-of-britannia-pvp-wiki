@@ -32,44 +32,44 @@ hide:
 
 <section class="dob-landing-strip" aria-label="Server status">
   <a class="dob-landing-stat" href="https://uoservers.com/server/dob-shard-days-of-britannia" target="_blank" rel="noopener noreferrer" data-dob-player-count data-dob-player-source="https://dobshard.com/api/player-status.php" data-dob-player-state="loading"><strong><i aria-hidden="true"></i><span data-dob-player-value>— online</span></strong><small>Players right now</small></a>
-  <span class="dob-landing-stat"><strong>3.4.0</strong><small>Current version</small></span>
-  <a class="dob-landing-stat" href="patches/"><strong>The Swamp War</strong><small>Latest update</small></a>
+  <span class="dob-landing-stat"><strong>3.5.0</strong><small>Current version</small></span>
+  <a class="dob-landing-stat" href="patches/"><strong>The Frozen Tide and the Familiars</strong><small>Latest update</small></a>
 </section>
 
 <section class="dob-landing-section dob-patch-highlight" aria-labelledby="dob-landing-patch">
-  <span class="dob-landing-kicker">New in patch 3.4</span>
-  <h2 id="dob-landing-patch" class="dob-landing-section__title">The Swamp War has begun</h2>
-  <p class="dob-patch-highlight__lede">Every Monday and Thursday, an army holds the swamp north of Trinsic. Join the battle, slay the hydra and change what happens there until the next one.</p>
+  <span class="dob-landing-kicker">New in patch 3.5</span>
+  <h2 id="dob-landing-patch" class="dob-landing-section__title">The Frozen Tide comes on January 1</h2>
+  <p class="dob-patch-highlight__lede">Two icebergs a day in Felucca's sea, an undead captain and a podium with prizes of its own. And your familiar now casts Arcana.</p>
   <ul class="dob-relief dob-patch-highlight__cards">
     <li>
-      <a href="sistemas/guerra-do-pantano/">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-34-hidra.webp?v=20261227" alt="A knight calls the Ignis rain of fire on the swamp hydra" width="960" height="540" loading="lazy">
-        <strong>The hydra battle</strong>
-        <p>Six commanders, barricades and 90 minutes on the clock. A victory pays 100,000 gold to your bank.</p>
+      <a href="sistemas/season-of-frozen-tide/">
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-35-iceberg.webp?v=20261229" alt="Wrecked ship held in the iceberg, with spectral pirates around it" width="960" height="540" loading="lazy">
+        <strong>Two icebergs a day</strong>
+        <p>Dodge the cannons, bring down Morrow Icetide and take the treasure before the ice sinks.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/guerra-do-pantano/#the-outpost">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-34-posto.webp?v=20261227" alt="The outpost from above, with tents around the fire" width="960" height="540" loading="lazy">
-        <strong>The outpost</strong>
-        <p>Donate iron and wood to raise tents, a stable, a bank and the healer who brings you back to the fight.</p>
+      <a href="sistemas/familiares/#the-familiars-arcana">
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-35-familiares.webp?v=20261229" alt="Two Void familiars with crystals circling them" width="960" height="540" loading="lazy">
+        <strong>Familiars cast Arcana</strong>
+        <p>With active fragments, it casts one of its school's Arcana by itself. With 10, even the ultimate.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/guerra-do-pantano/#swamp-clothes">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-34-roupas.webp?v=20261227" alt="Two characters in the scaled swamp clothes" width="960" height="540" loading="lazy">
-        <strong>Swamp clothes</strong>
-        <p>Three Tailoring pieces with a look of their own and stat bonuses. The recipes come with a free swamp.</p>
+      <a href="sistemas/rankings/">
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-35-rankings.webp?v=20261229" alt="Rankings window with three medals on the podium" width="960" height="540" loading="lazy">
+        <strong>Monthly rankings</strong>
+        <p>Each month is a new season, with gold, silver and bronze trophies for the top three.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>
     <li>
-      <a href="sistemas/guerra-do-pantano/#swamp-bonsais">
-        <img class="dob-patch-highlight__img" src="../assets/home/patch-34-bonsais.webp?v=20261227" alt="Three swamp bonsais in glass tanks, one with autumn leaves" width="960" height="540" loading="lazy">
-        <strong>Six new bonsais</strong>
-        <p>A sapling blooms each day at the foot of a cypress. The first to cut it takes it.</p>
+      <a href="sistemas/spawns-raros/#copperwake-harborlight-duskspire-and-thunderplum-in-350">
+        <img class="dob-patch-highlight__img" src="../assets/home/patch-35-montarias.webp?v=20261229" alt="Rare horses in the Copperwake, Harborlight, Duskspire and Thunderplum colours" width="960" height="540" loading="lazy">
+        <strong>Four rare mounts</strong>
+        <p>They appear unannounced in Felucca. The colour and the name stay for good with whoever tames them.</p>
         <span class="dob-patch-highlight__more">See on the wiki <span aria-hidden="true">→</span></span>
       </a>
     </li>

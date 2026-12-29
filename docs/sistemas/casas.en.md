@@ -101,6 +101,12 @@ words too.
 
 The Armory accepts **reagent commodity deeds**. Storing a filled deed adds its reagents to storage and spends the deed, as redeeming it in the bank does. Deeds for other resources and empty deeds remain refused.
 
+## Arcana Scrolls in the Armory in 3.5.0
+
+The Armory also stores **Arcana Scrolls**, under Other. Each one shows the name of
+its Arcana and school, and the search finds it by either. Loadouts do not take
+them.
+
 ## Bulletin Board in 3.3.0
 
 The house **Bulletin Board** follows the access level chosen in its menu. On

@@ -26,6 +26,8 @@ extended with custom PvP and PvM rules for the shard's direction.
 - [Rare spawns](spawns-raros.md): Phoenix, Modry, Seraphel, Rare Events, and rare mounts.
 - [Swamp War](guerra-do-pantano.md): the Monday and Thursday battle north of Trinsic.
 - [The Rot's Call](chamado-da-podridao.md): an hourly event in Felucca, with levels and a climax.
+- [Season of the Frozen Tide](season-of-frozen-tide.md): January icebergs, the shop and the podium.
+- [Monthly rankings](rankings.md): what each ranking counts and the trophies.
 - [Whispers of Britannia](whispers-britannia.md): public rumors and Town Crier leads.
 
 These pages explain only what is available to players and how it affects the experience.
