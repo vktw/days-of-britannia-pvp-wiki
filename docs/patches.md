@@ -31,6 +31,7 @@ Publicado em 29 de dezembro de 2026. Exige o cliente DoB com **dob.22**; o launc
 **Montarias e leilões**
 
 - Montarias novas em Felucca, sem aviso: **Copperwake** toda semana, **Harborlight** ou **Duskspire** a cada **15** dias e **Thunderplum** uma vez por mês. Pedem **90** de Animal Taming e não procriam. Veja [Spawns raros](sistemas/spawns-raros.md).
+- Dois harts secretos, sem aviso nem marca no mapa: **Nightplum Hart** toda semana e **Stormember Hart** uma vez por mês. Pedem **105** de Animal Taming.
 - Leilões semanais novos no `.auction`: a montaria **Bloodfrost**, quatro **tintas exclusivas** em rodízio, escudos de Fortification e Invulnerability e uma arma de Vanquishing. Veja [Leilão](sistemas/leilao.md).
 
 **Guerra do Pântano**

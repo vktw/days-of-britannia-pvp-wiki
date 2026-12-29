@@ -99,6 +99,8 @@ retroactive credit:
 | Emberfall Hart | 2,500 XP | 5,000 XP |
 | Crimsonveil Hart | 2,500 XP | 5,000 XP |
 | Starveil Hart | 2,500 XP | 5,000 XP |
+| Nightplum Hart | 2,500 XP | 5,000 XP |
+| Stormember Hart | 2,500 XP | 5,000 XP |
 
 Rewards are additional PvM Mastery XP only; the hunt grants no ordinary PvM
 economy and taming grants no XP beyond the achievement.

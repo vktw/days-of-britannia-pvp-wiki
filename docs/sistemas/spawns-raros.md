@@ -215,6 +215,22 @@ Caçar ou domar cada variante pela primeira vez conclui um achievement próprio;
 quem domar os **12** harts ganha o título **the Hartbinder**, quem derrotar
 os **12**, **the Hartbane**. Consulte [Achievements](achievements.md).
 
+### Nightplum e Stormember, os harts secretos
+
+Desde o 3.5.0, mais dois harts aparecem em Felucca **sem aviso**, e o World Map
+não mostra onde estão. Só a doma e a morte são anunciadas, no jogo e no Discord.
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/harts-secretos.webp?v=20261229" alt="Nightplum Hart em cima, de ameixa escura e vinho; Stormember Hart embaixo, azul com reflexos de brasa" width="960" height="640" loading="lazy"><figcaption>Nightplum Hart em cima; Stormember Hart embaixo.</figcaption></figure>
+
+| Hart | Quando | Cor |
+|---|---|---|
+| Nightplum Hart | Uma vez por semana | Ameixa escura e vinho |
+| Stormember Hart | Uma vez por mês | Azul tempestade e brasa |
+
+Pedem **105.0** de Animal Taming, ocupam **1** slot e, como os outros, têm tinta e
+troféu próprios. Cada um dá **2.500** de XP por abater e **5.000** por domar, na
+primeira vez. Não entram na conta dos **12** harts.
+
 ## The Man in the Hedge
 
 <figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/hedge.webp?v=20261227" alt="The Man in the Hedge, todo verde, cercado por três aventureiros" width="640" height="360" loading="lazy"><figcaption>The Man in the Hedge.</figcaption></figure>
@@ -333,6 +349,8 @@ Britannia](whispers-britannia.md).
 | The Man in the Hedge | 24–48 horas após a morte | Um intervalo aleatório é escolhido depois da morte do boss final. |
 | Pesadelo | 72–120 horas | Praça de pedra além da caverna; intervalo aleatório entre aparições. |
 | Copperwake | 1 vez por semana | Dia sorteado, sem aviso; se ninguém a domar, continua no mundo. |
+| Nightplum Hart | 1 vez por semana | Sem aviso nem marca no mapa; só um solto por vez. |
+| Stormember Hart | 1 vez por mês | Com as regras do Nightplum. |
 | Harborlight ou Duskspire | 1 a cada 15 dias | As duas se revezam, com as regras da Copperwake. |
 | Thunderplum | 1 vez por mês | Enquanto uma estiver solta, não nasce outra. |
 | Rare Britannia | Sempre uma disponível | O mundo mantém uma montaria selvagem ativa. Ao liberar a vaga, a reposição começa assim que houver um local válido. |

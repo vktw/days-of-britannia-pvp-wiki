@@ -215,6 +215,23 @@ Hunting or taming each variant for the first time completes its own
 achievement; whoever tames all **12** harts earns **the Hartbinder**, whoever
 defeats all **12**, **the Hartbane**. See [Achievements](achievements.md).
 
+### Nightplum and Stormember, the secret harts
+
+Since 3.5.0, two more harts appear in Felucca **unannounced**, and the World Map
+does not show where they are. Only their tame and their death are announced, in
+game and on Discord.
+
+<figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/harts-secretos.webp?v=20261229" alt="Nightplum Hart on top, dark plum and wine; Stormember Hart below, blue with glints of ember" width="960" height="640" loading="lazy"><figcaption>Nightplum Hart on top; Stormember Hart below.</figcaption></figure>
+
+| Hart | When | Colour |
+|---|---|---|
+| Nightplum Hart | Once a week | Dark plum and wine |
+| Stormember Hart | Once a month | Storm blue and ember |
+
+They need **105.0** Animal Taming, take **1** slot and, like the others, have a dye
+and a trophy of their own. Each gives **2,500** XP for the kill and **5,000** for the
+tame, the first time. They are not part of the **12** harts' count.
+
 ## The Man in the Hedge
 
 <figure class="dob-figure dob-figure--small"><img src="/assets/wiki/chefes/hedge.webp?v=20261227" alt="The Man in the Hedge, all in green, surrounded by three adventurers" width="640" height="360" loading="lazy"><figcaption>The Man in the Hedge.</figcaption></figure>
@@ -331,6 +348,8 @@ Britannia](whispers-britannia.md).
 | The Man in the Hedge | 24–48 hours after death | A random interval is selected after the final boss dies. |
 | Nightmare | 72–120 hours | Stone square past the cave; random interval between appearances. |
 | Copperwake | 1 time a week | Drawn day, unannounced; if no one tames it, it stays in the world. |
+| Nightplum Hart | 1 time a week | No notice and no map mark; only one in the wild at a time. |
+| Stormember Hart | 1 time a month | Under the Nightplum rules. |
 | Harborlight or Duskspire | 1 every 15 days | The two take turns, under the Copperwake rules. |
 | Thunderplum | 1 time a month | While one is in the wild, no other appears. |
 | Rare Britannia | Always one available | The world maintains one active wild mount. When the slot is freed, replacement begins as soon as a valid location is available. |
