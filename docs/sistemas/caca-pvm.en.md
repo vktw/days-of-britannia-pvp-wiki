@@ -7,6 +7,30 @@ description: "PvM hunting contracts, randomized objectives, and a wooden-crate r
 PvM hunting contracts provide a guided activity for players who want to advance
 through creature encounters and Mastery progression.
 
+## What an eligible creature is
+
+It is a **wild** creature that gives PvM rewards: Mastery XP, gold, Loot Packs,
+Tomes, scrolls and progress in contracts and achievements. Almost every monster
+in the world and in the dungeons counts.
+
+**These do not count:**
+
+- **Animals**, such as horses, deer, bears, wolves and alligators, even when they show Threat.
+- **Pets** and any creature that **was ever tamed**, even once released.
+- **Summoned creatures**, whether yours or another creature's.
+- Creatures killed by the **guards**.
+- Vendors, the PvP Trainer and some event creatures that are only helpers.
+
+**You also need to:**
+
+- have dealt enough damage to have looting rights;
+- be **alive**, connected and within **18 tiles** of the creature when it dies;
+- not be in an Arena fight.
+
+To find out on the spot, kill one: if **You gain ... PvM Mastery XP** appears, it is
+eligible. For a contract, it must also belong to the requested Slayer group, which
+the tooltip shows.
+
 ## Where to find them
 
 Two Hunters stand near the **Britain** and **Cove** banks in Felucca. Speak with
@@ -110,5 +134,5 @@ See [PvM Mastery](pvm-mastery.md) for progression and [PvM rewards](../itens/rec
 for the Loot Pack. The introductory [Achievements](achievements.md) path
 remains the best starting point for new characters.
 
-!!! success "Status: 0.42.0"
+!!! success "Status: 3.5.0"
     PvM hunting contracts match the behavior confirmed on the official server.

@@ -7,6 +7,30 @@ description: "Contratos de caça PvM, objetivos sorteados e recompensa em caixa 
 Os contratos de caça PvM oferecem uma atividade guiada para quem quer avançar
 em encontros de criaturas e na progressão de Maestria.
 
+## O que é uma criatura elegível
+
+É uma criatura **selvagem** que dá recompensa de PvM: XP de Maestria, gold, Loot
+Pack, Tomes, scrolls e progresso em contratos e conquistas. Quase todo monstro
+do mundo e das dungeons conta.
+
+**Não contam:**
+
+- **Animais**, como cavalo, cervo, urso, lobo e jacaré, mesmo quando mostram Threat.
+- **Pets** e qualquer criatura que **já foi domada**, inclusive depois de solta.
+- **Criaturas invocadas**, por você ou por outra criatura.
+- Criaturas mortas pelos **guards**.
+- Vendors, o PvP Trainer e algumas criaturas de evento que servem só de ajudantes.
+
+**Você também precisa:**
+
+- ter causado dano suficiente para ter direito ao loot;
+- estar **vivo**, conectado e a até **18 tiles** da criatura quando ela morre;
+- não estar em uma luta de Arena.
+
+Para saber na hora, mate uma: se aparecer **You gain ... PvM Mastery XP**, ela é
+elegível. Para um contrato, ela ainda precisa ser do grupo de Slayer pedido, que
+aparece no tooltip.
+
 ## Onde encontrar
 
 Há dois Hunters próximos aos bancos de **Britain** e **Cove**, em Felucca.
@@ -113,5 +137,5 @@ Consulte [Maestria PvM](pvm-mastery.md) para entender a progressão e
 trilha inicial de [Achievements](achievements.md) continua sendo a melhor
 introdução para personagens novos.
 
-!!! success "Status: 0.42.0"
+!!! success "Status: 3.5.0"
     Os contratos de caça PvM correspondem ao comportamento confirmado do servidor oficial.

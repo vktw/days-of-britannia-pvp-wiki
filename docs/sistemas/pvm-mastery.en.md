@@ -10,7 +10,7 @@ Use the complete catalog below to look up the family, rarity, and effect of each
 
 ## How the system works
 
-1. Participate in killing eligible creatures to earn PvM Mastery XP.
+1. Participate in killing [eligible creatures](caca-pvm.md) to earn PvM Mastery XP.
 2. Accumulate the required XP and purchase points through the Compendium with gold from the backpack or bank.
 3. Find **Scrolls of Knowledge** to discover new masteries.
 4. Distribute points among the knowledge you have discovered.
