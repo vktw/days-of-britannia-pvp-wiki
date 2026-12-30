@@ -17,14 +17,14 @@ unlocked do not advance the locked stage.
 
 | Achievement | Goal | Reward |
 |---|---|---|
-| **First Hunt** | 10 Undead creatures | 100 PvM Mastery XP, 1,000 gold, and one Undead Basic Scroll of Knowledge |
-| **Troll Hunter** | 10 Humanoid creatures | 200 PvM Mastery XP, 1,000 gold, and one Humanoid Basic Scroll of Knowledge |
-| **Scaled Hunter** | 10 Reptilian creatures | 300 PvM Mastery XP, 1,000 gold, and one Reptilian Basic Scroll of Knowledge |
-| **Scorpion Hunter** | 10 eligible Scorpions | 400 PvM Mastery XP, 1,000 gold, and one Arachnid Basic Scroll of Knowledge |
-| **Earth Elemental Hunter** | 10 eligible Earth Elementals | 500 PvM Mastery XP, 1,000 gold, and one Elemental Basic Scroll of Knowledge |
-| **Harpy Hunter** | 10 eligible Harpies | 600 PvM Mastery XP, 1,000 gold, and one DoB Magic Ring |
-| **Orc Hunter** | 10 eligible Orcs | 700 PvM Mastery XP, 1,000 gold, and one DoB Magic Bracelet |
-| **Ettin Hunter** | 10 eligible Ettins | 800 PvM Mastery XP, 1,000 gold, and one DoB Magic Earring |
+| **First Hunt** | 5 Undead creatures | 100 PvM Mastery XP, 2,000 gold, and one Undead Basic Scroll of Knowledge |
+| **Troll Hunter** | 5 Humanoid creatures | 200 PvM Mastery XP, 2,000 gold, and one Humanoid Basic Scroll of Knowledge |
+| **Scaled Hunter** | 5 Reptilian creatures | 300 PvM Mastery XP, 2,000 gold, and one Reptilian Basic Scroll of Knowledge |
+| **Scorpion Hunter** | 5 eligible Scorpions | 400 PvM Mastery XP, 2,000 gold, and one Arachnid Basic Scroll of Knowledge |
+| **Earth Elemental Hunter** | 5 eligible Earth Elementals | 500 PvM Mastery XP, 2,000 gold, and one Elemental Basic Scroll of Knowledge |
+| **Harpy Hunter** | 5 eligible Harpies | 600 PvM Mastery XP, 2,000 gold, and one DoB Magic Ring |
+| **Orc Hunter** | 5 eligible Orcs | 700 PvM Mastery XP, 2,000 gold, and one DoB Magic Bracelet |
+| **Ettin Hunter** | 5 eligible Ettins | 800 PvM Mastery XP, 2,000 gold, and one DoB Magic Earring |
 
 In 2.4.0, the first five stages also gave two random Tomes of Expertise each,
 with the gold. In 2.7.1, all eight stages now give **2,000** gold (was **1,000**)

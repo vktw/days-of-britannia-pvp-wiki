@@ -103,7 +103,7 @@ each effective stat up to 120.
 
 ### Starting skills at 100.0
 
-New characters start with these nine core skills at **100.0**:
+New characters start with these core skills at **100.0**:
 
 - Swords
 - Tactics
@@ -113,6 +113,7 @@ New characters start with these nine core skills at **100.0**:
 - Meditation
 - Focus
 - Resisting Spells
+- Anatomy, Evaluating Intelligence, Parrying, Fencing, and Mace Fighting
 - Wrestling (since 3.0.0)
 
 Since 3.0.0, every other skill starts at **30.0**. Profession-specific skills are still assigned separately. Existing characters
@@ -181,7 +182,7 @@ point.
 ### 3. Follow Bram and the starting achievements
 
 On first login, a **first steps** window explains the Slayer's Codex and Ignis,
-and an arrow leads to the Britain cemetery. Hunt ten creatures with Pluvia
+and an arrow leads to the Britain cemetery. Hunt five creatures with Pluvia
 Ignea and see **Maelis Greyveil** in the Nujel'm Safe Haven for **5,000** Ignis
 XP and the title the Initiate. While Pluvia Ignea is your only ability, still at
 level 1, you may swap Ignis once, for free, for another first school with
@@ -260,8 +261,33 @@ After advancing through the introductory path, choose one small objective:
 discover a Mastery, test two weapons, visit Nujelm or Ocllo, or complete a
 training fight.
 
+## 4. How to make gold early on
+
+The starting achievements pay up to **41,000** gold, straight into the bank. Start
+with them and go in order:
+
+| What to do | Gold | How |
+|---|---:|---|
+| Eight stages with Bram | 16,000 | **5** creatures per stage in the Refuge of the Apprentice, where nobody dies: **2,000** each stage |
+| Apprentice's Cave goals | 11,000 | **1,000**, **2,000**, **3,000** and **5,000** on reaching **10**, **25**, **50** and **100** kills |
+| Seven achievements that teach the game | 14,000 | **2,000** each; the longest one is owning a house |
+
+After that, these sources repeat:
+
+- **Hunting:** the gold follows the creature's **Threat**. One with **100** Threat leaves about **190**. While you are a Newcomer, you earn **50%** more.
+- **Hunter contract:** **1** a day per account, near the Britain and Cove banks. Delivering it pays **2,500** gold, **100** [Kharag](../sistemas/kharag.md) points and a crate with an item. See [PvM hunting](../sistemas/caca-pvm.md).
+- **Selling Tomes of Expertise:** every creature in the Refuge and the Cave leaves one. Use those that suit you and sell the others at the [auction](../sistemas/leilao.md), with `.auction`. The fee is **10%**.
+- **Gathering and crafting:** other players are the best buyers, through the auction or a [Player Vendor](../sistemas/player-vendors.md). NPCs pay little, and the limit for selling to them is **20,000** a day, per account and per IP.
+
+Three cautions:
+
+- **Keep your gold in the bank** before heading out. What is in your backpack stays on your corpse if you die.
+- **Compare before selling** a rare item: look for a similar one in `.auction`.
+- **Leave the Bloodmire for later.** The contract there pays **10,000**, but its creatures are much stronger.
+
 ## Useful references
 
+- [How to train each skill](../sistemas/treinar-skills.md)
 - [DoB Razor](dob-razor.md)
 - [Stats, skills, buffs and race](../personagem.md)
 - [Maps and travel](../mundo/mapas-viagem.md)
@@ -269,5 +295,5 @@ training fight.
 - [Systems and ruleset limits](../sistemas/index.md)
 - [Brazilian Ultima Online shard: UO servers in Brazil](ultima-online-brasil.md)
 
-!!! success "Status: 0.40.0"
+!!! success "Status: 3.5.0"
     The information on this page corresponds to the official server.
