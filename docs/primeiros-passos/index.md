@@ -104,7 +104,7 @@ cada stat efetivo até 120.
 
 ### Skills iniciais em 100.0
 
-Novos personagens começam com estas nove skills centrais em **100.0**:
+Novos personagens começam com estas skills centrais em **100.0**:
 
 - Swords
 - Tactics
@@ -114,6 +114,7 @@ Novos personagens começam com estas nove skills centrais em **100.0**:
 - Meditation
 - Focus
 - Resisting Spells
+- Anatomy, Evaluating Intelligence, Parrying, Fencing e Mace Fighting
 - Wrestling (desde o 3.0.0)
 
 Desde o 3.0.0, todas as outras skills começam em **30.0**. As skills específicas da profissão continuam sendo atribuídas separadamente.
@@ -185,7 +186,7 @@ seguro do shard.
 ### 3. Siga o Bram e as conquistas iniciais
 
 No primeiro login, uma janela de **primeiros passos** explica o Códice do
-Caçador e a Ignis, e uma seta leva ao cemitério de Britain. Cace dez criaturas
+Caçador e a Ignis, e uma seta leva ao cemitério de Britain. Cace cinco criaturas
 usando Pluvia Ignea e procure **Maelis Greyveil** no Safe Haven de Nujel'm para
 ganhar **5.000** de XP de Ignis e o título the Initiate. Enquanto Pluvia Ignea
 for sua única habilidade, ainda no nível 1, você pode trocar a Ignis uma vez,
@@ -264,8 +265,33 @@ Depois de avançar na trilha inicial, escolha um objetivo pequeno: descobrir uma
 Maestria, testar duas armas, conhecer Nujelm ou Ocllo, ou completar uma luta de
 treino.
 
+## 4. Como fazer gold no início
+
+As conquistas iniciais pagam até **41.000** de gold, direto no banco. Comece por
+elas e vá na ordem:
+
+| O que fazer | Gold | Como |
+|---|---:|---|
+| Oito etapas com o Bram | 16.000 | **5** criaturas por etapa no Refúgio do Aprendiz, onde ninguém morre: **2.000** cada etapa |
+| Metas da Gruta do Aprendiz | 11.000 | **1.000**, **2.000**, **3.000** e **5.000** ao chegar a **10**, **25**, **50** e **100** abates |
+| Sete conquistas que ensinam o jogo | 14.000 | **2.000** cada; a mais demorada é ter uma casa |
+
+Depois, estas fontes se repetem:
+
+- **Caçar:** o gold acompanha o **Threat** da criatura. Uma de **100** de Threat deixa cerca de **190**. Enquanto você é Newcomer, ganha **50%** a mais.
+- **Contrato do Hunter:** **1** por dia por conta, perto dos bancos de Britain e Cove. A entrega paga **2.500** de gold, **100** pontos do [Kharag](../sistemas/kharag.md) e uma caixa com um item. Veja [Caça PvM](../sistemas/caca-pvm.md).
+- **Vender Tomes of Expertise:** toda criatura do Refúgio e da Gruta deixa um. Use os que servem para você e venda os outros no [leilão](../sistemas/leilao.md), com `.auction`. A comissão é de **10%**.
+- **Coletar e craftar:** outros jogadores são os melhores compradores, por leilão ou [Player Vendor](../sistemas/player-vendors.md). Os NPCs pagam pouco, e o limite de venda para eles é de **20.000** por dia, por conta e por IP.
+
+Três cuidados:
+
+- **Guarde o gold no banco** antes de sair. O que está na mochila fica no corpo se você morrer.
+- **Compare antes de vender** um item raro: procure um parecido no `.auction`.
+- **Deixe o Bloodmire para depois.** O contrato de lá paga **10.000**, mas as criaturas são muito mais fortes.
+
 ## Referências úteis
 
+- [Como treinar cada skill](../sistemas/treinar-skills.md)
 - [DoB Razor](dob-razor.md)
 - [Stats, skills, buffs e raça](../personagem.md)
 - [Mapas e viagem](../mundo/mapas-viagem.md)
@@ -273,5 +299,5 @@ treino.
 - [Sistemas e limites do ruleset](../sistemas/index.md)
 - [Shard brasileiro de Ultima Online: servidores de UO no Brasil](ultima-online-brasil.md)
 
-!!! success "Status: 0.40.0"
+!!! success "Status: 3.5.0"
     As informações desta página correspondem ao servidor oficial.

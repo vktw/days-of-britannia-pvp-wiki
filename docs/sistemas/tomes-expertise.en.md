@@ -9,7 +9,7 @@ grants permanent progress in one of the 49 active skills.
 
 ## Where to find them
 
-- Eligible PvM creatures have a **7.5% chance** to drop a tome.
+- [Eligible PvM creatures](caca-pvm.md) have a **7.5% chance** to drop a tome.
 - Animals are excluded from this drop.
 - Tamed animals, creatures that were previously tamed, and summons also do not
   generate this reward.

@@ -10,7 +10,7 @@ Use o catálogo completo abaixo para consultar família, raridade e efeito de ca
 
 ## Como o sistema funciona
 
-1. Participe da morte de criaturas elegíveis para receber XP de Maestria PvM.
+1. Participe da morte de [criaturas elegíveis](caca-pvm.md) para receber XP de Maestria PvM.
 2. Acumule a XP necessária e compre pontos pelo Compendium com gold da mochila ou do banco.
 3. Encontre **Scrolls of Knowledge** para descobrir novas Maestrias.
 4. Distribua seus pontos entre os conhecimentos descobertos.

@@ -17,14 +17,14 @@ ser liberada não avançam a etapa bloqueada.
 
 | Conquista | Objetivo | Recompensa |
 |---|---|---|
-| **First Hunt** | 10 criaturas Undead | 100 XP de Maestria PvM, 1.000 gold e um Scroll of Knowledge Basic de Undead |
-| **Troll Hunter** | 10 criaturas Humanoid | 200 XP de Maestria PvM, 1.000 gold e um Scroll of Knowledge Basic de Humanoid |
-| **Scaled Hunter** | 10 criaturas Reptilian | 300 XP de Maestria PvM, 1.000 gold e um Scroll of Knowledge Basic de Reptilian |
-| **Scorpion Hunter** | 10 Scorpions elegíveis | 400 XP de Maestria PvM, 1.000 gold e um Scroll of Knowledge Basic de Arachnid |
-| **Earth Elemental Hunter** | 10 Earth Elementals elegíveis | 500 XP de Maestria PvM, 1.000 gold e um Scroll of Knowledge Basic de Elemental |
-| **Harpy Hunter** | 10 Harpies elegíveis | 600 XP de Maestria PvM, 1.000 gold e um DoB Magic Ring |
-| **Orc Hunter** | 10 Orcs elegíveis | 700 XP de Maestria PvM, 1.000 gold e um DoB Magic Bracelet |
-| **Ettin Hunter** | 10 Ettins elegíveis | 800 XP de Maestria PvM, 1.000 gold e um DoB Magic Earring |
+| **First Hunt** | 5 criaturas Undead | 100 XP de Maestria PvM, 2.000 gold e um Scroll of Knowledge Basic de Undead |
+| **Troll Hunter** | 5 criaturas Humanoid | 200 XP de Maestria PvM, 2.000 gold e um Scroll of Knowledge Basic de Humanoid |
+| **Scaled Hunter** | 5 criaturas Reptilian | 300 XP de Maestria PvM, 2.000 gold e um Scroll of Knowledge Basic de Reptilian |
+| **Scorpion Hunter** | 5 Scorpions elegíveis | 400 XP de Maestria PvM, 2.000 gold e um Scroll of Knowledge Basic de Arachnid |
+| **Earth Elemental Hunter** | 5 Earth Elementals elegíveis | 500 XP de Maestria PvM, 2.000 gold e um Scroll of Knowledge Basic de Elemental |
+| **Harpy Hunter** | 5 Harpies elegíveis | 600 XP de Maestria PvM, 2.000 gold e um DoB Magic Ring |
+| **Orc Hunter** | 5 Orcs elegíveis | 700 XP de Maestria PvM, 2.000 gold e um DoB Magic Bracelet |
+| **Ettin Hunter** | 5 Ettins elegíveis | 800 XP de Maestria PvM, 2.000 gold e um DoB Magic Earring |
 
 No 2.4.0, as cinco primeiras etapas davam também dois Tomes of Expertise
 aleatórios cada, junto com o ouro. No 2.7.1, as oito etapas passaram a dar

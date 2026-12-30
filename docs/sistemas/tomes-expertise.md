@@ -9,7 +9,7 @@ Ao usar um tome, você recebe progresso permanente em uma das 49 skills ativas.
 
 ## Onde encontrar
 
-- Criaturas PvM elegíveis têm **7,5% de chance** de deixar um tome.
+- [Criaturas PvM elegíveis](caca-pvm.md) têm **7,5% de chance** de deixar um tome.
 - Animais não participam desse drop.
 - Animais domados, criaturas que já foram domadas e summons também não geram
   essa recompensa.
