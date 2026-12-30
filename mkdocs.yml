@@ -224,6 +224,7 @@ plugins:
             Arena e treino: Arena and training
             Casas: Houses
             Tomes of Expertise: Tomes of Expertise
+            Como treinar cada skill: How to train each skill
             Player Vendors: Player Vendors
             Royal Banking Charter: Royal Banking Charter
             Daily Dungeon: Daily Dungeon
@@ -281,6 +282,7 @@ nav:
           - Ladino de PvM: sistemas/ladino.md
           - Rankings do mês: sistemas/rankings.md
           - Recompensas PvM: itens/recompensas-pvm.md
+          - Como treinar cada skill: sistemas/treinar-skills.md
           - Tomes of Expertise: sistemas/tomes-expertise.md
       - Mundo e eventos:
           - Pets e montarias: sistemas/pets-montarias.md

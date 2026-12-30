@@ -54,6 +54,7 @@ jogadores, mas continuam utilizáveis normalmente em PvM.
 
 ## Sistemas adicionados desde 0.37.0
 
+- [Como treinar cada skill](treinar-skills.md): o que usar de 30 a 100, skill por skill.
 - [Tomes of Expertise](tomes-expertise.md): progresso permanente de skills encontrado no loot PvM.
 - [Player Vendors](player-vendors.md): mercado público protegido de Nujelm.
 - [Royal Banking Charter](royal-banking-charter.md): expansão permanente do banco do personagem.
