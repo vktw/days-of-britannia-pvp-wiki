@@ -34,8 +34,8 @@ XP, or system-generated death loot.
 ## Tomes of Expertise
 
 Eligible PvM creatures, except animals, have a **7.5% chance** to drop a Tome
-of Expertise. It grants permanent progress in one of the 49 skills; high gains
-are rare, and the Craft and Harvesting families grant at most 1.0. See
+of Expertise. It grants permanent progress in one of the 49 skills;
+crafting and gathering gain **+1.0 to +5.0**, the others **+5.0 to +10.0**. See
 [Tomes of Expertise](../sistemas/tomes-expertise.md) for usage and limits.
 
 ## Eyes of Newt

@@ -21,6 +21,18 @@ Ordinary kindling still uses one board. When you light it with **101.0** Camping
 
 Fires of special woods show their logs painted in that wood's color.
 
+## How to train Camping
+
+Double-click **ordinary kindling**, outside dungeons and with free room beside
+you. Each attempt may give skill, up to **100.0**, and the kindling is used up only
+when the fire lights.
+
+- **Where to get it:** the Provisioner sells it. In Bowcraft/Fletching, each one takes one board, and **Kindling (up to 100)** makes up to **100** with one click.
+- **The special fire does not train:** lighting the kindling of **100** boards gives no skill.
+- **Tomes of Expertise** work too: a common Camping tome gives **+5.0 to +10.0**.
+
+See the others in [How to train each skill](treinar-skills.md).
+
 ## Recovery
 
 Near the fire, inside its ring of embers, out of combat and PvP, you and your

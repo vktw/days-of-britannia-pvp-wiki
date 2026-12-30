@@ -21,6 +21,18 @@ O kindling comum continua sendo feito com uma board. Ao acendê-lo com **101,0**
 
 Fogueiras de madeiras especiais mostram as toras pintadas na cor da madeira.
 
+## Como treinar Camping
+
+Dê dois cliques em **kindling comum**, fora de dungeons e com espaço livre ao
+lado. Cada tentativa pode dar skill, até **100,0**, e o kindling só se gasta
+quando a fogueira acende.
+
+- **Onde conseguir:** o Provisioner vende. Em Bowcraft/Fletching, cada um usa uma board, e **Kindling (up to 100)** faz até **100** com um clique.
+- **A fogueira especial não treina:** acender o kindling de **100** boards não dá skill.
+- **Tomes of Expertise** também servem: um tome comum de Camping dá **+5,0 a +10,0**.
+
+Veja as outras em [Como treinar cada skill](treinar-skills.md).
+
 ## Recuperação
 
 Perto da fogueira, dentro do anel de brasas, fora de combate e de PvP, você e a

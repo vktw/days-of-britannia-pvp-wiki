@@ -19,22 +19,18 @@ corpo. Abra o corpo antes que ele desapareça.
 
 ## Quanto a skill pode avançar
 
-A maioria dos tomes concede um ganho pequeno. Valores altos são raros e não
-devem ser tratados como resultado garantido.
+Tomes de craft e coleta dão de **+1,0 a +5,0**; os das outras skills, de **+5,0 a
++10,0**. Os valores mais altos são mais raros. O progresso é permanente e vai até
+100,0. Tomes de antes do 1.3.0 mantêm o valor menor que tinham.
 
-Tomes das famílias **Craft** e **Harvesting** concedem no máximo **1.0** de
-skill. O progresso é permanente e respeita os limites atuais da skill sorteada.
+Para saber como subir cada skill sem tome, veja [Como treinar cada
+skill](treinar-skills.md).
 
-No 1.3.0, os tomes ficaram mais fortes: craft e coleta de **+1,0 a +5,0**,
-outras skills de **+5,0 a +10,0**, com os valores mais altos mais raros. Tomes
-que você já tem mantêm o valor.
+## Skills que os tomes ensinam
 
-## Rolagens no 0.42.0
-
-As novas rolagens de Tomes of Expertise não incluem as oito skills que começam
-em 100.0: **Swords, Tactics, Archery, Healing, Magery, Meditation, Focus e
-Resisting Spells**. A chance de drop e os demais ganhos dos tomes permanecem
-inalterados.
+Os tomes comuns não saem para as skills que já começam em 100,0: **Swords,
+Tactics, Archery, Healing, Magery, Meditation, Focus, Resisting Spells, Anatomy,
+Evaluating Intelligence, Parrying, Fencing, Macing e Wrestling**.
 
 ## Como usar
 
@@ -54,5 +50,5 @@ horas**. Uma skill parada no limite protegido ainda ganha **0,1** por uso até
 
 Para outras recompensas de caça, consulte [Recompensas PvM](../itens/recompensas-pvm.md).
 
-!!! success "Status: 0.42.0"
+!!! success "Status: 3.5.0"
     Tomes of Expertise estão ativos no servidor oficial.

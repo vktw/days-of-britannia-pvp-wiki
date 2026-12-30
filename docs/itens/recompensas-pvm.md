@@ -35,8 +35,8 @@ XP ou loot de morte gerado pelo sistema.
 
 Criaturas PvM elegíveis, exceto animais, têm **7,5% de chance** de deixar um
 Tome of Expertise. O item concede progresso permanente a uma das 49 skills;
-ganhos altos são raros, e as famílias Craft e Harvesting concedem no máximo
-1.0. Consulte [Tomes of Expertise](../sistemas/tomes-expertise.md) para uso e
+craft e coleta ganham de **+1,0 a +5,0**, e as outras, de **+5,0 a +10,0**.
+Consulte [Tomes of Expertise](../sistemas/tomes-expertise.md) para uso e
 limites.
 
 ## Eyes of Newt

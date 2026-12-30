@@ -19,20 +19,18 @@ lifetime. Open the corpse before it disappears.
 
 ## How much a skill can advance
 
-Most tomes grant a small gain. High values are rare and should not be treated
-as guaranteed outcomes.
+Crafting and gathering tomes give **+1.0 to +5.0**; those of the other skills,
+**+5.0 to +10.0**. Higher values are rarer. The progress is permanent and goes up to
+100.0. Tomes from before 1.3.0 keep the smaller value they had.
 
-Tomes from the **Craft** and **Harvesting** families grant at most **1.0** skill.
-Progress is permanent and respects the current limit of the selected skill.
+To raise each skill without a tome, see [How to train each
+skill](treinar-skills.md).
 
-In 1.3.0, tomes got stronger: craft and harvest **+1.0 to +5.0**, other skills
-**+5.0 to +10.0**, with higher values rarer. Tomes you already have keep their value.
+## Skills that tomes teach
 
-## Rolls in 0.42.0
-
-New Tome of Expertise rolls exclude the eight skills that start at 100.0:
-**Swords, Tactics, Archery, Healing, Magery, Meditation, Focus, and Resisting
-Spells**. Drop chance and all other tome gains remain unchanged.
+Common tomes are not drawn for the skills that already start at 100.0: **Swords,
+Tactics, Archery, Healing, Magery, Meditation, Focus, Resisting Spells, Anatomy,
+Evaluating Intelligence, Parrying, Fencing, Macing, and Wrestling**.
 
 ## How to use one
 
@@ -51,5 +49,5 @@ until 100.0.
 
 For other hunting rewards, see [PvM rewards](../itens/recompensas-pvm.md).
 
-!!! success "Status: 0.42.0"
+!!! success "Status: 3.5.0"
     Tomes of Expertise are active on the official server.
