@@ -133,7 +133,8 @@ A mercadora vende cada receita por **500.000** de gold e a tinta oliva da lama p
 
 Dá para aprender com **100** de Tailoring. Para fazer, use o menu **DoB Cloth** com
 **101** efetivo. As três levam **swamp scale**, que tem **1%** de chance de cair de
-qualquer criatura do pântano.
+qualquer criatura do pântano. Os materiais de cada uma estão em
+[Receitas especiais](../craft/receitas-especiais.md).
 
 ### Bonsais do pântano
 

@@ -133,7 +133,8 @@ The merchant sells each recipe for **500,000** gold and the mud-olive dye for
 
 You can learn them from **100** Tailoring. To make them, use the **DoB Cloth** menu at
 **101** effective. All three take **swamp scales**, which have a **1%** chance to drop
-from any creature in the swamp.
+from any creature in the swamp. The materials of each are in
+[Special recipes](../craft/receitas-especiais.md).
 
 ### Swamp bonsais
 

@@ -25,6 +25,9 @@ skill e um controle para consultar a chance-base de sucesso.
 - [Tailoring](tailoring.md): roupas, couro, quivers e belts.
 - [Tinkering](tinkering.md): ferramentas, joias e DoB Tools.
 
+Peças com visual próprio, que só faz quem aprendeu a receita, estão em
+[Receitas especiais](receitas-especiais.md).
+
 ## Skill-base e chance de sucesso
 
 | Categoria do menu | Skill-base usada na consulta | Observação |

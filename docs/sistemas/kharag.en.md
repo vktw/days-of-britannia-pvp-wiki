@@ -144,7 +144,7 @@ The **Dyes and Marks** tab is now called **Appearance**.
 | Runebound Robe recipe | 30,000 | A **+5** Intelligence robe with a look of its own |
 
 The Lockpick Set opens whatever a common lockpick opens, treasure chests
-included. The robes are made in [Tailoring](../craft/tailoring.md).
+included.The robes are made in Tailoring: see [Special recipes](../craft/receitas-especiais.md).
 
 ### Fidelity titles
 
