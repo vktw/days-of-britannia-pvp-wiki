@@ -1,7 +1,7 @@
 ---
 template: home.html
 title: Shard brasileiro de Ultima Online
-description: "Days of Britannia é um shard brasileiro de Ultima Online grátis: Felucca clássico com Arcanos, inimigos com IA tática, montarias raras e uma temporada nova a cada mês. Sem loja e sem doações."
+description: "Days of Britannia é um shard brasileiro de Ultima Online grátis: PvP clássico e PvM moderno e desafiador, com magias novas, monstros que lutam com tática, montarias raras e uma temporada nova a cada mês. Sem loja e sem doações."
 hide:
   - toc
 ---
@@ -16,9 +16,8 @@ hide:
 <section class="dob-landing-hero dob-landing-hero--v2" aria-labelledby="dob-landing-title">
   <div class="dob-landing-hero__media" data-dob-clip-webm="assets/home/hero-loop.webm?v=20261123.2" data-dob-clip-mp4="assets/home/hero-loop.mp4?v=20261123.2" aria-hidden="true"><img src="assets/home/hero-loop-poster.webp?v=20261124.1" alt="" fetchpriority="high"></div>
   <div data-dob-slot="season-badge"></div>
-  <span class="dob-landing-kicker">Shard brasileiro de Ultima Online</span>
-  <h1 id="dob-landing-title" class="dob-landing-hero__title">Felucca clássico. <em>Desafio de verdade.</em></h1>
-  <p class="dob-landing-hero__lede">DoB Shard é um shard brasileiro de Ultima Online grátis: o Ultima Online que você conhece, com combate e progressão de ARPG moderno. Domine 8 escolas de Arcanos, enfrente inimigos com IA tática, crie linhagens raras de montarias e dispute uma temporada nova a cada mês.</p>
+  <h1 id="dob-landing-title" class="dob-landing-hero__title">Shard brasileiro <em>de Ultima Online</em></h1>
+  <p class="dob-landing-hero__lede">PvP clássico. PvM moderno e desafiador, com IA avançada.<br>8 escolas de Arcanos, 32 magias exclusivas, eventos e bosses todos os dias.</p>
   <div class="dob-landing-cta">
     <a class="dob-landing-btn dob-landing-btn--fire" href="primeiros-passos/">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"></path></svg>
