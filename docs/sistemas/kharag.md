@@ -145,7 +145,7 @@ A aba **Tintas e Marcas** agora se chama **Aparência**.
 | Receita do Runebound Robe | 30.000 | Robe de **+5** de Inteligência, com visual próprio |
 
 O Lockpick Set abre tudo que o lockpick comum abre, inclusive baús do tesouro.
-Os robes são feitos em [Tailoring](../craft/tailoring.md).
+Os robes são feitos em Tailoring: veja [Receitas especiais](../craft/receitas-especiais.md).
 
 ### Títulos de fidelidade
 

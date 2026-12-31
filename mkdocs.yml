@@ -192,6 +192,7 @@ plugins:
             Como funciona o PvP: How PvP works
             Craft: Craft
             Visão geral: Overview
+            Receitas especiais: Special recipes
             Alchemy: Alchemy
             Blacksmithy: Blacksmithy
             Bowcraft: Bowcraft
@@ -256,6 +257,7 @@ nav:
       - Como funciona o PvP: combate/index.md
   - Craft:
       - Visão geral: craft/index.md
+      - Receitas especiais: craft/receitas-especiais.md
       - Alchemy: craft/alchemy.md
       - Blacksmithy: craft/blacksmithy.md
       - Bowcraft: craft/bowcraft.md

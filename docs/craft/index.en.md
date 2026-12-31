@@ -25,6 +25,9 @@ control for checking base success chance.
 - [Tailoring](tailoring.md): clothing, leather, quivers, and belts.
 - [Tinkering](tinkering.md): tools, jewelry, and DoB Tools.
 
+Pieces with a look of their own, made only by those who learned the recipe, are in
+[Special recipes](receitas-especiais.md).
+
 ## Base skill and success chance
 
 | Menu category | Base skill used for the query | Note |
