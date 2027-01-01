@@ -6,7 +6,7 @@ description: "DoB Razor: assistente incluído no launcher oficial, como ele inic
 
 O launcher oficial inicia automaticamente o **DoB Razor** junto com o cliente. Não é necessário abrir o assistente manualmente.
 
-O DoB Razor é uma versão independente baseada no Razor CE 1.10.85.0. A versão atual é a `1.10.85.0-dob.13`, que o launcher instala para todos. Tudo nesta página já vem nela, menos a seção da **dob.20**, que está só no canal beta.
+O DoB Razor é uma versão independente baseada no Razor CE 1.10.85.0. A versão atual é a `1.10.85.0-dob.13`, que o launcher instala para todos. Tudo nesta página já vem nela, menos a seção da **dob.21**, que está só no canal beta.
 
 ## Funções reutilizáveis
 
@@ -201,10 +201,10 @@ Scripts que não usam as novas funções devem continuar funcionando como antes.
 
 Os erros continuam indicando as linhas originais no editor, facilitando localizar funções ausentes, argumentos incorretos, definições incompletas e chamadas excessivamente profundas.
 
-## Novidades da dob.20, no canal beta
+## Novidades da dob.21, no canal beta
 
 !!! warning "Só para quem está no canal beta"
-    A **dob.20** é opcional e está apenas no canal beta do launcher. Quem está no
+    A **dob.21** é opcional e está apenas no canal beta do launcher. Quem está no
     canal estável usa a **dob.13** e ainda **não tem** nada desta seção.
 
 **Para testar:** no launcher, abra **Configurações**, vá em **Canal de
@@ -287,6 +287,7 @@ sozinho continua sendo o peso que o personagem carrega.
 - **`overhead 'texto' cor serial`:** agora aparece sobre a criatura, o jogador ou o item. A cor é obrigatória; use `0` para nenhuma.
 - **`attack` com serial:** não dá mais erro quando você ainda não mirou em nada desde o login.
 - **`hotkey 'Set Last Target'`:** o nome em inglês funciona em qualquer idioma do Razor.
+- **`script 'nome'` na primeira linha:** agora roda o outro script, como já fazia nas outras linhas.
 
 ### Lista de scripts
 
@@ -295,6 +296,7 @@ sozinho continua sendo o peso que o personagem carrega.
 - **A hotkey não se perde mais** ao renomear um script ou categoria, ou ao mover um script. O nome novo também vai para os outros perfis, as macros e as chamadas `script 'nome'`. Feche os outros clientes antes de renomear.
 - **Botão direito:** nas listas de scripts e macros, escolhe o item que está sob o mouse.
 - **`Scripts\Logs`:** não aparece mais como categoria, e `Logs` não é aceito como nome de categoria. Os arquivos do comando `log` continuam lá.
+- **`Set` e `Unset`:** depois de definir a hotkey de um script, macro ou agente, o Razor volta para a aba de onde você veio, com o mesmo script escolhido e o texto que você ainda não salvou. Se a tecla já está em uso e você responde `No`, ele fica em `Hot Keys`.
 
 ### Outras correções
 

@@ -6,7 +6,7 @@ description: "DoB Razor: the assistant shipped with the official launcher, how i
 
 The official launcher automatically launches **DoB Razor** together with the client. There is no need to open the wizard manually.
 
-DoB Razor is a standalone release based on Razor CE 1.10.85.0. The current version is `1.10.85.0-dob.13`, which the launcher installs for everyone. Everything on this page is in it, except the **dob.20** section, which is only on the beta channel.
+DoB Razor is a standalone release based on Razor CE 1.10.85.0. The current version is `1.10.85.0-dob.13`, which the launcher installs for everyone. Everything on this page is in it, except the **dob.21** section, which is only on the beta channel.
 
 ## Reusable functions
 
@@ -199,10 +199,10 @@ Scripts that don't use the new functions should continue to work as before. In t
 
 Errors continue to indicate the original lines in the editor, making it easier to find missing functions, incorrect arguments, incomplete definitions, and excessively deep calls.
 
-## New in dob.20, on the beta channel
+## New in dob.21, on the beta channel
 
 !!! warning "Only for those on the beta channel"
-    **dob.20** is optional and is only on the launcher's beta channel. Those on the
+    **dob.21** is optional and is only on the launcher's beta channel. Those on the
     stable channel use **dob.13** and do **not have** anything in this section yet.
 
 **To try it:** in the launcher, open **Configurações** (Settings), go to **Canal de
@@ -285,6 +285,7 @@ endif
 - **`overhead 'text' color serial`:** it now shows over the creature, player or item. The color is required; use `0` for none.
 - **`attack` with a serial:** no longer gives an error when you have not targeted anything since login.
 - **`hotkey 'Set Last Target'`:** the English name works in any Razor language.
+- **`script 'name'` on the first line:** it now runs the other script, as it already did on any other line.
 
 ### Script list
 
@@ -293,6 +294,7 @@ endif
 - **The hotkey is no longer lost** when you rename a script or category, or move a script. The new name also goes to the other profiles, the macros and the `script 'name'` calls. Close your other clients before renaming.
 - **Right click:** in the script and macro lists, it picks the item under the mouse.
 - **`Scripts\Logs`:** no longer shows as a category, and `Logs` is not accepted as a category name. The `log` command's files stay there.
+- **`Set` and `Unset`:** after you set the hotkey of a script, macro or agent, Razor goes back to the tab you came from, with the same script selected and the text you had not saved yet. If the key is already in use and you answer `No`, it stays in `Hot Keys`.
 
 ### Other fixes
 
