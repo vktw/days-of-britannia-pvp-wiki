@@ -6,7 +6,7 @@ description: "DoB Razor: the assistant shipped with the official launcher, how i
 
 The official launcher automatically launches **DoB Razor** together with the client. There is no need to open the wizard manually.
 
-DoB Razor is a standalone release based on Razor CE 1.10.85.0. The current version is `1.10.85.0-dob.13`, which the launcher installs for everyone. Everything on this page is in it, except the **dob.21** section, which is only on the beta channel.
+DoB Razor is a standalone release based on Razor CE 1.10.85.0. The current version is `1.10.85.0-dob.13`, which the launcher installs for everyone. Everything on this page is in it, except the **dob.21** section, which is an optional update.
 
 ## Reusable functions
 
@@ -199,16 +199,16 @@ Scripts that don't use the new functions should continue to work as before. In t
 
 Errors continue to indicate the original lines in the editor, making it easier to find missing functions, incorrect arguments, incomplete definitions, and excessively deep calls.
 
-## New in dob.21, on the beta channel
+## New in dob.21, optional
 
-!!! warning "Only for those on the beta channel"
-    **dob.21** is optional and is only on the launcher's beta channel. Those on the
-    stable channel use **dob.13** and do **not have** anything in this section yet.
+!!! note "Optional update"
+    **dob.21** is optional. Those who do not install it stay on **dob.13** and do
+    **not have** anything in this section.
 
-**To try it:** in the launcher, open **Configurações** (Settings), go to **Canal de
-atualizações** (Update channel) and join the beta. The launcher offers one optional
-update at a time; if another shows up before Razor, install it and come back. **To
-undo it:** **Configurações** and **Restaurar versão anterior** (Restore previous version).
+**To install it:** close the game and open the launcher. It offers Razor as
+`1.10.85.21`: accept it. The offer is also in **Configurações** (Settings), under
+**Atualizações opcionais** (Optional updates). **To undo it:** **Configurações** and
+**Restaurar versão anterior** (Restore previous version).
 
 ### A spell and its target in one line
 

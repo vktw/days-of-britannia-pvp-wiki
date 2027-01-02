@@ -6,7 +6,7 @@ description: "DoB Razor: assistente incluído no launcher oficial, como ele inic
 
 O launcher oficial inicia automaticamente o **DoB Razor** junto com o cliente. Não é necessário abrir o assistente manualmente.
 
-O DoB Razor é uma versão independente baseada no Razor CE 1.10.85.0. A versão atual é a `1.10.85.0-dob.13`, que o launcher instala para todos. Tudo nesta página já vem nela, menos a seção da **dob.21**, que está só no canal beta.
+O DoB Razor é uma versão independente baseada no Razor CE 1.10.85.0. A versão atual é a `1.10.85.0-dob.13`, que o launcher instala para todos. Tudo nesta página já vem nela, menos a seção da **dob.21**, que é uma atualização opcional.
 
 ## Funções reutilizáveis
 
@@ -201,16 +201,16 @@ Scripts que não usam as novas funções devem continuar funcionando como antes.
 
 Os erros continuam indicando as linhas originais no editor, facilitando localizar funções ausentes, argumentos incorretos, definições incompletas e chamadas excessivamente profundas.
 
-## Novidades da dob.21, no canal beta
+## Novidades da dob.21, opcional
 
-!!! warning "Só para quem está no canal beta"
-    A **dob.21** é opcional e está apenas no canal beta do launcher. Quem está no
-    canal estável usa a **dob.13** e ainda **não tem** nada desta seção.
+!!! note "Atualização opcional"
+    A **dob.21** é opcional. Quem não instalar continua na **dob.13** e **não tem**
+    nada desta seção.
 
-**Para testar:** no launcher, abra **Configurações**, vá em **Canal de
-atualizações** e entre no beta. O launcher oferece uma atualização opcional por
-vez; se aparecer outra antes do Razor, instale e volte. **Para desfazer:**
-**Configurações** e **Restaurar versão anterior**.
+**Para instalar:** feche o jogo e abra o launcher. Ele oferece o Razor como
+`1.10.85.21`: aceite. A oferta também fica em **Configurações**, em
+**Atualizações opcionais**. **Para desfazer:** **Configurações** e
+**Restaurar versão anterior**.
 
 ### Magia com alvo em uma linha
 
