@@ -8,6 +8,7 @@ Days of Britannia runs on a modern Ultima Online emulator. Its classic base is
 extended with custom PvP and PvM rules for the shard's direction.
 
 - [Enabled systems](habilitados.md)
+- [Quality of Life (QoL)](quality-of-life.md): health bars, reconnection, map book, Armory and Resource Chest.
 - [Arena and training](../arena.md)
 - [Thief: Snooping and Stealing](thief.md): inspection, PvP theft, retaliation, and gray status.
 - [Achievements](achievements.md)

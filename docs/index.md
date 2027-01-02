@@ -145,39 +145,58 @@ hide:
 
 <section class="dob-landing-section" aria-labelledby="dob-landing-relief">
   <span class="dob-landing-kicker">Quality of life</span>
-  <h2 id="dob-landing-relief" class="dob-landing-section__title">Conforto que faz diferença no dia a dia</h2>
-  <ul class="dob-relief">
+  <h2 id="dob-landing-relief" class="dob-landing-section__title">QoL que faz diferença no dia a dia</h2>
+  <ul class="dob-relief dob-relief--links">
     <li>
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/><path d="M8 11h8"/></svg>
-      <strong>Arsenal da casa</strong>
-      <p>O Armory guarda armas, armaduras, poções e reagentes com 5 loadouts. Depois de morrer, o loadout veste de novo as peças iguais que estiverem guardadas.</p>
+      <a href="sistemas/quality-of-life/#health-bar-collectors">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="4" height="4"/><path d="M10 6h11"/><rect x="3" y="10" width="4" height="4"/><path d="M10 12h8"/><rect x="3" y="16" width="4" height="4"/><path d="M10 18h5"/></svg>
+        <strong>Health Bar Collectors</strong>
+        <p>As barras do grupo, dos pets e dos monstros se juntam sozinhas na tela. Cada monstro ganha o número e a cor da barra dele.</p>
+        <span class="dob-patch-highlight__more">Como funciona <span aria-hidden="true">→</span></span>
+      </a>
     </li>
     <li>
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-4.4-9.3-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9Z"/><path d="M12 10v6M9 13h6"/></svg>
-      <strong>Ressurreição inteligente</strong>
-      <p>Levantou com bandagem ou Resurrection? O equipamento volta a ser vestido e o resto vai para a mochila.</p>
+      <a href="sistemas/quality-of-life/#auto-reconnect">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 3v4.5h-4.5"/></svg>
+        <strong>Auto Reconnect</strong>
+        <p>Caiu a internet ou o servidor reiniciou? Você volta sozinho para o mesmo personagem, e o Razor recomeça o macro.</p>
+        <span class="dob-patch-highlight__more">Como funciona <span aria-hidden="true">→</span></span>
+      </a>
     </li>
     <li>
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 1 2-2h13"/><path d="m10 7 3 3m0-3-3 3"/></svg>
-      <strong>Treasure Map Book</strong>
-      <p>Até 100 mapas do tesouro num livro só, separados por nível e prazo. A Bússola aponta o caminho até o baú.</p>
+      <a href="sistemas/quality-of-life/#treasure-map-book">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 1 2-2h13"/><path d="m10 7 3 3m0-3-3 3"/></svg>
+        <strong>Treasure Map Book</strong>
+        <p>Até 500 mapas do tesouro num livro que não pesa. Decodifique, siga a bússola e cave, tudo direto dele.</p>
+        <span class="dob-patch-highlight__more">Como funciona <span aria-hidden="true">→</span></span>
+      </a>
     </li>
     <li>
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3 17.7 6.3 21l6.3-6.3a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.6-.7-.7-2.6 2.9-2.3Z"/></svg>
-      <strong>Kit de reparo</strong>
-      <p>Conserta o equipamento, a mochila ou tudo de uma vez, sem falhar. Nada de correr atrás de ferreiro.</p>
+      <a href="sistemas/quality-of-life/#arsenal">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/><path d="M8 11h8"/></svg>
+        <strong>Arsenal da casa</strong>
+        <p>Guarda armas, armaduras, joias, poções e reagentes. Morreu? Um dos 5 loadouts veste você de novo com o que está guardado.</p>
+        <span class="dob-patch-highlight__more">Como funciona <span aria-hidden="true">→</span></span>
+      </a>
     </li>
     <li>
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3l6 16 2.5-6.5L20 10 5 3Z"/><path d="M14 14l5 5"/></svg>
-      <strong>Proteção de cursor</strong>
-      <p>Item na mão ao morrer, deslogar ou no restart vai para a mochila ou o banco. Nunca para o chão.</p>
+      <a href="sistemas/quality-of-life/#bau-de-recursos">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11V8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v3"/><path d="M3 11h18v9H3z"/><path d="M12 10v4"/></svg>
+        <strong>Baú de Recursos</strong>
+        <p>Lingotes, tábuas, couro e reagentes num lugar só. Dentro de casa, o craft usa direto do baú, sem encher a mochila.</p>
+        <span class="dob-patch-highlight__more">Como funciona <span aria-hidden="true">→</span></span>
+      </a>
     </li>
     <li>
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 1 2-2h13"/><circle cx="12.5" cy="10" r="2.5"/></svg>
-      <strong>Runic Atlas</strong>
-      <p>Vendido pelo Mage: 48 runas e até 100 cargas num livro só, recarregado com scrolls de Recall como o Runebook.</p>
+      <a href="sistemas/quality-of-life/#ressurreicao-inteligente">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-4.4-9.3-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9Z"/><path d="M12 10v6M9 13h6"/></svg>
+        <strong>Ressurreição inteligente</strong>
+        <p>Levantou com bandagem ou Resurrection? O equipamento volta a ser vestido e o resto vai para a mochila.</p>
+        <span class="dob-patch-highlight__more">Como funciona <span aria-hidden="true">→</span></span>
+      </a>
     </li>
   </ul>
+  <p class="dob-patch-highlight__notes"><a href="sistemas/quality-of-life/">Ver todos os QoL <span aria-hidden="true">→</span></a></p>
 </section>
 
 <section class="dob-landing-section" aria-labelledby="dob-landing-video">

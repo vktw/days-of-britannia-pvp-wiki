@@ -101,7 +101,7 @@ In 3.3.0, an option in the Driftseeker's context menu also lets you keep the
 ## Treasure Map Book in 2.4.0
 
 The **Treasure Map Book**, sold by the Mapmaker for **250,000** Gold, is a
-blessed book, weightless since 3.3.0, for up to **100** maps. Drop a decoded map onto
+blessed book, weightless since 3.3.0, for **100** maps, or up to **500** with the 3.4.0 upgrades. Drop a decoded map onto
 the book; double-click it to see each map's level, facet and position, and take
 any of them out to your backpack.
 
@@ -126,7 +126,7 @@ Since 3.4.0, a button on the index enlarges the book: from **100** to **250** ma
 
 ## Book update in 2.11.0
 
-The **Treasure Map Book** counts as **one item** in the container that holds it, even with up to **100** maps inside. It still accepts a map when your backpack is full; the **100**-map limit does not change.
+The **Treasure Map Book** counts as **one item** in the container that holds it, however many maps it holds. It still accepts a map when your backpack is full.
 
 ## Book update in 3.1.0
 
