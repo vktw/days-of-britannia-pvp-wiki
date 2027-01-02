@@ -149,7 +149,7 @@ hide:
   <ul class="dob-relief dob-relief--links">
     <li>
       <a href="sistemas/quality-of-life/#health-bar-collectors">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="4" height="4"/><path d="M10 6h11"/><rect x="3" y="10" width="4" height="4"/><path d="M10 12h8"/><rect x="3" y="16" width="4" height="4"/><path d="M10 18h5"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/qol-collectors.webp?v=20270101" alt="Seis monstros numerados e as barras deles na mesma cor" width="960" height="540" loading="lazy">
         <strong>Health Bar Collectors</strong>
         <p>As barras do grupo, dos pets e dos monstros se juntam sozinhas na tela. Cada monstro ganha o número e a cor da barra dele.</p>
         <span class="dob-patch-highlight__more">Como funciona <span aria-hidden="true">→</span></span>
@@ -157,7 +157,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/quality-of-life/#auto-reconnect">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 3v4.5h-4.5"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/qol-reconnect.webp?v=20270101" alt="Aviso de conexão perdida: o jogo tenta voltar sozinho" width="960" height="540" loading="lazy">
         <strong>Auto Reconnect</strong>
         <p>Caiu a internet ou o servidor reiniciou? Você volta sozinho para o mesmo personagem, e o Razor recomeça o macro.</p>
         <span class="dob-patch-highlight__more">Como funciona <span aria-hidden="true">→</span></span>
@@ -165,7 +165,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/quality-of-life/#treasure-map-book">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 1 2-2h13"/><path d="m10 7 3 3m0-3-3 3"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/qol-livro.webp?v=20270101" alt="Livro de mapas aberto com Ver, Bússola, Decodificar e Cavar" width="960" height="540" loading="lazy">
         <strong>Treasure Map Book</strong>
         <p>Até 500 mapas do tesouro num livro que não pesa. Decodifique, siga a bússola e cave, tudo direto dele.</p>
         <span class="dob-patch-highlight__more">Como funciona <span aria-hidden="true">→</span></span>
@@ -173,7 +173,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/quality-of-life/#arsenal">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/><path d="M8 11h8"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/qol-arsenal.webp?v=20270101" alt="Janela do Arsenal com cinco loadouts" width="960" height="540" loading="lazy">
         <strong>Arsenal da casa</strong>
         <p>Guarda armas, armaduras, joias, poções e reagentes. Morreu? Um dos 5 loadouts veste você de novo com o que está guardado.</p>
         <span class="dob-patch-highlight__more">Como funciona <span aria-hidden="true">→</span></span>
@@ -181,7 +181,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/quality-of-life/#bau-de-recursos">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11V8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v3"/><path d="M3 11h18v9H3z"/><path d="M12 10v4"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/qol-bau.webp?v=20270101" alt="Janela do Baú de Recursos com lingotes e tábuas" width="960" height="540" loading="lazy">
         <strong>Baú de Recursos</strong>
         <p>Lingotes, tábuas, couro e reagentes num lugar só. Dentro de casa, o craft usa direto do baú, sem encher a mochila.</p>
         <span class="dob-patch-highlight__more">Como funciona <span aria-hidden="true">→</span></span>
@@ -189,7 +189,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/quality-of-life/#ressurreicao-inteligente">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-4.4-9.3-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9Z"/><path d="M12 10v6M9 13h6"/></svg>
+        <img class="dob-patch-highlight__img" src="assets/home/qol-ressurreicao.webp?v=20270101" alt="Antes e depois: o fantasma ao lado do corpo e o personagem já vestido" width="960" height="540" loading="lazy">
         <strong>Ressurreição inteligente</strong>
         <p>Levantou com bandagem ou Resurrection? O equipamento volta a ser vestido e o resto vai para a mochila.</p>
         <span class="dob-patch-highlight__more">Como funciona <span aria-hidden="true">→</span></span>

@@ -4032,6 +4032,7 @@ body:has(.dob-landing-hero--v2) .md-container::before {
   }
 }
 
+.md-typeset .dob-relief--links .dob-patch-highlight__img,
 .md-typeset .dob-patch-highlight__cards .dob-patch-highlight__img {
   display: block;
   width: calc(100% + 2.4rem);

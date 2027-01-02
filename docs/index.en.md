@@ -149,7 +149,7 @@ hide:
   <ul class="dob-relief dob-relief--links">
     <li>
       <a href="sistemas/quality-of-life/#health-bar-collectors">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="4" height="4"/><path d="M10 6h11"/><rect x="3" y="10" width="4" height="4"/><path d="M10 12h8"/><rect x="3" y="16" width="4" height="4"/><path d="M10 18h5"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/qol-collectors.webp?v=20270101" alt="Six numbered monsters and their bars in the same color" width="960" height="540" loading="lazy">
         <strong>Health Bar Collectors</strong>
         <p>The bars of your party, pets and monsters gather on screen on their own. Each monster gets the number and color of its bar.</p>
         <span class="dob-patch-highlight__more">How it works <span aria-hidden="true">→</span></span>
@@ -157,7 +157,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/quality-of-life/#auto-reconnect">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 3v4.5h-4.5"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/qol-reconnect.webp?v=20270101" alt="Connection lost notice: the game tries to return on its own" width="960" height="540" loading="lazy">
         <strong>Auto Reconnect</strong>
         <p>Internet down or server restarted? You return on your own to the same character, and Razor restarts your macro.</p>
         <span class="dob-patch-highlight__more">How it works <span aria-hidden="true">→</span></span>
@@ -165,7 +165,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/quality-of-life/#treasure-map-book">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 1 2-2h13"/><path d="m10 7 3 3m0-3-3 3"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/qol-livro-en.webp?v=20270101" alt="Map book open with View, Compass, Decode and Dig" width="960" height="540" loading="lazy">
         <strong>Treasure Map Book</strong>
         <p>Up to 500 treasure maps in a book that weighs nothing. Decode, follow the compass and dig, all straight from it.</p>
         <span class="dob-patch-highlight__more">How it works <span aria-hidden="true">→</span></span>
@@ -173,7 +173,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/quality-of-life/#arsenal">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/><path d="M8 11h8"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/qol-arsenal-en.webp?v=20270101" alt="Armory window with five loadouts" width="960" height="540" loading="lazy">
         <strong>House armory</strong>
         <p>Stores weapons, armor, jewelry, potions and reagents. Died? One of the 5 loadouts dresses you again from what is stored.</p>
         <span class="dob-patch-highlight__more">How it works <span aria-hidden="true">→</span></span>
@@ -181,7 +181,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/quality-of-life/#bau-de-recursos">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11V8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v3"/><path d="M3 11h18v9H3z"/><path d="M12 10v4"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/qol-bau-en.webp?v=20270101" alt="Resource Chest window with ingots and boards" width="960" height="540" loading="lazy">
         <strong>Resource Chest</strong>
         <p>Ingots, boards, leather and reagents in one place. Inside the house, crafting draws straight from the chest, with no full backpack.</p>
         <span class="dob-patch-highlight__more">How it works <span aria-hidden="true">→</span></span>
@@ -189,7 +189,7 @@ hide:
     </li>
     <li>
       <a href="sistemas/quality-of-life/#ressurreicao-inteligente">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-4.4-9.3-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9Z"/><path d="M12 10v6M9 13h6"/></svg>
+        <img class="dob-patch-highlight__img" src="../assets/home/qol-ressurreicao.webp?v=20270101" alt="Before and after: the ghost beside the corpse and the character already dressed" width="960" height="540" loading="lazy">
         <strong>Smart resurrection</strong>
         <p>Back up with bandages or Resurrection? Your equipment is worn again and the rest goes to your backpack.</p>
         <span class="dob-patch-highlight__more">How it works <span aria-hidden="true">→</span></span>

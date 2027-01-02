@@ -43,6 +43,8 @@ abra pelo launcher para atualizar.
 Um livro só para todos os seus mapas do tesouro, do mapa fechado ao baú. O
 Mapmaker vende por **250.000** de gold.
 
+<figure class="dob-figure"><img src="/assets/wiki/qol/livro-lista.webp?v=20270101" alt="Livro de mapas aberto com mapas Trove, cada um com Ver, Bússola e Tirar ou com Decodificar, e o botão Cavar" width="752" height="520" loading="lazy"><figcaption>Cada mapa com Ver, Bússola e Tirar. Os que faltam decodificar ficam no fim, e Cavar está no pé da página.</figcaption></figure>
+
 - **Guarda até 500 mapas.** Começa com **100**, passa a **250** por **350.000** de gold e a **500** por mais **650.000**.
 - **Não pesa nada**, conta como **um** item na mochila e fica com você quando você morre.
 - **Recolhe tudo de uma vez:** aponte o cursor do livro para a mochila ou outro container seu, e os mapas que você decodificou vão para ele.
@@ -52,12 +54,16 @@ Mapmaker vende por **250.000** de gold.
 - **Cavar** escava o mapa do livro mais próximo de você, sem cursor.
 - **Nenhum mapa se perde no reset de 30 dias:** ele continua no livro e pode ser decodificado de novo.
 
+<figure class="dob-figure"><img src="/assets/wiki/qol/livro-indice.webp?v=20270101" alt="Índice do livro com a contagem de mapas por nível e por prazo e o botão de expandir para 500" width="752" height="520" loading="lazy"><figcaption>O índice mostra o que vence primeiro e traz o botão para aumentar o livro.</figcaption></figure>
+
 Os detalhes estão em [Mapas do Tesouro](mapas-tesouro.md).
 
 ## Arsenal da casa { #arsenal }
 
 O **Armory** guarda o seu equipamento e os seus consumíveis, e veste você de novo
 depois de uma morte. O Architect vende por **250.000** de gold, **1** por casa.
+
+<figure class="dob-figure"><img src="/assets/wiki/qol/arsenal.webp?v=20270101" alt="Janela do Arsenal com cinco loadouts, as categorias, a busca e as armaduras guardadas" width="660" height="670" loading="lazy"><figcaption>Os 5 loadouts em cima, e os itens guardados embaixo, por categoria.</figcaption></figure>
 
 - **5 loadouts**, divididos entre o dono e os co-donos. Cada um grava o tipo, o material e o tier das peças que você usa, e veste peças iguais que estiverem guardadas.
 - **Joias com a Maestria certa:** o loadout escolhe a guardada de maior nível daquela Maestria PvM.
@@ -72,6 +78,8 @@ O **Resource Chest** guarda os recursos de craft da casa, e você fabrica usando
 direto dele. O Architect vende por **500.000** de gold, **1** por casa, para o dono
 e os co-donos.
 
+<figure class="dob-figure"><img src="/assets/wiki/qol/bau.webp?v=20270101" alt="Janela do Baú de Recursos ao lado da janela de Blacksmithing, que mostra o ferro com +casa" width="1115" height="530" loading="lazy"><figcaption>Com o baú ligado, a janela de craft soma o que está nele.</figcaption></figure>
+
 - **Craft direto do baú:** dentro da casa, todo craft usa primeiro a mochila e depois o baú, com Alchemy e Inscription incluídas. O dono liga isso na janela do baú. A janela de craft mostra o total com `+casa`.
 - **Guardar:** aponte para você, para um container seu, para um container secured da casa ou para um item. Commodity deeds cheios também entram.
 - **Retirar:** a quantidade que você quiser, solta ou já em commodity deed, sem precisar de um deed vazio.
@@ -84,6 +92,8 @@ cair, os recursos vão para o banco em commodity deeds.
 
 Levantou com bandagem ou Resurrection perto do corpo? O equipamento que ainda
 estava nele volta a ser vestido, e o resto vai para a mochila.
+
+<figure class="dob-figure"><img src="/assets/wiki/qol/ressurreicao.webp?v=20270101" alt="À esquerda, o fantasma ao lado do corpo e de uma curandeira; à direita, o personagem de pé e com a armadura vestida" width="960" height="540" loading="lazy"><figcaption>Antes e depois da bandagem: o personagem levanta já vestido.</figcaption></figure>
 
 Veja [Morte e recuperação](../primeiros-passos/morte-recuperacao.md).
 

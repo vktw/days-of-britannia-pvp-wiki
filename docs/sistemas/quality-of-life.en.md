@@ -43,6 +43,8 @@ it from the launcher to update.
 One book for all your treasure maps, from the undecoded map to the chest. The
 Mapmaker sells it for **250,000** gold.
 
+<figure class="dob-figure"><img src="/assets/wiki/qol/livro-lista-en.webp?v=20270101" alt="Map book open on Trove maps, each with View, Compass and Take or with Decode, and the Dig button" width="752" height="520" loading="lazy"><figcaption>Each map with View, Compass and Take. Those not decoded yet come last, and Dig is at the foot of the page.</figcaption></figure>
+
 - **Holds up to 500 maps.** It starts at **100**, goes to **250** for **350,000** gold and to **500** for **650,000** more.
 - **Weighs nothing**, counts as **one** item in your backpack and stays with you when you die.
 - **Collects everything at once:** point the book's cursor at your backpack or another container of yours, and the maps you decoded go into it.
@@ -52,12 +54,16 @@ Mapmaker sells it for **250,000** gold.
 - **Dig** digs the map in the book that is nearest to you, with no cursor.
 - **No map is lost at the 30 day reset:** it stays in the book and can be decoded again.
 
+<figure class="dob-figure"><img src="/assets/wiki/qol/livro-indice-en.webp?v=20270101" alt="The book's index with the map count by tier and by time left and the button to expand to 500" width="752" height="520" loading="lazy"><figcaption>The index shows what expires first and has the button to expand the book.</figcaption></figure>
+
 The details are in [Treasure Maps](mapas-tesouro.md).
 
 ## House armory { #arsenal }
 
 The **Armory** stores your gear and supplies, and dresses you again after a death.
 The Architect sells it for **250,000** gold, **1** per house.
+
+<figure class="dob-figure"><img src="/assets/wiki/qol/arsenal-en.webp?v=20270101" alt="Armory window with five loadouts, the categories, the search and the stored armor" width="660" height="670" loading="lazy"><figcaption>The 5 loadouts on top, and the stored items below, by category.</figcaption></figure>
 
 - **5 loadouts**, shared by the owner and co-owners. Each one records the type, material and tier of the pieces you wear, and puts on matching stored pieces.
 - **Jewelry with the right Mastery:** the loadout picks the stored one with the highest level of that PvM Mastery.
@@ -72,6 +78,8 @@ The **Resource Chest** stores the house's craft resources, and you craft straigh
 from it. The Architect sells it for **500,000** gold, **1** per house, for the owner
 and co-owners.
 
+<figure class="dob-figure"><img src="/assets/wiki/qol/bau-en.webp?v=20270101" alt="Resource Chest window beside the Blacksmithing window, which shows the iron with +house" width="1115" height="530" loading="lazy"><figcaption>With the chest on, the craft window adds what is in it.</figcaption></figure>
+
 - **Craft straight from the chest:** inside the house, every craft uses your backpack first and then the chest, Alchemy and Inscription included. The owner turns this on in the chest's window. The craft window shows the total with `+house`.
 - **Store:** point at yourself, a container of yours, a secured container of the house or an item. Filled commodity deeds go in too.
 - **Take out:** the amount you want, loose or already in a commodity deed, with no empty deed needed.
@@ -84,6 +92,8 @@ falls, the resources go to the bank in commodity deeds.
 
 Back up with bandages or Resurrection near your corpse? The gear that was still on it
 is worn again, and the rest goes to your backpack.
+
+<figure class="dob-figure"><img src="/assets/wiki/qol/ressurreicao.webp?v=20270101" alt="On the left, the ghost beside the corpse and a healer; on the right, the character standing with the armor on" width="960" height="540" loading="lazy"><figcaption>Before and after the bandage: the character stands up already dressed.</figcaption></figure>
 
 See [Death and recovery](../primeiros-passos/morte-recuperacao.md).
 
