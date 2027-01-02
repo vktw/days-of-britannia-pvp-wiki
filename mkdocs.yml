@@ -144,7 +144,7 @@ extra:
           pt: Montaria branca, por 500 Tidemarks. Uma por conta.
           en: White mount, for 500 Tidemarks. One per account.
 extra_css:
-  - stylesheets/extra.css?v=20261227.1
+  - stylesheets/extra.css?v=20270101.1
 extra_javascript:
   - scripts/blacksmith.js?v=20260906.1
   - scripts/dob.js?v=20261123.2
@@ -211,6 +211,7 @@ plugins:
             Temporadas: Seasons
             Base e referência: Foundation and reference
             Sistemas habilitados: Enabled systems
+            Quality of Life (QoL): Quality of Life (QoL)
             'Thief: Snooping e Stealing': 'Thief: Snooping and Stealing'
             Achievements: Achievements
             Maestria PvM: PvM Mastery
@@ -271,6 +272,7 @@ nav:
       - Base e referência:
           - Visão geral: sistemas/index.md
           - Sistemas habilitados: sistemas/habilitados.md
+          - Quality of Life (QoL): sistemas/quality-of-life.md
           - 'Thief: Snooping e Stealing': sistemas/thief.md
       - Progressão e PvM:
           - Achievements: sistemas/achievements.md
